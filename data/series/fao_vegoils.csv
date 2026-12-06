@@ -1,3 +1,4 @@
 period,value,yoy_reported,mom_reported,ytd_reported,status,released,source,source_url,note
 2026-09,198.6,18.3,0.9,,final,2026-10-02,FAO,https://fao.org/worldfoodsituation/foodpricesindex,FAO release of 2 October 2026; next release 6 November 2026
 2026-10,199.2,,0.3,,final,2026-11-06,FAO,https://www.fao.org/worldfoodsituation/foodpricesindex/,FAO release 6 Nov 2026; up 0.6 pts from September. Page gives no year-on-year figure for this index.
+2026-11,198.3,20.2,-0.5,,final,2026-12-04,FAO,https://www.fao.org/worldfoodsituation/foodpricesindex/en/,"FAO page: down 1.0 pt (0.5%) from October, up 20.2% on Nov 2025."
