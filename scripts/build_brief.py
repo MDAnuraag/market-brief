@@ -424,6 +424,8 @@ def main():
     ap.add_argument("--live", action="store_true")
     ap.add_argument("--data-date")
     ap.add_argument("--edition", choices=["weekday", "saturday"])
+    ap.add_argument("--skip-if-current", action="store_true",
+                    help="stop quietly when latest.json already holds this data date and edition (holidays)")
     a = ap.parse_args()
 
     now = dt.datetime.now(CT)
@@ -440,6 +442,12 @@ def main():
         if not before:
             sys.exit("could not work out the data date")
         data_date = before[0]
+
+    if a.skip_if_current:
+        cur = json.loads((ROOT / "data/latest.json").read_text(encoding="utf-8"))
+        if cur.get("data_date") == data_date.isoformat() and cur.get("edition") == edition:
+            print(f"Nothing new: data/latest.json already holds {data_date} ({edition}); market closed or already built.")
+            return
 
     work = ROOT if a.live else Path(tempfile.mkdtemp(prefix="brief-")) / "repo"
     if not a.live:

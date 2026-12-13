@@ -96,3 +96,15 @@ It needs no API key and no tool approvals.
 ## Price move colours (2026-11-22)
 
 In every board, the 1-day, 1-week and 1-month cells are green when the number is up and red when it is down (flat is dim). The arrow stays as a second cue for colour-blind readers. Colour shows direction only, not good or bad. A tinted tile with bold digits marks a large move for its horizon: 5% in a day, 10% in a week, 20% in a month (0.1, 0.25 and 0.5 points for the 10-year yield). Indicator year-on-year arrows are not coloured, because up is not good or bad there.
+
+## Scheduling fix (2026-12-13)
+
+Cause: GitHub starts scheduled runs at unpredictable times (observed 3 a.m. to 10 p.m. Central, a few hours either side
+of the cron time), so the old 06:25-07:45 Central window in `gate.py` blocked all 52 scheduled runs between 13 Nov and
+13 Dec; every live brief in that time came from a manual "Run workflow" click.
+
+Now: the workflow is scheduled ten times a day, Monday to Saturday. Each run asks `gate.py` whether a brief has already
+been generated today (Central time) and whether it is 6 a.m. or later; the first run that finds "no" builds and
+publishes, the rest stop in seconds. Sundays are skipped. `build_brief.py --skip-if-current` ends quietly when the new
+data date and edition equal what is already published (a market holiday). Scheduled runs always publish; the old
+`BRIEF_LIVE` variable is no longer used. "Run workflow" by hand is optional and also publishes (tick `dry_run` to test).
