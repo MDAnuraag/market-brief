@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T07:56:23Z",
+ "generated_at": "2026-12-13T08:07:48Z",
  "data_date": "2026-12-11",
  "edition": "weekday",
- "summary": "Prices are the 11 Dec closes. The S&P 500 rose 0.3% to 7,066.17, with the Nasdaq +1.1% and the Dow -0.3%. Among chip and equipment names, Broadcom led (+8.7%) and MediaTek lagged (-8.2%). Among country and regional funds, Chile led (+2.6%) and Taiwan lagged (-1.0%). In resources, Brent -6.0%, US natural gas -0.1%, European gas -4.5%, gold +1.1%, copper -1.6%. In rates and currencies, the 10-year Treasury yield ended at 4.90% (-0.01 points) and the dollar was flat 0.0% against the yen. Flagged for a closer look: Shell: Down 5.4% in one day, 3.8 times its usual daily swing (about ±1.4%); 0.9 points above the energy companies median; Vestas: Down 16.9% this week, 2.9 times its usual weekly swing (about ±5.7%); 11.5 points below the clean power equipment median.",
+ "summary": "Prices are the 11 Dec closes. The S&P 500 rose 0.3% to 7,066.17, with the Nasdaq +1.1% and the Dow -0.3%, and the VIX fell 11.4% to 23.25. Among chip and equipment names, Broadcom led (+8.7%) and MediaTek lagged (-8.2%). Among country and regional funds, Chile led (+2.6%) and Taiwan lagged (-1.0%). In resources, Brent -6.0%, US natural gas -0.1%, European gas -4.5%, gold -0.1%, copper -1.6%. In rates and currencies, the 10-year Treasury yield ended at 4.88% (-0.05 points) and the dollar was flat 0.0% against the yen. Flagged for a closer look: Shell: Down 5.4% in one day, 3.8 times its usual daily swing (about ±1.4%); 0.9 points above the energy companies median; Vestas: Down 16.9% this week, 2.9 times its usual weekly swing (about ±5.7%); 11.5 points below the clean power equipment median.",
  "groups": [
   {
    "id": "macros",
@@ -18,6 +18,7 @@
      "chg_1d": 0.28,
      "chg_1w": -3.16,
      "chg_1m": -7.26,
+     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
      "xcheck": {
       "src": "FRED (St. Louis Fed) - S&P Dow Jones Indices",
       "tier": "aggregator",
@@ -36,6 +37,7 @@
      "chg_1d": 1.09,
      "chg_1w": -2.48,
      "chg_1m": -7.38,
+     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
      "xcheck": {
       "src": "FRED (St. Louis Fed) - Nasdaq",
       "tier": "aggregator",
@@ -54,6 +56,7 @@
      "chg_1d": -0.31,
      "chg_1w": -3.48,
      "chg_1m": -6.65,
+     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
      "xcheck": {
       "src": "FRED (St. Louis Fed) - S&P Dow Jones Indices",
       "tier": "aggregator",
@@ -71,7 +74,8 @@
      "last": 2646.16,
      "chg_1d": -0.26,
      "chg_1w": -4.57,
-     "chg_1m": -7.03
+     "chg_1m": -7.03,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "^VIX",
@@ -79,21 +83,21 @@
      "src": "Cboe (via Trading Economics)",
      "tier": "aggregator",
      "last": 23.25,
-     "chg_1d": null,
+     "chg_1d": -11.36,
      "chg_1w": 7.29,
-     "chg_1m": null,
-     "note": "1d not shown (page reports 0); 1w vs the 21.67 recorded in the 4 Dec brief; 1m not available."
+     "chg_1m": 32.93,
+     "note": "1m base from FRED (St. Louis Fed), 11 Nov close."
     },
     {
      "symbol": "^TNX",
      "name": "10-year Treasury yield",
      "src": "US Treasury / Cboe 10-year yield (via Trading Economics)",
      "tier": "aggregator",
-     "last": 4.898,
-     "chg_1d": -0.014,
-     "chg_1w": null,
-     "chg_1m": -0.236,
-     "note": "Yield in percent; changes in percentage points. 1w not shown on the page."
+     "last": 4.883,
+     "chg_1d": -0.046,
+     "chg_1w": -0.139,
+     "chg_1m": -0.097,
+     "note": "1m base from FRED (St. Louis Fed), 10 Nov close."
     }
    ]
   },
@@ -487,9 +491,9 @@
      "tier": "aggregator",
      "last": 84.77,
      "chg_1d": -6.0,
-     "chg_1w": -7.0,
-     "chg_1m": -11.53,
-     "note": "Down 6.0% on the day; 1w is the page's \"around 7%\" figure. Lowest since August per Rigzone."
+     "chg_1w": -7.49,
+     "chg_1m": -7.35,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "CL=F",
@@ -499,9 +503,9 @@
      "tier": "aggregator",
      "last": 77.2,
      "chg_1d": -5.75,
-     "chg_1w": -7.5,
-     "chg_1m": -13.0,
-     "note": "1w is the page's \"around 7.5%\" figure."
+     "chg_1w": -7.16,
+     "chg_1m": -10.27,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "NG=F",
@@ -509,11 +513,11 @@
      "unit": "USD/MMBtu",
      "src": "CME Group (NYMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3.97,
+     "last": 3.971,
      "chg_1d": -0.08,
-     "chg_1w": null,
-     "chg_1m": 18.89,
-     "note": "1w not shown on the page."
+     "chg_1w": 10.8,
+     "chg_1m": 20.7,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "TTF=F",
@@ -521,11 +525,10 @@
      "unit": "EUR/MWh",
      "src": "ICE Endex (via Trading Economics)",
      "tier": "aggregator",
-     "last": 74.67,
+     "last": 74.666,
      "chg_1d": -4.45,
-     "chg_1w": null,
-     "chg_1m": -19.07,
-     "note": "EUR/MWh; 1w not shown."
+     "chg_1w": -6.9,
+     "chg_1m": null
     },
     {
      "symbol": "JKM",
@@ -892,11 +895,11 @@
      "unit": "USD/lb",
      "src": "CME Group (COMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 5.39,
-     "chg_1d": -1.57,
-     "chg_1w": null,
-     "chg_1m": -12.83,
-     "note": "1w not shown."
+     "last": 5.464,
+     "chg_1d": -1.59,
+     "chg_1w": -3.39,
+     "chg_1m": -13.13,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "ALI=F",
@@ -976,11 +979,11 @@
      "unit": "USD/oz",
      "src": "CME Group (COMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3725.94,
-     "chg_1d": 1.15,
-     "chg_1w": -2.0,
-     "chg_1m": -3.88,
-     "note": "1w is the page's \"around 2%\" loss."
+     "last": 3743.7,
+     "chg_1d": -0.06,
+     "chg_1w": -1.05,
+     "chg_1m": -6.42,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "SI=F",
@@ -988,11 +991,11 @@
      "unit": "USD/oz",
      "src": "CME Group (COMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 43.78,
-     "chg_1d": 1.6,
-     "chg_1w": -7.0,
-     "chg_1m": -12.46,
-     "note": "1w is the page's \"around 7%\" loss."
+     "last": 43.682,
+     "chg_1d": -1.45,
+     "chg_1w": -5.29,
+     "chg_1m": -16.0,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "FCX",
@@ -2618,6 +2621,17 @@
    "overlap": []
   },
   {
+   "source": "Irrational Analysis",
+   "title": "Engineering-Driven Matrimonial Analysis",
+   "url": "https://irrationalanalysis.substack.com/p/engineering-driven-matrimonial-analysis",
+   "published": "2026-12-10",
+   "source_url": "https://irrationalanalysis.substack.com",
+   "topic": "Chips",
+   "access": "full",
+   "summary": "A fresh look at Marvell and Lumentum merger.",
+   "overlap": []
+  },
+  {
    "source": "SemiAnalysis",
    "title": "Is the US Running Out of People to Build Datacenters?",
    "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
@@ -3040,6 +3054,23 @@
   },
   {
    "source": "Container News",
+   "title": "SITC shifts slot allocation to ONE’s new JTV service",
+   "url": "https://container-news.com/sitc-shifts-slot-allocation-to-ones-new-jtv-service/",
+   "published": "2026-12-13",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "SITC is adjusting its Japan–Southeast Asia coverage by transferring its slots from Ocean Network Express’s outgoing JTI service to the carrier’s new JTV operation, according to DynaLiners. The change follows...",
+   "overlap": [
+    {
+     "symbol": "EWJ",
+     "strength": "loose",
+     "reason": "Japan is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Container News",
    "title": "Maersk upgrades MECL service with larger US-flagged containerships",
    "url": "https://container-news.com/maersk-upgrades-mecl-service-with-larger-us-flagged-containerships/",
    "published": "2026-12-13",
@@ -3071,17 +3102,6 @@
      "reason": "Australia is named in the feed excerpt."
     }
    ]
-  },
-  {
-   "source": "Container News",
-   "title": "GU Shipping to introduce new Sabah feeder connection",
-   "url": "https://container-news.com/gu-shipping-to-introduce-new-sabah-feeder-connection/",
-   "published": "2026-12-13",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Malaysian operator GU Shipping is reportedly preparing to introduce a new feeder service connecting Tanjung Pelepas with Kota Kinabalu in East Malaysia, according to DynaLiners. The new connection is expected...",
-   "overlap": []
   },
   {
    "source": "Hellenic Shipping News",
@@ -3290,37 +3310,21 @@
    ]
   },
   {
-   "source": "Carbon Herald",
-   "title": "ADM Carbon Capture Expansion Advances As EPA Opens Public Review",
-   "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review/?utm_source=rss&utm_medium=rss&utm_campaign=adm-carbon-capture-expansion-advances-as-epa-opens-public-review",
-   "published": "2026-12-11",
-   "source_url": "https://carbonherald.com",
+   "source": "Carbon Removal Updates",
+   "title": "CARBON REMOVAL WEEKLY SUMMARY (30 NOVEMBER - 06 DECEMBER 2026)-WEEK#49",
+   "url": "https://carbonremovalupdates.substack.com/p/carbon-removal-weekly-summary-30-ea1",
+   "published": "2026-12-07",
+   "source_url": "https://carbonremovalupdates.substack.com",
    "topic": "Climate and policy",
-   "access": "teaser",
-   "summary": "Archer Daniels Midland‘s (ADM) carbon capture and storage (CCS) expansion in Decatur, Illinois, has entered a significant regulatory…",
-   "overlap": []
-  },
-  {
-   "source": "Carbon Herald",
-   "title": "ABB Wins Key Contract For UK’s First Full-Scale Waste-To-Energy Carbon Capture Plant",
-   "url": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/?utm_source=rss&utm_medium=rss&utm_campaign=abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant",
-   "published": "2026-12-11",
-   "source_url": "https://carbonherald.com",
-   "topic": "Climate and policy",
-   "access": "teaser",
-   "summary": "ABB has secured a technology contract for a landmark UK carbon capture project, strengthening the country’s efforts to…",
-   "overlap": []
-  },
-  {
-   "source": "Carbon Herald",
-   "title": "Iodine Number Is Not Enough: Specifying Activated Carbon For CO2 And VOC Removal",
-   "url": "https://carbonherald.com/iodine-number-is-not-enough-specifying-activated-carbon-for-co2-and-voc-removal/?utm_source=rss&utm_medium=rss&utm_campaign=iodine-number-is-not-enough-specifying-activated-carbon-for-co2-and-voc-removal",
-   "published": "2026-12-11",
-   "source_url": "https://carbonherald.com",
-   "topic": "Climate and policy",
-   "access": "teaser",
-   "summary": "Working capacity, humidity tolerance and bed design decide whether the plant stays online; a single datasheet number does…",
-   "overlap": []
+   "access": "full",
+   "summary": "Links to recent scientific papers, web posts, upcoming events, job opportunities, podcasts, and event recordings, etc. on Carbon Dioxide Removal Technology",
+   "overlap": [
+    {
+     "symbol": "EWY",
+     "strength": "loose",
+     "reason": "South Korea is named in the feed excerpt."
+    }
+   ]
   },
   {
    "source": "Climate Home News",
@@ -3442,6 +3446,56 @@
    "access": "full",
    "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’...",
    "overlap": []
+  },
+  {
+   "source": "Caixin Global China Watch",
+   "title": "Caixin Exclusive: Ex-Employees of Chinese AI Startup Sue Over Stock Options",
+   "url": "https://caixinchinawatch.substack.com/p/caixin-exclusive-ex-employees-of",
+   "published": "2026-12-09",
+   "source_url": "https://caixinchinawatch.substack.com",
+   "topic": "China and Asia",
+   "access": "partial",
+   "summary": "At least 10 former StepFun staff members are challenging a proposed buyback as the company prepares for a Hong Kong IPO, arguing that they have been denied a fair share...",
+   "overlap": []
+  },
+  {
+   "source": "Caixin Global China Watch",
+   "title": "Analysis: In China’s Chip Boom, Designers Won’t Be First to Benefit",
+   "url": "https://caixinchinawatch.substack.com/p/analysis-in-chinas-chip-boom-designers",
+   "published": "2026-12-10",
+   "source_url": "https://caixinchinawatch.substack.com",
+   "topic": "China and Asia",
+   "access": "partial",
+   "summary": "Tighter U.S. restrictions are raising expectations for a domestic semiconductor buildout, but equipment-makers and packaging companies may capture the gains sooner as manufacturers ramp up capacity",
+   "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "direct",
+     "reason": "China is named in the headline."
+    },
+    {
+     "symbol": "NVDA",
+     "strength": "loose",
+     "reason": "NVIDIA is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Caixin Global China Watch",
+   "title": "Free to Read: China Central Bank Chief Warns AI Debt Risks Could Spill Across Borders",
+   "url": "https://caixinchinawatch.substack.com/p/free-to-read-china-central-bank-chief",
+   "published": "2026-12-11",
+   "source_url": "https://caixinchinawatch.substack.com",
+   "topic": "China and Asia",
+   "access": "full",
+   "summary": "Pan Gongsheng.",
+   "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "direct",
+     "reason": "China is named in the headline."
+    }
+   ]
   },
   {
    "source": "ChinaTalk",
@@ -3591,6 +3645,7 @@
  ],
  "reading_quiet": [
   "Chipstrat",
+  "The Chip Letter",
   "Fabricated Knowledge",
   "CTVC"
  ],
@@ -3608,13 +3663,6 @@
    "detail": "Many Chinese delegates at UNCCD COP17 emphasised top-down, technological solutions, while Chinese civil society invoked community-based resource management",
    "source": "Dialogue Earth, 10 Dec",
    "source_url": "https://dialogue.earth/en/climate/china-promotes-its-model-of-desertification-control-in-mongolia/"
-  },
-  {
-   "region": "Europe",
-   "headline": "ABB Wins Key Contract For UK’s First Full-Scale Waste-To-Energy Carbon Capture Plant",
-   "detail": "ABB has secured a technology contract for a landmark UK carbon capture project, strengthening the country’s efforts to…",
-   "source": "Carbon Herald, 11 Dec",
-   "source_url": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/?utm_source=rss&utm_medium=rss&utm_campaign=abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant"
   },
   {
    "region": "Middle East and Africa",
@@ -3639,21 +3687,17 @@
   },
   {
    "region": "Southeast Asia",
-   "headline": "GCC And CACE To Support Indonesia In Unlocking $16.7B Carbon Market Potential",
-   "detail": "Indonesia could generate as much as $16.7 billion annually from carbon trading, according to a senior presidential adviser,…",
-   "source": "Carbon Herald, 11 Dec",
-   "source_url": "https://carbonherald.com/gcc-and-cace-to-support-indonesia-in-unlocking-16-7b-carbon-market-potential/?utm_source=rss&utm_medium=rss&utm_campaign=gcc-and-cace-to-support-indonesia-in-unlocking-16-7b-carbon-market-potential"
+   "headline": "Former egg collectors lead night patrols to save Malaysia’s endangered river turtles",
+   "detail": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who once...",
+   "source": "Mongabay, 11 Dec",
+   "source_url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/"
   }
  ],
  "gaps": [
-  "Irrational Analysis: feed not read (HTTP 403)",
-  "The Chip Letter: feed not read (HTTP 403)",
-  "Caixin Global China Watch: feed not read (HTTP 403)",
-  "Carbon Removal Updates: feed not read (HTTP 403)",
   "MINING.COM: feed not read (HTTP 403)",
+  "Carbon Herald: feed not read (HTTP 202)",
   "Headlines: Arab News not read (HTTP 403)",
   "Headlines: CBC News not read (ReadTimeout)",
-  "Prices not fetched, carried from the previous brief: ^GSPC, ^IXIC, ^DJI, ^RUT, ^VIX, ^TNX, BZ=F, CL=F, NG=F, TTF=F, HG=F, GC=F, SI=F",
   "No scripted source yet, carried from the previous brief: JKM, MTF=F, U3O8, EUA, ALI=F, NICKEL, IRONORE, LITHIUM, COBALT, NDPR, ZW=F, RICE, PALM, UREA, BDI, SCFI, DCI, TANKER, FED, SELIC, BANXICO, ECB, CBRT, SARB, RBI, BOJ, BOK, LPR, BI, BSP, BOT, RBA, USDCLP, USDNGN, USDSAR",
   "Indicators, earnings dates and per-item commentary are not refreshed by the scripted run.",
   "Second sources: FRED for the S&P 500, Nasdaq, Dow, VIX and 10-year yield only; all other prices are from one aggregator.",
@@ -3685,6 +3729,14 @@
    "url": "https://newsletter.chipstrat.com"
   },
   {
+   "name": "Irrational Analysis",
+   "url": "https://irrationalanalysis.substack.com"
+  },
+  {
+   "name": "The Chip Letter",
+   "url": "https://thechipletter.substack.com"
+  },
+  {
    "name": "Culpium (Tim Culpan)",
    "url": "https://www.culpium.com"
   },
@@ -3697,8 +3749,16 @@
    "url": "https://hellochinatech.com"
   },
   {
+   "name": "Caixin Global China Watch",
+   "url": "https://caixinchinawatch.substack.com"
+  },
+  {
    "name": "Dialogue Earth",
    "url": "https://dialogue.earth/en/"
+  },
+  {
+   "name": "Carbon Removal Updates",
+   "url": "https://carbonremovalupdates.substack.com"
   },
   {
    "name": "Semiconductor Engineering",
@@ -3775,10 +3835,6 @@
   {
    "name": "Energy Monitor",
    "url": "https://www.energymonitor.ai"
-  },
-  {
-   "name": "Carbon Herald",
-   "url": "https://carbonherald.com"
   },
   {
    "name": "Climate Home News",
@@ -5295,9 +5351,9 @@
    "name": "Copper to aluminum price ratio",
    "unit": "x",
    "kind": "ratio",
-   "value": 4.32,
+   "value": 4.38,
    "prev": 4.37,
-   "change": -0.05,
+   "change": 0.01,
    "spark": [
     {
      "p": "2026-11-05",
@@ -5377,7 +5433,7 @@
     },
     {
      "p": "2026-12-11",
-     "v": 4.323
+     "v": 4.382
     }
    ],
    "touches": [
@@ -5397,9 +5453,9 @@
    "name": "Copper to gold ratio",
    "unit": "x 1000",
    "kind": "ratio",
-   "value": 1.45,
+   "value": 1.46,
    "prev": 1.49,
-   "change": -0.05,
+   "change": -0.04,
    "spark": [
     {
      "p": "2026-11-05",
@@ -5479,7 +5535,7 @@
     },
     {
      "p": "2026-12-11",
-     "v": 1.447
+     "v": 1.46
     }
    ],
    "touches": [
