@@ -12,6 +12,12 @@ import fetch_prices as fp  # noqa: E402
 
 TE = "https://tradingeconomics.com"
 PAGES = {
+    "BZ=F": "/commodity/brent-crude-oil", "CL=F": "/commodity/crude-oil", "NG=F": "/commodity/natural-gas",
+    "TTF=F": "/commodity/eu-natural-gas", "HG=F": "/commodity/copper", "GC=F": "/commodity/gold",
+    "SI=F": "/commodity/silver", "^VIX": "/vix:ind", "^TNX": "/united-states/government-bond-yield",
+    "^RUT": "/rut:ind",
+}
+_OLD = {
     "ALI=F": "/commodity/aluminum", "NICKEL": "/commodity/nickel", "IRONORE": "/commodity/iron-ore",
     "LITHIUM": "/commodity/lithium", "COBALT": "/commodity/cobalt", "RICE": "/commodity/rice",
     "PALM": "/commodity/palm-oil", "UREA": "/commodity/urea", "ZW=F": "/commodity/wheat",
