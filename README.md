@@ -108,3 +108,17 @@ been generated today (Central time) and whether it is 6 a.m. or later; the first
 publishes, the rest stop in seconds. Sundays are skipped. `build_brief.py --skip-if-current` ends quietly when the new
 data date and edition equal what is already published (a market holiday). Scheduled runs always publish; the old
 `BRIEF_LIVE` variable is no longer used. "Run workflow" by hand is optional and also publishes (tick `dry_run` to test).
+
+## More sources in the scripted run (2026-12-13)
+
+- `scripts/fetch_te.py` reads the one-sentence description on Trading Economics pages for aluminium, nickel, iron ore,
+  lithium, cobalt, rice, palm oil, urea, wheat, coal, uranium, the Baltic Dry Index, EU carbon, USD/CLP, USD/NGN, USD/SAR
+  and the 14 central-bank policy rates. A date more than 3 days off, an unexpected sentence or a price far from the last
+  one recorded leaves the item carried and adds a line to `gaps`. Weekly changes are not on these pages and stay empty.
+  A policy rate that differs from the last brief is shown with a note; its decision date is not on the page.
+- When the investing.com tables are stale or unreadable, `build_brief.py` takes the S&P 500, Nasdaq, Dow, VIX and 10-year
+  yield from FRED, and Brent, WTI and Henry Hub as EIA daily spot prices (labelled spot, not futures), only on an exact
+  data-date match.
+- `src` now names the source actually used on the run instead of keeping the one from the previous brief.
+- Still not scripted: JKM, NdPr, SCFI, Drewry DCI, tanker rates, `indicators` (TSMC, Korea exports, SIA, SEAJ, FAO, WASDE,
+  EIA and GIE gas storage, rigs, NRC, ICSG), earnings dates and per-item commentary.

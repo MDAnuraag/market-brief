@@ -26,7 +26,8 @@ from zoneinfo import ZoneInfo
 import feedparser
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import fetch_prices as fp  # noqa: E402
+import fetch_prices as fp
+import fetch_te as te  # noqa: E402
 
 CT = ZoneInfo("America/Chicago")
 ROOT = Path(__file__).resolve().parent.parent
@@ -181,14 +182,17 @@ def build_groups(wl, prev, results, data_date, prev_date, edition, history, fred
                 else:
                     it["as_of"] = r["as_of"]
                 it.pop("xcheck", None)
-                if it.get("note") and not STATIC_NOTE.match(it["note"]):
+                if it.get("note") and not STATIC_NOTE.match(it["note"]) and not (
+                        g["id"] == "policy_rates" and not r.get("changed")):
                     it.pop("note")
+                if r.get("changed"):
+                    it["note"] = "Rate changed since the previous brief; decision date not read, see the central bank."
                 if r.get("src"):
                     it["src"], it["tier"] = r["src"], "aggregator"
                     if r.get("note"):
                         it["note"] = r["note"]
                 kind = "pp" if sym == "^TNX" else "pct"
-                if it["chg_1m"] is None:  # the page table is too short: try FRED, then our own history
+                if it["chg_1m"] is None and g["id"] != "policy_rates":  # the page table is too short: try FRED, then our own history
                     base, how = None, None
                     target = fp.month_before(d0)
                     if sym in fred:
@@ -201,7 +205,7 @@ def build_groups(wl, prev, results, data_date, prev_date, edition, history, fred
                     if base:
                         it["chg_1m"] = round(r["last"] - base, 3) if kind == "pp" else round((r["last"] / base - 1) * 100, 2)
                         it["note"] = f"1m base from {how}."
-                if "src" not in it:
+                if not r.get("src"):  # always name the source actually used this run, never an inherited one
                     it["src"] = ("European Central Bank (via Frankfurter API mirror)" if sym in fp.ECB_USD or sym in fp.ECB_INVERT
                                  else "Investing.com" if sym in fp.INVESTING else "stockanalysis.com")
                     it["tier"] = "aggregator"
@@ -500,6 +504,9 @@ def main():
                                 "src": name, "note": note}
         except Exception as e:  # noqa: BLE001
             gaps.append(f"FRED {sid} backup for {sym}: not read ({str(e)[:50]})")
+    prev_by_sym = {i["symbol"]: i for g in prev.get("groups", []) for i in g["items"]}
+    te_syms = [x for x in te.PAGES if x in wanted and results.get(x, {}).get("status") != "ok"]
+    results.update(te.collect(te_syms, fetch, data_date, prev_by_sym, lambda sy, t: hist_base(history, sy, t)))
     groups = build_groups(wl, prev, results, data_date, prev.get("data_date", data_date.isoformat()),
                           edition, history, fred, notes)
     n_x = add_xchecks(groups, fred, data_date)
@@ -513,7 +520,7 @@ def main():
     if notes["failed"]:
         gaps.append("Prices not fetched, carried from the previous brief: " + ", ".join(notes["failed"]))
     if notes["carried"]:
-        gaps.append("No scripted source yet, carried from the previous brief: " + ", ".join(notes["carried"]))
+        gaps.append("Not refreshed this run (no readable source), carried from the previous brief: " + ", ".join(notes["carried"]))
     gaps.append("Indicators, earnings dates and per-item commentary are not refreshed by the scripted run.")
     gaps.append("Second sources: FRED for the S&P 500, Nasdaq, Dow, VIX and 10-year yield only; all other prices are from one aggregator.")
     gaps.append("Reading summaries are feed excerpts, headlines are matched by shared words, and climate entries are matched by region keywords.")
