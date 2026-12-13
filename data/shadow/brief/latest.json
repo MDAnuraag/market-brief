@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T08:07:48Z",
+ "generated_at": "2026-12-13T08:21:24Z",
  "data_date": "2026-12-11",
  "edition": "weekday",
- "summary": "Prices are the 11 Dec closes. The S&P 500 rose 0.3% to 7,066.17, with the Nasdaq +1.1% and the Dow -0.3%, and the VIX fell 11.4% to 23.25. Among chip and equipment names, Broadcom led (+8.7%) and MediaTek lagged (-8.2%). Among country and regional funds, Chile led (+2.6%) and Taiwan lagged (-1.0%). In resources, Brent -6.0%, US natural gas -0.1%, European gas -4.5%, gold -0.1%, copper -1.6%. In rates and currencies, the 10-year Treasury yield ended at 4.88% (-0.05 points) and the dollar was flat 0.0% against the yen. Flagged for a closer look: Shell: Down 5.4% in one day, 3.8 times its usual daily swing (about ±1.4%); 0.9 points above the energy companies median; Vestas: Down 16.9% this week, 2.9 times its usual weekly swing (about ±5.7%); 11.5 points below the clean power equipment median.",
+ "summary": "Prices are the 11 Dec closes. The S&P 500 rose 0.3% to 7,066.17, with the Nasdaq +1.1% and the Dow -0.3%. Among chip and equipment names, Broadcom led (+8.7%) and MediaTek lagged (-8.2%). Among country and regional funds, Chile led (+2.6%) and Taiwan lagged (-1.0%). In resources, Brent -6.0%, US natural gas -0.1%, European gas -4.5%, gold +1.1%, copper -1.6%. In rates and currencies, the 10-year Treasury yield ended at 4.90% (-0.01 points) and the dollar was flat 0.0% against the yen. Flagged for a closer look: Shell: Down 5.4% in one day, 3.8 times its usual daily swing (about ±1.4%); 0.9 points above the energy companies median; Vestas: Down 16.9% this week, 2.9 times its usual weekly swing (about ±5.7%); 11.5 points below the clean power equipment median.",
  "groups": [
   {
    "id": "macros",
@@ -12,59 +12,32 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "src": "S&P Dow Jones Indices (via La Nacion/AP table)",
-     "tier": "reported",
+     "src": "S&P Dow Jones Indices (via FRED)",
+     "tier": "aggregator",
      "last": 7066.17,
      "chg_1d": 0.28,
      "chg_1w": -3.16,
-     "chg_1m": -7.26,
-     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
-     "xcheck": {
-      "src": "FRED (St. Louis Fed) - S&P Dow Jones Indices",
-      "tier": "aggregator",
-      "last": 7066.17,
-      "as_of": "2026-12-11",
-      "status": "agree",
-      "detail": "last differs by 0.00% (limit 0.6%)"
-     }
+     "chg_1m": -7.26
     },
     {
      "symbol": "^IXIC",
      "name": "Nasdaq Composite",
-     "src": "Nasdaq (via La Nacion/AP table)",
-     "tier": "reported",
+     "src": "Nasdaq (via FRED)",
+     "tier": "aggregator",
      "last": 23587.96,
      "chg_1d": 1.09,
      "chg_1w": -2.48,
-     "chg_1m": -7.38,
-     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
-     "xcheck": {
-      "src": "FRED (St. Louis Fed) - Nasdaq",
-      "tier": "aggregator",
-      "last": 23587.96,
-      "as_of": "2026-12-11",
-      "status": "agree",
-      "detail": "last differs by 0.00% (limit 0.6%)"
-     }
+     "chg_1m": -7.38
     },
     {
      "symbol": "^DJI",
      "name": "Dow Jones",
-     "src": "S&P Dow Jones Indices (via La Nacion/AP table)",
-     "tier": "reported",
+     "src": "S&P Dow Jones Indices (via FRED)",
+     "tier": "aggregator",
      "last": 48993.88,
      "chg_1d": -0.31,
      "chg_1w": -3.48,
-     "chg_1m": -6.65,
-     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
-     "xcheck": {
-      "src": "FRED (St. Louis Fed) - S&P Dow Jones Indices",
-      "tier": "aggregator",
-      "last": 48993.88,
-      "as_of": "2026-12-11",
-      "status": "agree",
-      "detail": "last differs by 0.00% (limit 0.6%)"
-     }
+     "chg_1m": -6.65
     },
     {
      "symbol": "^RUT",
@@ -74,8 +47,7 @@
      "last": 2646.16,
      "chg_1d": -0.26,
      "chg_1w": -4.57,
-     "chg_1m": -7.03,
-     "note": "1m base from this page's own history."
+     "chg_1m": -7.03
     },
     {
      "symbol": "^VIX",
@@ -83,21 +55,21 @@
      "src": "Cboe (via Trading Economics)",
      "tier": "aggregator",
      "last": 23.25,
-     "chg_1d": -11.36,
+     "chg_1d": null,
      "chg_1w": 7.29,
-     "chg_1m": 32.93,
-     "note": "1m base from FRED (St. Louis Fed), 11 Nov close."
+     "chg_1m": null,
+     "note": "1d not shown (page reports 0); 1w vs the 21.67 recorded in the 4 Dec brief; 1m not available."
     },
     {
      "symbol": "^TNX",
      "name": "10-year Treasury yield",
      "src": "US Treasury / Cboe 10-year yield (via Trading Economics)",
      "tier": "aggregator",
-     "last": 4.883,
-     "chg_1d": -0.046,
-     "chg_1w": -0.139,
-     "chg_1m": -0.097,
-     "note": "1m base from FRED (St. Louis Fed), 10 Nov close."
+     "last": 4.898,
+     "chg_1d": -0.014,
+     "chg_1w": null,
+     "chg_1m": -0.236,
+     "note": "Yield in percent; changes in percentage points. 1w not shown on the page."
     }
    ]
   },
@@ -109,7 +81,7 @@
     {
      "symbol": "SWTSX",
      "name": "Schwab Total Stock Market",
-     "src": "Charles Schwab Asset Management (NAV via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 17.13,
      "chg_1d": 0.23,
@@ -119,7 +91,7 @@
     {
      "symbol": "SWISX",
      "name": "Schwab International Index",
-     "src": "Charles Schwab Asset Management (NAV via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 29.98,
      "chg_1d": -0.03,
@@ -129,7 +101,7 @@
     {
      "symbol": "VOO",
      "name": "Vanguard S&P 500",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 648.43,
      "chg_1d": 0.26,
@@ -139,7 +111,7 @@
     {
      "symbol": "VTI",
      "name": "Vanguard Total Stock Market",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 348.38,
      "chg_1d": 0.26,
@@ -149,7 +121,7 @@
     {
      "symbol": "VXUS",
      "name": "Vanguard Total International",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 78.26,
      "chg_1d": 0.17,
@@ -166,7 +138,7 @@
     {
      "symbol": "TSM",
      "name": "TSMC",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 330.97,
@@ -177,7 +149,7 @@
     {
      "symbol": "NVDA",
      "name": "NVIDIA",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 127.53,
@@ -188,7 +160,7 @@
     {
      "symbol": "AVGO",
      "name": "Broadcom",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 350.8,
@@ -199,7 +171,7 @@
     {
      "symbol": "AMD",
      "name": "AMD",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 420.28,
@@ -210,7 +182,7 @@
     {
      "symbol": "QCOM",
      "name": "Qualcomm",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 155.65,
@@ -221,7 +193,7 @@
     {
      "symbol": "ASML",
      "name": "ASML",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 1313.11,
@@ -232,7 +204,7 @@
     {
      "symbol": "KLAC",
      "name": "KLA",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 142.1,
@@ -243,7 +215,7 @@
     {
      "symbol": "AMAT",
      "name": "Applied Materials",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 309.87,
@@ -254,7 +226,7 @@
     {
      "symbol": "LRCX",
      "name": "Lam Research",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 182.15,
@@ -265,7 +237,7 @@
     {
      "symbol": "ONTO",
      "name": "Onto Innovation",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 172.33,
@@ -276,7 +248,7 @@
     {
      "symbol": "INTC",
      "name": "Intel",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 54.65,
@@ -288,7 +260,7 @@
      "symbol": "005930.KS",
      "name": "Samsung Electronics",
      "region": "East Asia",
-     "src": "Korea Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 175900.0,
@@ -300,7 +272,7 @@
      "symbol": "000660.KS",
      "name": "SK Hynix",
      "region": "East Asia",
-     "src": "Korea Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 1165000.0,
@@ -312,7 +284,7 @@
      "symbol": "8035.T",
      "name": "Tokyo Electron",
      "region": "East Asia",
-     "src": "Tokyo Stock Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 7692.0,
@@ -325,7 +297,7 @@
      "symbol": "ASM.AS",
      "name": "ASM International",
      "region": "Europe",
-     "src": "Euronext Amsterdam",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 616.4,
@@ -338,7 +310,7 @@
      "symbol": "2454.TW",
      "name": "MediaTek",
      "region": "East Asia",
-     "src": "Taiwan Stock Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 3485.0,
@@ -350,7 +322,7 @@
      "symbol": "0981.HK",
      "name": "SMIC",
      "region": "East Asia",
-     "src": "HKEX",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 50.05,
@@ -362,7 +334,7 @@
     {
      "symbol": "MU",
      "name": "Micron",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": "2026-12-17",
      "last": 756.75,
@@ -373,7 +345,7 @@
     {
      "symbol": "TXN",
      "name": "Texas Instruments",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 275.85,
@@ -384,7 +356,7 @@
     {
      "symbol": "MCHP",
      "name": "Microchip Technology",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 59.5,
@@ -395,7 +367,7 @@
     {
      "symbol": "GFS",
      "name": "GlobalFoundries",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 36.91,
@@ -406,7 +378,7 @@
     {
      "symbol": "ENTG",
      "name": "Entegris",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 141.39,
@@ -424,7 +396,7 @@
     {
      "symbol": "AAPL",
      "name": "Apple",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 338.65,
@@ -435,7 +407,7 @@
     {
      "symbol": "MSFT",
      "name": "Microsoft",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 439.91,
@@ -446,7 +418,7 @@
     {
      "symbol": "GOOGL",
      "name": "Alphabet",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 268.85,
@@ -457,7 +429,7 @@
     {
      "symbol": "AMZN",
      "name": "Amazon",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 252.39,
@@ -468,7 +440,7 @@
     {
      "symbol": "META",
      "name": "Meta",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
      "last": 687.34,
@@ -491,9 +463,9 @@
      "tier": "aggregator",
      "last": 84.77,
      "chg_1d": -6.0,
-     "chg_1w": -7.49,
-     "chg_1m": -7.35,
-     "note": "1m base from this page's own history."
+     "chg_1w": -7.0,
+     "chg_1m": -11.53,
+     "note": "Down 6.0% on the day; 1w is the page's \"around 7%\" figure. Lowest since August per Rigzone."
     },
     {
      "symbol": "CL=F",
@@ -503,9 +475,9 @@
      "tier": "aggregator",
      "last": 77.2,
      "chg_1d": -5.75,
-     "chg_1w": -7.16,
-     "chg_1m": -10.27,
-     "note": "1m base from this page's own history."
+     "chg_1w": -7.5,
+     "chg_1m": -13.0,
+     "note": "1w is the page's \"around 7.5%\" figure."
     },
     {
      "symbol": "NG=F",
@@ -513,11 +485,11 @@
      "unit": "USD/MMBtu",
      "src": "CME Group (NYMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3.971,
+     "last": 3.97,
      "chg_1d": -0.08,
-     "chg_1w": 10.8,
-     "chg_1m": 20.7,
-     "note": "1m base from this page's own history."
+     "chg_1w": null,
+     "chg_1m": 18.89,
+     "note": "1w not shown on the page."
     },
     {
      "symbol": "TTF=F",
@@ -525,10 +497,11 @@
      "unit": "EUR/MWh",
      "src": "ICE Endex (via Trading Economics)",
      "tier": "aggregator",
-     "last": 74.666,
+     "last": 74.67,
      "chg_1d": -4.45,
-     "chg_1w": -6.9,
-     "chg_1m": null
+     "chg_1w": null,
+     "chg_1m": -19.07,
+     "note": "EUR/MWh; 1w not shown."
     },
     {
      "symbol": "JKM",
@@ -545,19 +518,18 @@
      "symbol": "MTF=F",
      "name": "Newcastle coal",
      "unit": "USD/t",
-     "src": "ICE Newcastle coal futures (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 159.75,
-     "chg_1d": null,
+     "chg_1d": 0.47,
      "chg_1w": null,
-     "chg_1m": null,
-     "note": "Carried from the 10 Dec brief: no scripted source yet.",
+     "chg_1m": 12.14,
      "as_of": "2026-12-10"
     },
     {
      "symbol": "XOM",
      "name": "Exxon Mobil",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 152.54,
      "chg_1d": -5.26,
@@ -567,7 +539,7 @@
     {
      "symbol": "SHEL",
      "name": "Shell",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 92.55,
      "chg_1d": -5.44,
@@ -577,7 +549,7 @@
     {
      "symbol": "TTE",
      "name": "TotalEnergies",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 81.84,
      "chg_1d": -4.64,
@@ -587,7 +559,7 @@
     {
      "symbol": "CVX",
      "name": "Chevron",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 198.47,
      "chg_1d": -5.53,
@@ -597,7 +569,7 @@
     {
      "symbol": "EQNR",
      "name": "Equinor",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 36.69,
      "chg_1d": -6.9,
@@ -607,7 +579,7 @@
     {
      "symbol": "BP.L",
      "name": "BP",
-     "src": "London Stock Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 541.3,
      "chg_1d": -5.05,
@@ -617,7 +589,7 @@
     {
      "symbol": "PBR",
      "name": "Petrobras",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 15.56,
      "chg_1d": -4.19,
@@ -627,7 +599,7 @@
     {
      "symbol": "COP",
      "name": "ConocoPhillips",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 128.37,
      "chg_1d": -5.05,
@@ -637,7 +609,7 @@
     {
      "symbol": "OXY",
      "name": "Occidental Petroleum",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 50.11,
      "chg_1d": -4.7,
@@ -647,7 +619,7 @@
     {
      "symbol": "SLB",
      "name": "SLB (Schlumberger)",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 44.11,
      "chg_1d": -5.3,
@@ -657,7 +629,7 @@
     {
      "symbol": "2222.SR",
      "name": "Saudi Aramco",
-     "src": "Saudi Exchange (Tadawul)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 26.88,
      "chg_1d": 0.52,
@@ -668,7 +640,7 @@
     {
      "symbol": "RELIANCE.NS",
      "name": "Reliance Industries",
-     "src": "National Stock Exchange of India",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 1284.7,
      "chg_1d": 0.46,
@@ -679,7 +651,7 @@
     {
      "symbol": "LNG",
      "name": "Cheniere Energy",
-     "src": "NYSE American",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 309.21,
      "chg_1d": -3.62,
@@ -697,18 +669,17 @@
      "symbol": "U3O8",
      "name": "Uranium spot",
      "unit": "USD/lb",
-     "src": "Spot uranium (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 90.0,
-     "chg_1d": null,
+     "chg_1d": 0.0,
      "chg_1w": null,
-     "chg_1m": -0.61,
-     "note": "Weekly series, USD/lb; 1d and 1w not shown."
+     "chg_1m": -0.61
     },
     {
      "symbol": "CCJ",
      "name": "Cameco",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 63.53,
      "chg_1d": 1.49,
@@ -718,7 +689,7 @@
     {
      "symbol": "URA",
      "name": "Global X Uranium ETF",
-     "src": "NYSE Arca",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 28.67,
      "chg_1d": 0.7,
@@ -728,7 +699,7 @@
     {
      "symbol": "NXE",
      "name": "NexGen Energy",
-     "src": "Toronto Stock Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 7.14,
      "chg_1d": -1.24,
@@ -738,7 +709,7 @@
     {
      "symbol": "UEC",
      "name": "Uranium Energy",
-     "src": "NYSE American",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 5.16,
      "chg_1d": 2.18,
@@ -748,7 +719,7 @@
     {
      "symbol": "KAP.L",
      "name": "Kazatomprom",
-     "src": "London Stock Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 56.1,
      "chg_1d": -0.71,
@@ -758,7 +729,7 @@
     {
      "symbol": "PDN.AX",
      "name": "Paladin Energy",
-     "src": "Australian Securities Exchange",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 6.89,
      "chg_1d": -4.31,
@@ -769,7 +740,7 @@
     {
      "symbol": "LEU",
      "name": "Centrus Energy",
-     "src": "NYSE American",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 70.94,
      "chg_1d": -4.46,
@@ -779,7 +750,7 @@
     {
      "symbol": "BWXT",
      "name": "BWX Technologies",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 125.85,
      "chg_1d": -0.31,
@@ -789,7 +760,7 @@
     {
      "symbol": "CEG",
      "name": "Constellation Energy",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 225.93,
      "chg_1d": -3.1,
@@ -799,7 +770,7 @@
     {
      "symbol": "VST",
      "name": "Vistra",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 125.45,
      "chg_1d": -4.69,
@@ -817,18 +788,17 @@
      "symbol": "EUA",
      "name": "EU carbon allowance",
      "unit": "EUR/t",
-     "src": "ICE Endex EU ETS (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 82.65,
-     "chg_1d": null,
+     "chg_1d": -0.31,
      "chg_1w": null,
-     "chg_1m": -8.55,
-     "note": "Table row dated Dec/11 on the Trading Economics page; no year or summary sentence."
+     "chg_1m": -8.55
     },
     {
      "symbol": "KRBN",
      "name": "KraneShares Global Carbon Strategy ETF",
-     "src": "NYSE Arca",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 32.09,
      "chg_1d": -0.28,
@@ -845,7 +815,7 @@
     {
      "symbol": "XE",
      "name": "X-energy",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 7.77,
      "chg_1d": 2.91,
@@ -855,7 +825,7 @@
     {
      "symbol": "OKLO",
      "name": "Oklo",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 18.13,
      "chg_1d": -1.47,
@@ -865,7 +835,7 @@
     {
      "symbol": "SMR",
      "name": "NuScale Power",
-     "src": "NYSE",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 2.74,
      "chg_1d": -1.44,
@@ -875,7 +845,7 @@
     {
      "symbol": "NNE",
      "name": "NANO Nuclear Energy",
-     "src": "Nasdaq",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 6.92,
      "chg_1d": -1.28,
@@ -895,71 +865,66 @@
      "unit": "USD/lb",
      "src": "CME Group (COMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 5.464,
-     "chg_1d": -1.59,
-     "chg_1w": -3.39,
-     "chg_1m": -13.13,
-     "note": "1m base from this page's own history."
+     "last": 5.39,
+     "chg_1d": -1.57,
+     "chg_1w": null,
+     "chg_1m": -12.83,
+     "note": "1w not shown."
     },
     {
      "symbol": "ALI=F",
      "name": "Aluminum",
      "unit": "USD/t",
-     "src": "London Metal Exchange (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 2748.75,
-     "chg_1d": null,
+     "chg_1d": -0.48,
      "chg_1w": null,
-     "chg_1m": -8.95,
-     "note": "1d and 1w not shown."
+     "chg_1m": -8.95
     },
     {
      "symbol": "NICKEL",
      "name": "Nickel",
      "unit": "USD/t",
-     "src": "London Metal Exchange (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 15224.25,
-     "chg_1d": null,
+     "chg_1d": -0.95,
      "chg_1w": null,
-     "chg_1m": -6.11,
-     "note": "Page summary 15,224.25; its table row showed 15,355. 1d and 1w not shown."
+     "chg_1m": -6.11
     },
     {
      "symbol": "IRONORE",
      "name": "Iron ore",
      "unit": "USD/t",
-     "src": "Dalian/Singapore 62% Fe benchmark (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 90.39,
-     "chg_1d": null,
+     "chg_1d": -0.65,
      "chg_1w": null,
-     "chg_1m": -1.32,
-     "note": "1d and 1w not shown."
+     "chg_1m": -1.32
     },
     {
      "symbol": "LITHIUM",
      "name": "Lithium carbonate",
      "unit": "CNY/t",
-     "src": "China spot lithium carbonate (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 85600.0,
-     "chg_1d": null,
+     "chg_1d": -1.21,
      "chg_1w": null,
-     "chg_1m": -5.57,
-     "note": "CNY/t; 1d and 1w not shown."
+     "chg_1m": -5.57
     },
     {
      "symbol": "COBALT",
      "name": "Cobalt",
      "unit": "USD/t",
-     "src": "Fastmarkets/LME (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 49585.0,
-     "chg_1d": null,
+     "chg_1d": 0.0,
      "chg_1w": null,
-     "chg_1m": null,
-     "note": "Carried from the 10 Dec brief: no scripted source yet.",
+     "chg_1m": 47.9,
      "as_of": "2026-12-10"
     },
     {
@@ -979,11 +944,11 @@
      "unit": "USD/oz",
      "src": "CME Group (COMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3743.7,
-     "chg_1d": -0.06,
-     "chg_1w": -1.05,
-     "chg_1m": -6.42,
-     "note": "1m base from this page's own history."
+     "last": 3725.94,
+     "chg_1d": 1.15,
+     "chg_1w": -2.0,
+     "chg_1m": -3.88,
+     "note": "1w is the page's \"around 2%\" loss."
     },
     {
      "symbol": "SI=F",
@@ -991,16 +956,16 @@
      "unit": "USD/oz",
      "src": "CME Group (COMEX) (via Trading Economics)",
      "tier": "aggregator",
-     "last": 43.682,
-     "chg_1d": -1.45,
-     "chg_1w": -5.29,
-     "chg_1m": -16.0,
-     "note": "1m base from this page's own history."
+     "last": 43.78,
+     "chg_1d": 1.6,
+     "chg_1w": -7.0,
+     "chg_1m": -12.46,
+     "note": "1w is the page's \"around 7%\" loss."
     },
     {
      "symbol": "FCX",
      "name": "Freeport-McMoRan",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 51.04,
      "chg_1d": -0.62,
@@ -1010,7 +975,7 @@
     {
      "symbol": "BHP",
      "name": "BHP Group",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 73.93,
      "chg_1d": 0.12,
@@ -1020,7 +985,7 @@
     {
      "symbol": "RIO",
      "name": "Rio Tinto",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 79.06,
      "chg_1d": 0.96,
@@ -1030,7 +995,7 @@
     {
      "symbol": "VALE",
      "name": "Vale",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 10.08,
      "chg_1d": 1.41,
@@ -1040,7 +1005,7 @@
     {
      "symbol": "GLEN.L",
      "name": "Glencore",
-     "src": "London Stock Exchange (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 474.2,
      "chg_1d": -0.9,
@@ -1050,7 +1015,7 @@
     {
      "symbol": "SCCO",
      "name": "Southern Copper",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 143.75,
      "chg_1d": -0.35,
@@ -1060,7 +1025,7 @@
     {
      "symbol": "AA",
      "name": "Alcoa",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 35.73,
      "chg_1d": 2.2,
@@ -1070,7 +1035,7 @@
     {
      "symbol": "ALB",
      "name": "Albemarle",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 78.61,
      "chg_1d": 0.58,
@@ -1080,7 +1045,7 @@
     {
      "symbol": "MP",
      "name": "MP Materials",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 35.23,
      "chg_1d": -2.92,
@@ -1090,7 +1055,7 @@
     {
      "symbol": "AI.PA",
      "name": "Air Liquide",
-     "src": "Euronext Paris (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 184.84,
      "chg_1d": -0.95,
@@ -1101,7 +1066,7 @@
     {
      "symbol": "LIN",
      "name": "Linde",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 504.56,
      "chg_1d": -0.67,
@@ -1111,7 +1076,7 @@
     {
      "symbol": "APD",
      "name": "Air Products",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 294.32,
      "chg_1d": -1.18,
@@ -1128,7 +1093,7 @@
     {
      "symbol": "DOW",
      "name": "Dow",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 25.61,
      "chg_1d": -5.18,
@@ -1138,7 +1103,7 @@
     {
      "symbol": "LYB",
      "name": "LyondellBasell",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 47.41,
      "chg_1d": -5.93,
@@ -1148,7 +1113,7 @@
     {
      "symbol": "DD",
      "name": "DuPont",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 154.78,
      "chg_1d": 1.79,
@@ -1158,7 +1123,7 @@
     {
      "symbol": "BAS.DE",
      "name": "BASF",
-     "src": "Frankfurt Stock Exchange (FRA listing) (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 49.25,
      "chg_1d": -2.84,
@@ -1168,7 +1133,7 @@
     {
      "symbol": "2010.SR",
      "name": "SABIC",
-     "src": "Saudi Exchange (Tadawul) (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 49.72,
      "chg_1d": 0.85,
@@ -1187,55 +1152,51 @@
      "symbol": "ZW=F",
      "name": "Wheat",
      "unit": "USc/bu",
-     "src": "CBOT (CME Group) (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 534.75,
      "chg_1d": -1.16,
      "chg_1w": null,
-     "chg_1m": -8.47,
-     "note": "Table row; the page summary said 541 flat, so treat with care. 1w not shown."
+     "chg_1m": -8.47
     },
     {
      "symbol": "RICE",
      "name": "Rice",
      "unit": "USD/cwt",
-     "src": "CBOT (CME Group) (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 18.51,
-     "chg_1d": null,
+     "chg_1d": 0.35,
      "chg_1w": null,
-     "chg_1m": -0.8,
-     "note": "USD/cwt rough rice; 1d and 1w not shown."
+     "chg_1m": -0.78
     },
     {
      "symbol": "PALM",
      "name": "Palm oil",
      "unit": "MYR/t",
-     "src": "Bursa Malaysia (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 4263.0,
-     "chg_1d": null,
+     "chg_1d": 0.02,
      "chg_1w": null,
-     "chg_1m": -3.99,
-     "note": "MYR/t; 1d and 1w not shown."
+     "chg_1m": -3.99
     },
     {
      "symbol": "UREA",
      "name": "Urea",
      "unit": "USD/t",
-     "src": "Granular urea, Middle East/Egypt (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 400.0,
-     "chg_1d": null,
+     "chg_1d": 0.76,
      "chg_1w": null,
-     "chg_1m": null,
-     "note": "Carried from the 10 Dec brief: no scripted source yet.",
+     "chg_1m": -6.1,
      "as_of": "2026-12-10"
     },
     {
      "symbol": "DE",
      "name": "Deere",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 629.22,
      "chg_1d": -0.84,
@@ -1245,7 +1206,7 @@
     {
      "symbol": "NTR",
      "name": "Nutrien",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 64.36,
      "chg_1d": -2.76,
@@ -1255,7 +1216,7 @@
     {
      "symbol": "MOS",
      "name": "Mosaic",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 20.67,
      "chg_1d": -0.1,
@@ -1265,7 +1226,7 @@
     {
      "symbol": "ADM",
      "name": "Archer-Daniels-Midland",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 61.86,
      "chg_1d": -1.9,
@@ -1275,7 +1236,7 @@
     {
      "symbol": "BG",
      "name": "Bunge",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 87.86,
      "chg_1d": -2.61,
@@ -1285,7 +1246,7 @@
     {
      "symbol": "CTVA",
      "name": "Corteva",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 7.75,
      "chg_1d": -0.77,
@@ -1295,7 +1256,7 @@
     {
      "symbol": "CF",
      "name": "CF Industries",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 107.03,
      "chg_1d": -7.39,
@@ -1305,7 +1266,7 @@
     {
      "symbol": "YAR.OL",
      "name": "Yara",
-     "src": "Euronext Oslo (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 383.6,
      "chg_1d": 0.92,
@@ -1323,13 +1284,12 @@
     {
      "symbol": "BDI",
      "name": "Baltic Dry Index",
-     "src": "Baltic Exchange (via Trading Economics)",
+     "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 3247,
+     "last": 3247.0,
      "chg_1d": -0.79,
-     "chg_1w": -1.5,
-     "chg_1m": 7.52,
-     "note": "1w is the page's \"around 1.5%\" fall."
+     "chg_1w": null,
+     "chg_1m": 7.52
     },
     {
      "symbol": "SCFI",
@@ -1369,7 +1329,7 @@
     {
      "symbol": "BDRY",
      "name": "Dry bulk freight futures ETF",
-     "src": "NYSE Arca (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 13.67,
      "chg_1d": 1.41,
@@ -1379,7 +1339,7 @@
     {
      "symbol": "IYT",
      "name": "Transportation ETF",
-     "src": "NYSE Arca (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 79.83,
      "chg_1d": 1.59,
@@ -1389,7 +1349,7 @@
     {
      "symbol": "MAERSK-B.CO",
      "name": "A.P. Moller-Maersk",
-     "src": "Nasdaq Copenhagen (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 20810.0,
      "chg_1d": -2.57,
@@ -1399,7 +1359,7 @@
     {
      "symbol": "ZIM",
      "name": "ZIM Integrated Shipping",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 32.0,
      "chg_1d": -1.75,
@@ -1409,7 +1369,7 @@
     {
      "symbol": "HLAG.DE",
      "name": "Hapag-Lloyd",
-     "src": "Frankfurt Stock Exchange (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 131.1,
      "chg_1d": -2.24,
@@ -1419,7 +1379,7 @@
     {
      "symbol": "1919.HK",
      "name": "COSCO Shipping Holdings",
-     "src": "HKEX (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 16.83,
      "chg_1d": -2.43,
@@ -1429,7 +1389,7 @@
     {
      "symbol": "FDX",
      "name": "FedEx",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 297.66,
      "chg_1d": -0.79,
@@ -1439,7 +1399,7 @@
     {
      "symbol": "UPS",
      "name": "UPS",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 109.63,
      "chg_1d": 0.37,
@@ -1457,7 +1417,7 @@
      "symbol": "EWZ",
      "name": "Brazil",
      "region": "Americas",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 30.24,
      "chg_1d": 0.27,
@@ -1468,7 +1428,7 @@
      "symbol": "EWW",
      "name": "Mexico",
      "region": "Americas",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 70.24,
      "chg_1d": 0.3,
@@ -1479,7 +1439,7 @@
      "symbol": "ECH",
      "name": "Chile",
      "region": "Americas",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 35.0,
      "chg_1d": 2.61,
@@ -1490,7 +1450,7 @@
      "symbol": "ARGT",
      "name": "Argentina",
      "region": "Americas",
-     "src": "Global X fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 68.98,
      "chg_1d": 1.07,
@@ -1501,7 +1461,7 @@
      "symbol": "VGK",
      "name": "Europe",
      "region": "Europe",
-     "src": "Vanguard fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 84.14,
      "chg_1d": -0.04,
@@ -1512,7 +1472,7 @@
      "symbol": "EPOL",
      "name": "Poland",
      "region": "Europe",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 39.48,
      "chg_1d": 0.3,
@@ -1523,7 +1483,7 @@
      "symbol": "TUR",
      "name": "Turkey",
      "region": "Europe",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 28.93,
      "chg_1d": 0.38,
@@ -1534,7 +1494,7 @@
      "symbol": "KSA",
      "name": "Saudi Arabia",
      "region": "Middle East and Africa",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 35.17,
      "chg_1d": 0.11,
@@ -1545,7 +1505,7 @@
      "symbol": "UAE",
      "name": "United Arab Emirates",
      "region": "Middle East and Africa",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 23.1,
      "chg_1d": 1.32,
@@ -1556,7 +1516,7 @@
      "symbol": "EZA",
      "name": "South Africa",
      "region": "Middle East and Africa",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 60.6,
      "chg_1d": 1.42,
@@ -1567,7 +1527,7 @@
      "symbol": "AFK",
      "name": "Africa",
      "region": "Middle East and Africa",
-     "src": "VanEck fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 24.07,
      "chg_1d": 0.8,
@@ -1578,7 +1538,7 @@
      "symbol": "INDA",
      "name": "India",
      "region": "South Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 53.31,
      "chg_1d": 1.64,
@@ -1589,7 +1549,7 @@
      "symbol": "EWJ",
      "name": "Japan",
      "region": "East Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 87.23,
      "chg_1d": 0.14,
@@ -1600,7 +1560,7 @@
      "symbol": "EWY",
      "name": "South Korea",
      "region": "East Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 142.39,
      "chg_1d": -0.38,
@@ -1611,7 +1571,7 @@
      "symbol": "EWT",
      "name": "Taiwan",
      "region": "East Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 82.39,
      "chg_1d": -0.97,
@@ -1622,7 +1582,7 @@
      "symbol": "MCHI",
      "name": "China",
      "region": "East Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 47.42,
      "chg_1d": 1.63,
@@ -1633,7 +1593,7 @@
      "symbol": "EIDO",
      "name": "Indonesia",
      "region": "Southeast Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 10.41,
      "chg_1d": -0.76,
@@ -1644,7 +1604,7 @@
      "symbol": "VNM",
      "name": "Vietnam",
      "region": "Southeast Asia",
-     "src": "VanEck fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 15.89,
      "chg_1d": -0.5,
@@ -1655,7 +1615,7 @@
      "symbol": "THD",
      "name": "Thailand",
      "region": "Southeast Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 64.96,
      "chg_1d": 0.22,
@@ -1666,7 +1626,7 @@
      "symbol": "EPHE",
      "name": "Philippines",
      "region": "Southeast Asia",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 21.63,
      "chg_1d": 0.19,
@@ -1677,7 +1637,7 @@
      "symbol": "EWA",
      "name": "Australia",
      "region": "Oceania",
-     "src": "iShares fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 27.38,
      "chg_1d": -0.65,
@@ -1688,7 +1648,7 @@
      "symbol": "VWO",
      "name": "Emerging markets, broad",
      "region": "Broad emerging",
-     "src": "Vanguard fund, exchange close via stockanalysis.com",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 53.07,
      "chg_1d": 0.7,
@@ -1707,10 +1667,10 @@
      "name": "US Federal Reserve",
      "unit": "%",
      "region": "Americas",
-     "src": "Federal Reserve (FOMC statement, 9 Dec); Trading Economics confirms",
-     "tier": "official",
+     "src": "Federal Reserve (via Trading Economics)",
+     "tier": "aggregator",
      "last": 4.25,
-     "chg_1d": 0,
+     "chg_1d": 0.0,
      "chg_1w": 0.25,
      "chg_1m": 0.25,
      "as_of": "2026-12-09",
@@ -1721,12 +1681,12 @@
      "name": "Brazil central bank (Selic)",
      "unit": "%",
      "region": "Americas",
-     "src": "Trading Economics (Banco Central do Brasil decision)",
+     "src": "Banco Central do Brasil (via Trading Economics)",
      "tier": "aggregator",
      "last": 13.75,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-12-09",
      "note": "Held at 13.75 on 9 Dec. Last move: 25 bp cut 16 Sep."
     },
@@ -1735,12 +1695,12 @@
      "name": "Banco de Mexico",
      "unit": "%",
      "region": "Americas",
-     "src": "Trading Economics (Banco de Mexico decision)",
+     "src": "Banco de Mexico (via Trading Economics)",
      "tier": "aggregator",
      "last": 6.25,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-11-05",
      "note": "25 bp cut from 6.50 on 5 Nov. Next decision 17 Dec."
     },
@@ -1749,12 +1709,12 @@
      "name": "European Central Bank",
      "unit": "%",
      "region": "Europe",
-     "src": "Trading Economics (European Central Bank decision)",
+     "src": "European Central Bank (via Trading Economics)",
      "tier": "aggregator",
      "last": 2.65,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-10-29",
      "note": "Held on 29 Oct. Last move: hike 10 Sep. Next decision 17 Dec."
     },
@@ -1763,35 +1723,26 @@
      "name": "Central Bank of Turkey",
      "unit": "%",
      "region": "Europe",
-     "src": "Trading Economics (Central Bank of Turkey decision)",
+     "src": "Central Bank of the Republic of Turkey (via Trading Economics)",
      "tier": "aggregator",
      "last": 36.0,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-12-10",
-     "note": "Held at 36 on 10 Dec. Last move: 100 bp cut 22 Oct. Next decision 21 Jan.",
-     "xcheck": {
-      "src": "Central Bank of the Republic of Turkiye (decision notice DUY2026-53, 10 Dec 2026)",
-      "tier": "official",
-      "last": 36.0,
-      "chg_1w": 0,
-      "as_of": "2026-12-10",
-      "status": "agree",
-      "detail": "last differs by 0.00% (limit 0.6%); week change differs by 0.00 points (limit 1.0)"
-     }
+     "note": "Held at 36 on 10 Dec. Last move: 100 bp cut 22 Oct. Next decision 21 Jan."
     },
     {
      "symbol": "SARB",
      "name": "South African Reserve Bank",
      "unit": "%",
      "region": "Middle East and Africa",
-     "src": "Trading Economics (South African Reserve Bank decision)",
+     "src": "South African Reserve Bank (via Trading Economics)",
      "tier": "aggregator",
      "last": 7.25,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-11-19",
      "note": "Held on 19 Nov. Last move: hike 23 Sep. Next decision 28 Jan."
     },
@@ -1800,11 +1751,11 @@
      "name": "Reserve Bank of India",
      "unit": "%",
      "region": "South Asia",
-     "src": "Reserve Bank of India (MPC press release)",
-     "tier": "official",
+     "src": "Reserve Bank of India (via Trading Economics)",
+     "tier": "aggregator",
      "last": 6.0,
-     "chg_1d": 0,
-     "chg_1w": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
      "chg_1m": 0.5,
      "as_of": "2026-12-04",
      "note": "Raised 50 bp from 5.50 on 4 Dec. Next decision 5 Feb."
@@ -1814,12 +1765,12 @@
      "name": "Bank of Japan",
      "unit": "%",
      "region": "East Asia",
-     "src": "Trading Economics (Bank of Japan decision)",
+     "src": "Bank of Japan (via Trading Economics)",
      "tier": "aggregator",
      "last": 1.25,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-10-30",
      "note": "Held on 30 Oct. Next decision 18 Dec."
     },
@@ -1828,11 +1779,11 @@
      "name": "Bank of Korea",
      "unit": "%",
      "region": "East Asia",
-     "src": "Trading Economics (Bank of Korea decision)",
+     "src": "Bank of Korea (via Trading Economics)",
      "tier": "aggregator",
      "last": 3.25,
-     "chg_1d": 0,
-     "chg_1w": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
      "chg_1m": 0.25,
      "as_of": "2026-11-26",
      "note": "Raised 25 bp from 3.00 on 26 Nov. Next decision 15 Jan."
@@ -1842,12 +1793,12 @@
      "name": "People's Bank of China",
      "unit": "%",
      "region": "East Asia",
-     "src": "Trading Economics (People's Bank of China fixing)",
+     "src": "People's Bank of China (via Trading Economics)",
      "tier": "aggregator",
      "last": 3.0,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-11-20",
      "note": "Unchanged at the 20 Nov fixing. Next fixing 21 Dec."
     },
@@ -1856,11 +1807,11 @@
      "name": "Bank Indonesia",
      "unit": "%",
      "region": "Southeast Asia",
-     "src": "Trading Economics (Bank Indonesia decision)",
+     "src": "Bank Indonesia (via Trading Economics)",
      "tier": "aggregator",
      "last": 6.0,
-     "chg_1d": 0,
-     "chg_1w": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
      "chg_1m": 0.25,
      "as_of": "2026-11-18",
      "note": "Raised 25 bp from 5.75 on 18 Nov. Next decision 16 Dec."
@@ -1870,12 +1821,12 @@
      "name": "Bangko Sentral ng Pilipinas",
      "unit": "%",
      "region": "Southeast Asia",
-     "src": "Trading Economics (Bangko Sentral ng Pilipinas decision)",
+     "src": "Bangko Sentral ng Pilipinas (via Trading Economics)",
      "tier": "aggregator",
      "last": 5.5,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-10-22",
      "note": "Last move: hike 22 Oct. Next decision 17 Dec."
     },
@@ -1884,12 +1835,12 @@
      "name": "Bank of Thailand",
      "unit": "%",
      "region": "Southeast Asia",
-     "src": "Trading Economics (Bank of Thailand decision)",
+     "src": "Bank of Thailand (via Trading Economics)",
      "tier": "aggregator",
      "last": 1.0,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-10-28",
      "note": "Held on 28 Oct. Next decision 23 Dec."
     },
@@ -1898,12 +1849,12 @@
      "name": "Reserve Bank of Australia",
      "unit": "%",
      "region": "Oceania",
-     "src": "Trading Economics (Reserve Bank of Australia decision)",
+     "src": "Reserve Bank of Australia (via Trading Economics)",
      "tier": "aggregator",
      "last": 4.85,
-     "chg_1d": 0,
-     "chg_1w": 0,
-     "chg_1m": 0,
+     "chg_1d": 0.0,
+     "chg_1w": 0.0,
+     "chg_1m": 0.0,
      "as_of": "2026-12-08",
      "note": "Held at 4.85 on 8 Dec. Last move: hike 3 Nov. Next decision 9 Feb."
     }
@@ -1919,7 +1870,7 @@
      "name": "Brazil real",
      "unit": "BRL per USD",
      "region": "Americas",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 5.7373,
      "chg_1d": 0.44,
@@ -1931,20 +1882,19 @@
      "name": "Chile peso",
      "unit": "CLP per USD",
      "region": "Americas",
-     "src": "Trading Economics (market quote)",
+     "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
      "last": 1022.95,
      "chg_1d": -1.41,
      "chg_1w": null,
-     "chg_1m": 2.85,
-     "note": "1w not shown on the page."
+     "chg_1m": 2.85
     },
     {
      "symbol": "USDMXN",
      "name": "Mexico peso",
      "unit": "MXN per USD",
      "region": "Americas",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 19.9094,
      "chg_1d": 0.45,
@@ -1956,7 +1906,7 @@
      "name": "Euro",
      "unit": "USD per EUR",
      "region": "Europe",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 1.082,
      "chg_1d": -0.32,
@@ -1968,7 +1918,7 @@
      "name": "Turkey lira",
      "unit": "TRY per USD",
      "region": "Europe",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 51.207,
      "chg_1d": 0.21,
@@ -1980,7 +1930,7 @@
      "name": "South Africa rand",
      "unit": "ZAR per USD",
      "region": "Middle East and Africa",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 17.473,
      "chg_1d": 0.3,
@@ -1992,33 +1942,31 @@
      "name": "Nigeria naira",
      "unit": "NGN per USD",
      "region": "Middle East and Africa",
-     "src": "Trading Economics (market quote)",
+     "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 1368.37,
-     "chg_1d": -0.01,
+     "last": 1368.54,
+     "chg_1d": 0.0,
      "chg_1w": null,
-     "chg_1m": 1.78,
-     "note": "1w not shown; page text and table differ slightly (1,368.54 vs 1,368.37)."
+     "chg_1m": 1.79
     },
     {
      "symbol": "USDSAR",
      "name": "Saudi riyal",
      "unit": "SAR per USD",
      "region": "Middle East and Africa",
-     "src": "Trading Economics (market quote)",
+     "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
      "last": 3.7535,
      "chg_1d": 0.09,
      "chg_1w": null,
-     "chg_1m": 0.01,
-     "note": "Pegged near 3.75; 1w not shown."
+     "chg_1m": 0.01
     },
     {
      "symbol": "USDINR",
      "name": "India rupee",
      "unit": "INR per USD",
      "region": "South Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 92.42,
      "chg_1d": -0.39,
@@ -2030,7 +1978,7 @@
      "name": "Japan yen",
      "unit": "JPY per USD",
      "region": "East Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 161.2,
      "chg_1d": 0.0,
@@ -2042,7 +1990,7 @@
      "name": "Korea won",
      "unit": "KRW per USD",
      "region": "East Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 1325.5,
      "chg_1d": 0.25,
@@ -2054,7 +2002,7 @@
      "name": "China yuan",
      "unit": "CNY per USD",
      "region": "East Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 6.6806,
      "chg_1d": 0.13,
@@ -2066,7 +2014,7 @@
      "name": "Indonesia rupiah",
      "unit": "IDR per USD",
      "region": "Southeast Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 18391,
      "chg_1d": 0.05,
@@ -2078,7 +2026,7 @@
      "name": "Philippines peso",
      "unit": "PHP per USD",
      "region": "Southeast Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 64.041,
      "chg_1d": -0.02,
@@ -2090,7 +2038,7 @@
      "name": "Thailand baht",
      "unit": "THB per USD",
      "region": "Southeast Asia",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 33.96,
      "chg_1d": 0.27,
@@ -2102,7 +2050,7 @@
      "name": "Australia dollar",
      "unit": "USD per AUD",
      "region": "Oceania",
-     "src": "European Central Bank (euro reference rates, via Frankfurter API)",
+     "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
      "last": 0.65334,
      "chg_1d": -0.78,
@@ -2119,7 +2067,7 @@
     {
      "symbol": "ESGU",
      "name": "ESG US equity",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 154.6,
      "chg_1d": 0.21,
@@ -2129,7 +2077,7 @@
     {
      "symbol": "ESGD",
      "name": "ESG developed ex-US",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 97.59,
      "chg_1d": -0.11,
@@ -2139,7 +2087,7 @@
     {
      "symbol": "ESGE",
      "name": "ESG emerging markets",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 46.58,
      "chg_1d": 0.69,
@@ -2149,7 +2097,7 @@
     {
      "symbol": "CRBN",
      "name": "Low-carbon global equity",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 236.58,
      "chg_1d": 0.19,
@@ -2159,7 +2107,7 @@
     {
      "symbol": "DSI",
      "name": "Social index",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 128.61,
      "chg_1d": -0.05,
@@ -2169,7 +2117,7 @@
     {
      "symbol": "GRNB",
      "name": "Green bonds (USD)",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 23.31,
      "chg_1d": 0.17,
@@ -2179,7 +2127,7 @@
     {
      "symbol": "BGRN",
      "name": "Green bonds (global)",
-     "src": "NYSE Arca / Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 45.96,
      "chg_1d": 0.09,
@@ -2196,7 +2144,7 @@
     {
      "symbol": "ICLN",
      "name": "Clean energy, global",
-     "src": "iShares fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 14.4,
      "chg_1d": 0.63,
@@ -2206,7 +2154,7 @@
     {
      "symbol": "TAN",
      "name": "Solar",
-     "src": "Invesco fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 36.58,
      "chg_1d": 1.11,
@@ -2216,7 +2164,7 @@
     {
      "symbol": "FAN",
      "name": "Wind",
-     "src": "First Trust fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 21.01,
      "chg_1d": -0.38,
@@ -2226,7 +2174,7 @@
     {
      "symbol": "PBW",
      "name": "Clean energy, small cap",
-     "src": "Invesco fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 21.23,
      "chg_1d": -0.14,
@@ -2236,7 +2184,7 @@
     {
      "symbol": "PHO",
      "name": "Water, US",
-     "src": "Invesco fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 75.7,
      "chg_1d": 0.53,
@@ -2246,7 +2194,7 @@
     {
      "symbol": "CGW",
      "name": "Water, global",
-     "src": "Invesco fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 64.52,
      "chg_1d": 0.44,
@@ -2256,7 +2204,7 @@
     {
      "symbol": "LIT",
      "name": "Lithium and batteries",
-     "src": "Global X fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 54.34,
      "chg_1d": 0.67,
@@ -2266,7 +2214,7 @@
     {
      "symbol": "REMX",
      "name": "Rare earths and strategic metals",
-     "src": "VanEck fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 44.32,
      "chg_1d": -0.11,
@@ -2276,7 +2224,7 @@
     {
      "symbol": "COPX",
      "name": "Copper miners",
-     "src": "Global X fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 60.99,
      "chg_1d": 0.41,
@@ -2286,7 +2234,7 @@
     {
      "symbol": "PICK",
      "name": "Metals and mining, global",
-     "src": "iShares fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 49.3,
      "chg_1d": -0.22,
@@ -2296,7 +2244,7 @@
     {
      "symbol": "IGF",
      "name": "Infrastructure, global",
-     "src": "iShares fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 64.55,
      "chg_1d": -0.98,
@@ -2306,7 +2254,7 @@
     {
      "symbol": "PAVE",
      "name": "Infrastructure, US",
-     "src": "Global X fund, exchange close (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 51.47,
      "chg_1d": 1.0,
@@ -2316,7 +2264,7 @@
     {
      "symbol": "FSLR",
      "name": "First Solar",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 144.56,
      "chg_1d": 2.71,
@@ -2326,7 +2274,7 @@
     {
      "symbol": "ENPH",
      "name": "Enphase Energy",
-     "src": "Nasdaq (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 20.28,
      "chg_1d": 2.94,
@@ -2336,7 +2284,7 @@
     {
      "symbol": "BE",
      "name": "Bloom Energy",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 175.94,
      "chg_1d": -2.42,
@@ -2354,7 +2302,7 @@
      "symbol": "NEE",
      "name": "NextEra Energy",
      "region": "Americas",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 80.04,
      "chg_1d": -2.9,
@@ -2365,7 +2313,7 @@
      "symbol": "BEP",
      "name": "Brookfield Renewable",
      "region": "Americas",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 33.53,
      "chg_1d": 0.27,
@@ -2376,7 +2324,7 @@
      "symbol": "ORSTED.CO",
      "name": "Orsted",
      "region": "Europe",
-     "src": "Nasdaq Copenhagen (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 152.1,
      "chg_1d": 0.76,
@@ -2388,7 +2336,7 @@
      "symbol": "VWS.CO",
      "name": "Vestas",
      "region": "Europe",
-     "src": "Nasdaq Copenhagen (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 154.8,
      "chg_1d": -4.53,
@@ -2399,7 +2347,7 @@
      "symbol": "SU.PA",
      "name": "Schneider Electric",
      "region": "Europe",
-     "src": "Euronext Paris (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 226.0,
      "chg_1d": -1.12,
@@ -2411,7 +2359,7 @@
      "symbol": "VIE.PA",
      "name": "Veolia",
      "region": "Europe",
-     "src": "Euronext Paris (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 35.96,
      "chg_1d": -0.28,
@@ -2423,7 +2371,7 @@
      "symbol": "XYL",
      "name": "Xylem",
      "region": "Americas",
-     "src": "NYSE (via stockanalysis.com)",
+     "src": "stockanalysis.com",
      "tier": "aggregator",
      "last": 96.09,
      "chg_1d": 0.0,
@@ -2536,34 +2484,6 @@
    "overlap": []
   },
   {
-   "story": "India, US eye final trade deal breakthrough at G20",
-   "date": "2026-12-13",
-   "summary": "Reported by Economic Times, South China Morning Post.",
-   "coverage": [
-    {
-     "outlet": "Economic Times",
-     "region": "South Asia",
-     "title": "India, US eye final trade deal breakthrough at G20",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms",
-     "kind": "press"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "East Asia",
-     "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
-     "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "INDA",
-     "strength": "direct",
-     "reason": "India is named in the headline."
-    }
-   ]
-  },
-  {
    "story": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
    "date": "2026-12-12",
    "summary": "The deal assuages fears among bondholders that Merlin might seek to restructure its liabilities.",
@@ -2584,6 +2504,34 @@
     }
    ],
    "overlap": []
+  },
+  {
+   "story": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+   "date": "2026-12-13",
+   "summary": "The two countries announced the closure of negotiations for the CEPA during Prime Minister Narendra Modi's visit to Ottawa",
+   "coverage": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+     "kind": "press"
+    },
+    {
+     "outlet": "Economic Times",
+     "region": "South Asia",
+     "title": "'India-Canada trade pact to boost potash imports'",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
+     "kind": "press"
+    }
+   ],
+   "overlap": [
+    {
+     "symbol": "INDA",
+     "strength": "direct",
+     "reason": "India is named in the headline."
+    }
+   ]
   }
  ],
  "reading": [
@@ -2618,17 +2566,6 @@
    "topic": "Chips",
    "access": "teaser",
    "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics.",
-   "overlap": []
-  },
-  {
-   "source": "Irrational Analysis",
-   "title": "Engineering-Driven Matrimonial Analysis",
-   "url": "https://irrationalanalysis.substack.com/p/engineering-driven-matrimonial-analysis",
-   "published": "2026-12-10",
-   "source_url": "https://irrationalanalysis.substack.com",
-   "topic": "Chips",
-   "access": "full",
-   "summary": "A fresh look at Marvell and Lumentum merger.",
    "overlap": []
   },
   {
@@ -3310,21 +3247,37 @@
    ]
   },
   {
-   "source": "Carbon Removal Updates",
-   "title": "CARBON REMOVAL WEEKLY SUMMARY (30 NOVEMBER - 06 DECEMBER 2026)-WEEK#49",
-   "url": "https://carbonremovalupdates.substack.com/p/carbon-removal-weekly-summary-30-ea1",
-   "published": "2026-12-07",
-   "source_url": "https://carbonremovalupdates.substack.com",
+   "source": "Carbon Herald",
+   "title": "ADM Carbon Capture Expansion Advances As EPA Opens Public Review",
+   "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review/?utm_source=rss&utm_medium=rss&utm_campaign=adm-carbon-capture-expansion-advances-as-epa-opens-public-review",
+   "published": "2026-12-11",
+   "source_url": "https://carbonherald.com",
    "topic": "Climate and policy",
-   "access": "full",
-   "summary": "Links to recent scientific papers, web posts, upcoming events, job opportunities, podcasts, and event recordings, etc. on Carbon Dioxide Removal Technology",
-   "overlap": [
-    {
-     "symbol": "EWY",
-     "strength": "loose",
-     "reason": "South Korea is named in the feed excerpt."
-    }
-   ]
+   "access": "teaser",
+   "summary": "Archer Daniels Midland‘s (ADM) carbon capture and storage (CCS) expansion in Decatur, Illinois, has entered a significant regulatory…",
+   "overlap": []
+  },
+  {
+   "source": "Carbon Herald",
+   "title": "ABB Wins Key Contract For UK’s First Full-Scale Waste-To-Energy Carbon Capture Plant",
+   "url": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/?utm_source=rss&utm_medium=rss&utm_campaign=abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant",
+   "published": "2026-12-11",
+   "source_url": "https://carbonherald.com",
+   "topic": "Climate and policy",
+   "access": "teaser",
+   "summary": "ABB has secured a technology contract for a landmark UK carbon capture project, strengthening the country’s efforts to…",
+   "overlap": []
+  },
+  {
+   "source": "Carbon Herald",
+   "title": "Iodine Number Is Not Enough: Specifying Activated Carbon For CO2 And VOC Removal",
+   "url": "https://carbonherald.com/iodine-number-is-not-enough-specifying-activated-carbon-for-co2-and-voc-removal/?utm_source=rss&utm_medium=rss&utm_campaign=iodine-number-is-not-enough-specifying-activated-carbon-for-co2-and-voc-removal",
+   "published": "2026-12-11",
+   "source_url": "https://carbonherald.com",
+   "topic": "Climate and policy",
+   "access": "teaser",
+   "summary": "Working capacity, humidity tolerance and bed design decide whether the plant stays online; a single datasheet number does…",
+   "overlap": []
   },
   {
    "source": "Climate Home News",
@@ -3446,56 +3399,6 @@
    "access": "full",
    "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’...",
    "overlap": []
-  },
-  {
-   "source": "Caixin Global China Watch",
-   "title": "Caixin Exclusive: Ex-Employees of Chinese AI Startup Sue Over Stock Options",
-   "url": "https://caixinchinawatch.substack.com/p/caixin-exclusive-ex-employees-of",
-   "published": "2026-12-09",
-   "source_url": "https://caixinchinawatch.substack.com",
-   "topic": "China and Asia",
-   "access": "partial",
-   "summary": "At least 10 former StepFun staff members are challenging a proposed buyback as the company prepares for a Hong Kong IPO, arguing that they have been denied a fair share...",
-   "overlap": []
-  },
-  {
-   "source": "Caixin Global China Watch",
-   "title": "Analysis: In China’s Chip Boom, Designers Won’t Be First to Benefit",
-   "url": "https://caixinchinawatch.substack.com/p/analysis-in-chinas-chip-boom-designers",
-   "published": "2026-12-10",
-   "source_url": "https://caixinchinawatch.substack.com",
-   "topic": "China and Asia",
-   "access": "partial",
-   "summary": "Tighter U.S. restrictions are raising expectations for a domestic semiconductor buildout, but equipment-makers and packaging companies may capture the gains sooner as manufacturers ramp up capacity",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "direct",
-     "reason": "China is named in the headline."
-    },
-    {
-     "symbol": "NVDA",
-     "strength": "loose",
-     "reason": "NVIDIA is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Caixin Global China Watch",
-   "title": "Free to Read: China Central Bank Chief Warns AI Debt Risks Could Spill Across Borders",
-   "url": "https://caixinchinawatch.substack.com/p/free-to-read-china-central-bank-chief",
-   "published": "2026-12-11",
-   "source_url": "https://caixinchinawatch.substack.com",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "Pan Gongsheng.",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "direct",
-     "reason": "China is named in the headline."
-    }
-   ]
   },
   {
    "source": "ChinaTalk",
@@ -3645,7 +3548,6 @@
  ],
  "reading_quiet": [
   "Chipstrat",
-  "The Chip Letter",
   "Fabricated Knowledge",
   "CTVC"
  ],
@@ -3663,6 +3565,13 @@
    "detail": "Many Chinese delegates at UNCCD COP17 emphasised top-down, technological solutions, while Chinese civil society invoked community-based resource management",
    "source": "Dialogue Earth, 10 Dec",
    "source_url": "https://dialogue.earth/en/climate/china-promotes-its-model-of-desertification-control-in-mongolia/"
+  },
+  {
+   "region": "Europe",
+   "headline": "ABB Wins Key Contract For UK’s First Full-Scale Waste-To-Energy Carbon Capture Plant",
+   "detail": "ABB has secured a technology contract for a landmark UK carbon capture project, strengthening the country’s efforts to…",
+   "source": "Carbon Herald, 11 Dec",
+   "source_url": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/?utm_source=rss&utm_medium=rss&utm_campaign=abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant"
   },
   {
    "region": "Middle East and Africa",
@@ -3687,18 +3596,22 @@
   },
   {
    "region": "Southeast Asia",
-   "headline": "Former egg collectors lead night patrols to save Malaysia’s endangered river turtles",
-   "detail": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who once...",
-   "source": "Mongabay, 11 Dec",
-   "source_url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/"
+   "headline": "GCC And CACE To Support Indonesia In Unlocking $16.7B Carbon Market Potential",
+   "detail": "Indonesia could generate as much as $16.7 billion annually from carbon trading, according to a senior presidential adviser,…",
+   "source": "Carbon Herald, 11 Dec",
+   "source_url": "https://carbonherald.com/gcc-and-cace-to-support-indonesia-in-unlocking-16-7b-carbon-market-potential/?utm_source=rss&utm_medium=rss&utm_campaign=gcc-and-cace-to-support-indonesia-in-unlocking-16-7b-carbon-market-potential"
   }
  ],
  "gaps": [
+  "Irrational Analysis: feed not read (HTTP 403)",
+  "The Chip Letter: feed not read (HTTP 403)",
+  "Caixin Global China Watch: feed not read (HTTP 403)",
+  "Carbon Removal Updates: feed not read (HTTP 403)",
   "MINING.COM: feed not read (HTTP 403)",
-  "Carbon Herald: feed not read (HTTP 202)",
   "Headlines: Arab News not read (HTTP 403)",
   "Headlines: CBC News not read (ReadTimeout)",
-  "No scripted source yet, carried from the previous brief: JKM, MTF=F, U3O8, EUA, ALI=F, NICKEL, IRONORE, LITHIUM, COBALT, NDPR, ZW=F, RICE, PALM, UREA, BDI, SCFI, DCI, TANKER, FED, SELIC, BANXICO, ECB, CBRT, SARB, RBI, BOJ, BOK, LPR, BI, BSP, BOT, RBA, USDCLP, USDNGN, USDSAR",
+  "Prices not fetched, carried from the previous brief: ^RUT, ^VIX, ^TNX, BZ=F, CL=F, NG=F, TTF=F, HG=F, GC=F, SI=F",
+  "Not refreshed this run (no readable source), carried from the previous brief: JKM, NDPR, SCFI, DCI, TANKER",
   "Indicators, earnings dates and per-item commentary are not refreshed by the scripted run.",
   "Second sources: FRED for the S&P 500, Nasdaq, Dow, VIX and 10-year yield only; all other prices are from one aggregator.",
   "Reading summaries are feed excerpts, headlines are matched by shared words, and climate entries are matched by region keywords."
@@ -3729,14 +3642,6 @@
    "url": "https://newsletter.chipstrat.com"
   },
   {
-   "name": "Irrational Analysis",
-   "url": "https://irrationalanalysis.substack.com"
-  },
-  {
-   "name": "The Chip Letter",
-   "url": "https://thechipletter.substack.com"
-  },
-  {
    "name": "Culpium (Tim Culpan)",
    "url": "https://www.culpium.com"
   },
@@ -3749,16 +3654,8 @@
    "url": "https://hellochinatech.com"
   },
   {
-   "name": "Caixin Global China Watch",
-   "url": "https://caixinchinawatch.substack.com"
-  },
-  {
    "name": "Dialogue Earth",
    "url": "https://dialogue.earth/en/"
-  },
-  {
-   "name": "Carbon Removal Updates",
-   "url": "https://carbonremovalupdates.substack.com"
   },
   {
    "name": "Semiconductor Engineering",
@@ -3835,6 +3732,10 @@
   {
    "name": "Energy Monitor",
    "url": "https://www.energymonitor.ai"
+  },
+  {
+   "name": "Carbon Herald",
+   "url": "https://carbonherald.com"
   },
   {
    "name": "Climate Home News",
@@ -5351,9 +5252,9 @@
    "name": "Copper to aluminum price ratio",
    "unit": "x",
    "kind": "ratio",
-   "value": 4.38,
+   "value": 4.32,
    "prev": 4.37,
-   "change": 0.01,
+   "change": -0.05,
    "spark": [
     {
      "p": "2026-11-05",
@@ -5433,7 +5334,7 @@
     },
     {
      "p": "2026-12-11",
-     "v": 4.382
+     "v": 4.323
     }
    ],
    "touches": [
@@ -5453,9 +5354,9 @@
    "name": "Copper to gold ratio",
    "unit": "x 1000",
    "kind": "ratio",
-   "value": 1.46,
+   "value": 1.45,
    "prev": 1.49,
-   "change": -0.04,
+   "change": -0.05,
    "spark": [
     {
      "p": "2026-11-05",
@@ -5535,7 +5436,7 @@
     },
     {
      "p": "2026-12-11",
-     "v": 1.46
+     "v": 1.447
     }
    ],
    "touches": [
@@ -5615,12 +5516,12 @@
  },
  "quality": {
   "tiers": {
-   "official": 3,
-   "reported": 5,
-   "aggregator": 195
+   "official": 1,
+   "reported": 2,
+   "aggregator": 200
   },
-  "cross_checked": 4,
-  "agreed": 4,
+  "cross_checked": 0,
+  "agreed": 0,
   "differed": 0,
   "flags_confirmed": 0,
   "flags_total": 5,
