@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T08:21:24Z",
+ "generated_at": "2026-12-13T09:52:32Z",
  "data_date": "2026-12-11",
  "edition": "weekday",
  "summary": "Prices are the 11 Dec closes. The S&P 500 rose 0.3% to 7,066.17, with the Nasdaq +1.1% and the Dow -0.3%. Among chip and equipment names, Broadcom led (+8.7%) and MediaTek lagged (-8.2%). Among country and regional funds, Chile led (+2.6%) and Taiwan lagged (-1.0%). In resources, Brent -6.0%, US natural gas -0.1%, European gas -4.5%, gold +1.1%, copper -1.6%. In rates and currencies, the 10-year Treasury yield ended at 4.90% (-0.01 points) and the dollar was flat 0.0% against the yen. Flagged for a closer look: Shell: Down 5.4% in one day, 3.8 times its usual daily swing (about ±1.4%); 0.9 points above the energy companies median; Vestas: Down 16.9% this week, 2.9 times its usual weekly swing (about ±5.7%); 11.5 points below the clean power equipment median.",
@@ -12,12 +12,21 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "src": "S&P Dow Jones Indices (via FRED)",
+     "src": "Investing.com",
      "tier": "aggregator",
      "last": 7066.17,
      "chg_1d": 0.28,
      "chg_1w": -3.16,
-     "chg_1m": -7.26
+     "chg_1m": -7.26,
+     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
+     "xcheck": {
+      "src": "FRED (St. Louis Fed) - S&P Dow Jones Indices",
+      "tier": "aggregator",
+      "last": 7066.17,
+      "as_of": "2026-12-11",
+      "status": "agree",
+      "detail": "last differs by 0.00% (limit 0.6%)"
+     }
     },
     {
      "symbol": "^IXIC",
@@ -32,22 +41,32 @@
     {
      "symbol": "^DJI",
      "name": "Dow Jones",
-     "src": "S&P Dow Jones Indices (via FRED)",
+     "src": "Investing.com",
      "tier": "aggregator",
      "last": 48993.88,
      "chg_1d": -0.31,
      "chg_1w": -3.48,
-     "chg_1m": -6.65
+     "chg_1m": -6.65,
+     "note": "1m base from FRED (St. Louis Fed), 11 Nov close.",
+     "xcheck": {
+      "src": "FRED (St. Louis Fed) - S&P Dow Jones Indices",
+      "tier": "aggregator",
+      "last": 48993.88,
+      "as_of": "2026-12-11",
+      "status": "agree",
+      "detail": "last differs by 0.00% (limit 0.6%)"
+     }
     },
     {
      "symbol": "^RUT",
      "name": "Russell 2000",
-     "src": "FTSE Russell (via La Nacion/AP table)",
-     "tier": "reported",
+     "src": "Investing.com",
+     "tier": "aggregator",
      "last": 2646.16,
      "chg_1d": -0.26,
      "chg_1w": -4.57,
-     "chg_1m": -7.03
+     "chg_1m": -7.03,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "^VIX",
@@ -63,13 +82,12 @@
     {
      "symbol": "^TNX",
      "name": "10-year Treasury yield",
-     "src": "US Treasury / Cboe 10-year yield (via Trading Economics)",
+     "src": "US Department of the Treasury (via Trading Economics)",
      "tier": "aggregator",
-     "last": 4.898,
-     "chg_1d": -0.014,
+     "last": 4.9,
+     "chg_1d": -0.01,
      "chg_1w": null,
-     "chg_1m": -0.236,
-     "note": "Yield in percent; changes in percentage points. 1w not shown on the page."
+     "chg_1m": -0.24
     }
    ]
   },
@@ -463,33 +481,31 @@
      "tier": "aggregator",
      "last": 84.77,
      "chg_1d": -6.0,
-     "chg_1w": -7.0,
-     "chg_1m": -11.53,
-     "note": "Down 6.0% on the day; 1w is the page's \"around 7%\" figure. Lowest since August per Rigzone."
+     "chg_1w": null,
+     "chg_1m": -11.53
     },
     {
      "symbol": "CL=F",
      "name": "WTI crude",
      "unit": "USD/bbl",
-     "src": "CME Group (NYMEX) (via Trading Economics)",
+     "src": "CME Group, NYMEX (via Trading Economics)",
      "tier": "aggregator",
      "last": 77.2,
      "chg_1d": -5.75,
-     "chg_1w": -7.5,
-     "chg_1m": -13.0,
-     "note": "1w is the page's \"around 7.5%\" figure."
+     "chg_1w": null,
+     "chg_1m": -13.0
     },
     {
      "symbol": "NG=F",
      "name": "Henry Hub gas",
      "unit": "USD/MMBtu",
-     "src": "CME Group (NYMEX) (via Trading Economics)",
+     "src": "Investing.com",
      "tier": "aggregator",
-     "last": 3.97,
+     "last": 3.971,
      "chg_1d": -0.08,
-     "chg_1w": null,
-     "chg_1m": 18.89,
-     "note": "1w not shown on the page."
+     "chg_1w": 10.8,
+     "chg_1m": 20.7,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "TTF=F",
@@ -500,8 +516,7 @@
      "last": 74.67,
      "chg_1d": -4.45,
      "chg_1w": null,
-     "chg_1m": -19.07,
-     "note": "EUR/MWh; 1w not shown."
+     "chg_1m": -19.07
     },
     {
      "symbol": "JKM",
@@ -863,13 +878,13 @@
      "symbol": "HG=F",
      "name": "Copper",
      "unit": "USD/lb",
-     "src": "CME Group (COMEX) (via Trading Economics)",
+     "src": "Investing.com",
      "tier": "aggregator",
-     "last": 5.39,
-     "chg_1d": -1.57,
-     "chg_1w": null,
-     "chg_1m": -12.83,
-     "note": "1w not shown."
+     "last": 5.464,
+     "chg_1d": -1.59,
+     "chg_1w": -3.39,
+     "chg_1m": -13.13,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "ALI=F",
@@ -942,25 +957,23 @@
      "symbol": "GC=F",
      "name": "Gold",
      "unit": "USD/oz",
-     "src": "CME Group (COMEX) (via Trading Economics)",
+     "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
      "last": 3725.94,
      "chg_1d": 1.15,
-     "chg_1w": -2.0,
-     "chg_1m": -3.88,
-     "note": "1w is the page's \"around 2%\" loss."
+     "chg_1w": null,
+     "chg_1m": -3.88
     },
     {
      "symbol": "SI=F",
      "name": "Silver",
      "unit": "USD/oz",
-     "src": "CME Group (COMEX) (via Trading Economics)",
+     "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
      "last": 43.78,
      "chg_1d": 1.6,
-     "chg_1w": -7.0,
-     "chg_1m": -12.46,
-     "note": "1w is the page's \"around 7%\" loss."
+     "chg_1w": null,
+     "chg_1m": -12.46
     },
     {
      "symbol": "FCX",
@@ -2383,6 +2396,35 @@
  ],
  "headlines": [
   {
+   "story": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+   "date": "2026-12-13",
+   "summary": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+   "coverage": [
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+     "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+     "kind": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East and Africa",
+     "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+     "kind": "press"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "East Asia",
+     "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+     "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
    "story": "Trump confirms meeting with Modi at G20 summit",
    "date": "2026-12-13",
    "summary": "Reported by Economic Times, CNBC, Japan Times.",
@@ -2406,6 +2448,56 @@
      "region": "East Asia",
      "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
+   "story": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+   "date": "2026-12-13",
+   "summary": "Australia were on ⁠307 for 6 when the draw was called in the final session, with Carey on 60 and Cummins on 151-ball 16.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East and Africa",
+     "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+     "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+     "kind": "press"
+    },
+    {
+     "outlet": "ABC News Australia",
+     "region": "Oceania",
+     "title": "Cummins and Carey help Australia salvage draw against New Zealand",
+     "url": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002",
+     "kind": "press"
+    }
+   ],
+   "overlap": [
+    {
+     "symbol": "EWA",
+     "strength": "direct",
+     "reason": "Australia is named in the headline."
+    }
+   ]
+  },
+  {
+   "story": "US’s Vance tells CEOs that ‘era of globalism is over’",
+   "date": "2026-12-13",
+   "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East and Africa",
+     "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+     "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+     "kind": "press"
+    },
+    {
+     "outlet": "Japan Times",
+     "region": "East Asia",
+     "title": "Vance tells U.S. executives at G20 ‘era of globalism is over’",
+     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/",
      "kind": "press"
     }
    ],
@@ -2440,28 +2532,6 @@
    ]
   },
   {
-   "story": "Israelis hold rival rallies for and against Eisenkot’s new government",
-   "date": "2026-12-13",
-   "summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
-   "coverage": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East and Africa",
-     "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
-     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "ABC News Australia",
-     "region": "Oceania",
-     "title": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv",
-     "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
-     "kind": "press"
-    }
-   ],
-   "overlap": []
-  },
-  {
    "story": "Trump signs funding bill to avoid government shutdown",
    "date": "2026-12-13",
    "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
@@ -2482,56 +2552,6 @@
     }
    ],
    "overlap": []
-  },
-  {
-   "story": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
-   "date": "2026-12-12",
-   "summary": "The deal assuages fears among bondholders that Merlin might seek to restructure its liabilities.",
-   "coverage": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
-     "url": "https://www.straitstimes.com/business/lego-owner-to-buy-blackstone-and-cppib-out-of-legoland-park-firm",
-     "kind": "press"
-    },
-    {
-     "outlet": "BBC News",
-     "region": "Europe",
-     "title": "Lego owner set to take over UK theme park giant",
-     "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-     "kind": "press"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
-   "date": "2026-12-13",
-   "summary": "The two countries announced the closure of negotiations for the CEPA during Prime Minister Narendra Modi's visit to Ottawa",
-   "coverage": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
-     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
-     "kind": "press"
-    },
-    {
-     "outlet": "Economic Times",
-     "region": "South Asia",
-     "title": "'India-Canada trade pact to boost potash imports'",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "INDA",
-     "strength": "direct",
-     "reason": "India is named in the headline."
-    }
-   ]
   }
  ],
  "reading": [
@@ -2991,6 +3011,23 @@
   },
   {
    "source": "Container News",
+   "title": "Premier Alliance schedules FE4 return via Suez Canal",
+   "url": "https://container-news.com/premier-alliance-schedules-fe4-return-via-suez-canal/",
+   "published": "2026-12-13",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "The Premier Alliance is set to complete the return of its Far East–North Europe services to the Suez Canal route, with the FE4 service scheduled to resume transits in both...",
+   "overlap": [
+    {
+     "symbol": "VGK",
+     "strength": "loose",
+     "reason": "Europe is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Container News",
    "title": "SITC shifts slot allocation to ONE’s new JTV service",
    "url": "https://container-news.com/sitc-shifts-slot-allocation-to-ones-new-jtv-service/",
    "published": "2026-12-13",
@@ -3020,23 +3057,6 @@
      "symbol": "INDA",
      "strength": "loose",
      "reason": "India is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Container News",
-   "title": "Darwin port reports lower financial results",
-   "url": "https://container-news.com/darwin-port-reports-lower-financial-results/",
-   "published": "2026-12-13",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Landbridge, the owner of Darwin Port, has said it is pleased with the port’s operating performance in the 2026 financial year, which produced EBITDA of US$36.3 million. Terry O’Connor, Non-Executive...",
-   "overlap": [
-    {
-     "symbol": "EWA",
-     "strength": "loose",
-     "reason": "Australia is named in the feed excerpt."
     }
    ]
   },
@@ -3610,7 +3630,7 @@
   "MINING.COM: feed not read (HTTP 403)",
   "Headlines: Arab News not read (HTTP 403)",
   "Headlines: CBC News not read (ReadTimeout)",
-  "Prices not fetched, carried from the previous brief: ^RUT, ^VIX, ^TNX, BZ=F, CL=F, NG=F, TTF=F, HG=F, GC=F, SI=F",
+  "Prices not fetched, carried from the previous brief: ^VIX",
   "Not refreshed this run (no readable source), carried from the previous brief: JKM, NDPR, SCFI, DCI, TANKER",
   "Indicators, earnings dates and per-item commentary are not refreshed by the scripted run.",
   "Second sources: FRED for the S&P 500, Nasdaq, Dow, VIX and 10-year yield only; all other prices are from one aggregator.",
@@ -5252,9 +5272,9 @@
    "name": "Copper to aluminum price ratio",
    "unit": "x",
    "kind": "ratio",
-   "value": 4.32,
+   "value": 4.38,
    "prev": 4.37,
-   "change": -0.05,
+   "change": 0.01,
    "spark": [
     {
      "p": "2026-11-05",
@@ -5334,7 +5354,7 @@
     },
     {
      "p": "2026-12-11",
-     "v": 4.323
+     "v": 4.382
     }
    ],
    "touches": [
@@ -5354,9 +5374,9 @@
    "name": "Copper to gold ratio",
    "unit": "x 1000",
    "kind": "ratio",
-   "value": 1.45,
+   "value": 1.47,
    "prev": 1.49,
-   "change": -0.05,
+   "change": -0.03,
    "spark": [
     {
      "p": "2026-11-05",
@@ -5436,7 +5456,7 @@
     },
     {
      "p": "2026-12-11",
-     "v": 1.447
+     "v": 1.466
     }
    ],
    "touches": [
@@ -5517,11 +5537,11 @@
  "quality": {
   "tiers": {
    "official": 1,
-   "reported": 2,
-   "aggregator": 200
+   "reported": 1,
+   "aggregator": 201
   },
-  "cross_checked": 0,
-  "agreed": 0,
+  "cross_checked": 2,
+  "agreed": 2,
   "differed": 0,
   "flags_confirmed": 0,
   "flags_total": 5,

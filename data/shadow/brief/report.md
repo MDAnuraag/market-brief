@@ -1,7 +1,7 @@
 ## Scripted brief (dry run) for 2026-12-11, weekday
 
 - Validation by update_logs.py: passed
-- Items: 205, priced: 203, fetched this run: 190, second-sourced: 0
+- Items: 205, priced: 203, fetched this run: 199, second-sourced: 2
 - Flags: 5; headlines: 6; reading: 75; climate: 7; quiet feeds: 3
 - Reading feeds read: 30; headline feeds read: 18 of 20
 
@@ -16,7 +16,7 @@ Prices are the 11 Dec closes. The S&P 500 rose 0.3% to 7,066.17, with the Nasdaq
 - MINING.COM: feed not read (HTTP 403)
 - Headlines: Arab News not read (HTTP 403)
 - Headlines: CBC News not read (ReadTimeout)
-- Prices not fetched, carried from the previous brief: ^RUT, ^VIX, ^TNX, BZ=F, CL=F, NG=F, TTF=F, HG=F, GC=F, SI=F
+- Prices not fetched, carried from the previous brief: ^VIX
 - Not refreshed this run (no readable source), carried from the previous brief: JKM, NDPR, SCFI, DCI, TANKER
 - Indicators, earnings dates and per-item commentary are not refreshed by the scripted run.
 - Second sources: FRED for the S&P 500, Nasdaq, Dow, VIX and 10-year yield only; all other prices are from one aggregator.
