@@ -79,6 +79,21 @@ very much many most each both here your you our are was has had for and the but 
 FRED = {"^GSPC": "SP500", "^IXIC": "NASDAQCOM", "^DJI": "DJIA", "^VIX": "VIXCLS", "^TNX": "DGS10"}
 FRED_NAME = {"^GSPC": "S&P Dow Jones Indices", "^IXIC": "Nasdaq", "^DJI": "S&P Dow Jones Indices",
              "^VIX": "Cboe", "^TNX": "US Department of the Treasury"}
+# When the price page for one of these is stale or unreadable, FRED is used as the main source instead of carrying
+# yesterday's number. Only an exact data-date match is accepted. Oil and gas here are EIA daily spot prices, not futures.
+FRED_BACKUP = {
+    "^GSPC": ("SP500", "S&P Dow Jones Indices (via FRED)", "pct", None),
+    "^IXIC": ("NASDAQCOM", "Nasdaq (via FRED)", "pct", None),
+    "^DJI": ("DJIA", "S&P Dow Jones Indices (via FRED)", "pct", None),
+    "^VIX": ("VIXCLS", "Cboe (via FRED)", "pct", None),
+    "^TNX": ("DGS10", "US Department of the Treasury (via FRED)", "pp", None),
+    "BZ=F": ("DCOILBRENTEU", "US Energy Information Administration (via FRED)", "pct",
+             "EIA daily Brent spot price, not the front-month future."),
+    "CL=F": ("DCOILWTICO", "US Energy Information Administration (via FRED)", "pct",
+             "EIA daily WTI spot price, not the front-month future."),
+    "NG=F": ("DHHNGSP", "US Energy Information Administration (via FRED)", "pct",
+             "EIA daily Henry Hub spot price, not the front-month future."),
+}
 STATIC_NOTE = re.compile(r"^(Quoted in [A-Za-z ]+|Priced in [A-Z]{3}|[A-Z]{3}|GBX \(pence\)|USD GDR)\.?$")
 
 
@@ -168,6 +183,10 @@ def build_groups(wl, prev, results, data_date, prev_date, edition, history, fred
                 it.pop("xcheck", None)
                 if it.get("note") and not STATIC_NOTE.match(it["note"]):
                     it.pop("note")
+                if r.get("src"):
+                    it["src"], it["tier"] = r["src"], "aggregator"
+                    if r.get("note"):
+                        it["note"] = r["note"]
                 kind = "pp" if sym == "^TNX" else "pct"
                 if it["chg_1m"] is None:  # the page table is too short: try FRED, then our own history
                     base, how = None, None
@@ -209,7 +228,7 @@ def add_xchecks(groups, fred, data_date):
         for it in g["items"]:
             sym = it["symbol"]
             rows = fred.get(sym)
-            if not rows or it.get("last") is None or it.get("as_of"):
+            if not rows or it.get("last") is None or it.get("as_of") or "FRED" in (it.get("src") or ""):
                 continue
             hit = [v for d, v in rows if d == data_date]
             if hit:
@@ -468,6 +487,19 @@ def main():
             fred[sym] = fred_rows(fetch, sid)
         except Exception as e:  # noqa: BLE001
             gaps.append(f"FRED {sid}: not read ({str(e)[:50]})")
+    wanted = {i["symbol"] for _, i in items}
+    backup_syms = [sym for sym in FRED_BACKUP if sym in wanted and not (
+        results.get(sym, {}).get("status") == "ok" and results[sym].get("as_of") == data_date.isoformat())]
+    for sym in backup_syms:
+        sid, name, kind, note = FRED_BACKUP[sym]
+        try:
+            rows = fred.get(sym) or fred_rows(fetch, sid)
+            m = fp.metrics(rows, data_date, kind)
+            if m and m["as_of"] == data_date.isoformat():
+                results[sym] = {"status": "ok", **{k: m[k] for k in ("last", "chg_1d", "chg_1w", "chg_1m", "as_of")},
+                                "src": name, "note": note}
+        except Exception as e:  # noqa: BLE001
+            gaps.append(f"FRED {sid} backup for {sym}: not read ({str(e)[:50]})")
     groups = build_groups(wl, prev, results, data_date, prev.get("data_date", data_date.isoformat()),
                           edition, history, fred, notes)
     n_x = add_xchecks(groups, fred, data_date)
