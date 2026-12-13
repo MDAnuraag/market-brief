@@ -14,7 +14,15 @@ import re
 
 TE = "https://tradingeconomics.com"
 CTRY = "Trading Economics (benchmark market, CFD)"
-PAGES = {  # symbol: (path, kind, source name)
+PAGES = {  # symbol: (path, kind, source name); kind c = price page, r = policy rate, y = bond yield
+    "BZ=F": ("/commodity/brent-crude-oil", "c", "ICE Futures Europe (via Trading Economics)"),
+    "CL=F": ("/commodity/crude-oil", "c", "CME Group, NYMEX (via Trading Economics)"),
+    "NG=F": ("/commodity/natural-gas", "c", "CME Group, NYMEX (via Trading Economics)"),
+    "TTF=F": ("/commodity/eu-natural-gas", "c", "ICE Endex (via Trading Economics)"),
+    "HG=F": ("/commodity/copper", "c", "CME Group, COMEX (via Trading Economics)"),
+    "GC=F": ("/commodity/gold", "c", "CME Group, COMEX (via Trading Economics)"),
+    "SI=F": ("/commodity/silver", "c", "CME Group, COMEX (via Trading Economics)"),
+    "^TNX": ("/united-states/government-bond-yield", "y", "US Department of the Treasury (via Trading Economics)"),
     "ALI=F": ("/commodity/aluminum", "c", CTRY), "NICKEL": ("/commodity/nickel", "c", CTRY),
     "IRONORE": ("/commodity/iron-ore", "c", CTRY), "LITHIUM": ("/commodity/lithium", "c", CTRY),
     "COBALT": ("/commodity/cobalt", "c", CTRY), "RICE": ("/commodity/rice", "c", CTRY),
@@ -42,10 +50,13 @@ PAGES = {  # symbol: (path, kind, source name)
 }
 
 PRICE = re.compile(r"\b(?:rose|fell|traded|gained|dropped|climbed|declined|increased|decreased|edged \w+)\b[^.]{0,40}?"
-                   r"\b(?:to|at)\s+([\d,]+(?:\.\d+)?)\s*([A-Za-z/]*(?: Points)?)\s+on\s+([A-Z][a-z]+ \d{1,2}, \d{4})"
+                   r"\b(?:to|at)\s+([\d,]+(?:\.\d+)?)\s*([A-Za-z/.]*(?: Points)?)\s+on\s+([A-Z][a-z]+ \d{1,2}, \d{4})"
                    r"(?:,\s+(up|down)\s+([\d.]+)%)?")
 MONTH = re.compile(r"Over the past month,[^%]*?\b(fallen|risen|weakened|strengthened|remained flat|gained|lost|declined|"
                    r"increased|decreased)\b\s*([\d.]+)?")
+YIELD = re.compile(r"\b(?:to|at)\s+([\d.]+)%\s+on\s+([A-Z][a-z]+ \d{1,2}, \d{4}),\s+marking a ([\d.]+) percentage points?"
+                   r" (increase|decrease)")
+YMONTH = re.compile(r"Over the past month, the yield has (fallen|risen) by ([\d.]+) points")
 RATE = re.compile(r"last recorded at ([\d.]+) percent")
 NEG = {"fallen", "strengthened", "lost", "declined", "decreased"}
 
@@ -75,6 +86,19 @@ def parse_commodity(text, data_date):
     return {"last": last, "chg_1d": d1, "chg_1w": None, "chg_1m": d1m, "as_of": day.isoformat()}
 
 
+def parse_yield(text, data_date):
+    m = YIELD.search(text)
+    if not m:
+        raise ValueError("description not in the expected shape")
+    day = dt.datetime.strptime(m.group(2), "%B %d, %Y").date()
+    if not 0 <= (data_date - day).days <= 3:
+        raise ValueError(f"page is dated {day}, not within 3 days of {data_date}")
+    mm = YMONTH.search(text)
+    return {"last": float(m.group(1)), "chg_1d": (1 if m.group(4) == "increase" else -1) * float(m.group(3)),
+            "chg_1w": None, "chg_1m": None if not mm else (-1 if mm.group(1) == "fallen" else 1) * float(mm.group(2)),
+            "as_of": day.isoformat()}
+
+
 def collect(symbols, fetch, data_date, prev_items, base_of):
     """Return {symbol: result}. `base_of(sym, target_date)` gives an earlier recorded level (or None)."""
     out = {}
@@ -82,8 +106,8 @@ def collect(symbols, fetch, data_date, prev_items, base_of):
         path, kind, src = PAGES[sym]
         try:
             text = meta(fetch.get(TE + path).text)
-            if kind == "c":
-                r = parse_commodity(text, data_date)
+            if kind in ("c", "y"):
+                r = (parse_commodity if kind == "c" else parse_yield)(text, data_date)
                 prev = (prev_items.get(sym) or {}).get("last")
                 if prev and not (1 / 3 < r["last"] / prev < 3):
                     raise ValueError(f"{r['last']} is far from the last recorded {prev}; unit or page changed?")

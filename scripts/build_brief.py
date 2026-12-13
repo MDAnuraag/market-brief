@@ -492,6 +492,10 @@ def main():
         except Exception as e:  # noqa: BLE001
             gaps.append(f"FRED {sid}: not read ({str(e)[:50]})")
     wanted = {i["symbol"] for _, i in items}
+    prev_by_sym = {i["symbol"]: i for g in prev.get("groups", []) for i in g["items"]}
+    te_syms = [x for x in te.PAGES if x in wanted and not (
+        results.get(x, {}).get("status") == "ok" and results[x].get("as_of") == data_date.isoformat())]
+    results.update(te.collect(te_syms, fetch, data_date, prev_by_sym, lambda sy, t: hist_base(history, sy, t)))
     backup_syms = [sym for sym in FRED_BACKUP if sym in wanted and not (
         results.get(sym, {}).get("status") == "ok" and results[sym].get("as_of") == data_date.isoformat())]
     for sym in backup_syms:
@@ -504,9 +508,6 @@ def main():
                                 "src": name, "note": note}
         except Exception as e:  # noqa: BLE001
             gaps.append(f"FRED {sid} backup for {sym}: not read ({str(e)[:50]})")
-    prev_by_sym = {i["symbol"]: i for g in prev.get("groups", []) for i in g["items"]}
-    te_syms = [x for x in te.PAGES if x in wanted and results.get(x, {}).get("status") != "ok"]
-    results.update(te.collect(te_syms, fetch, data_date, prev_by_sym, lambda sy, t: hist_base(history, sy, t)))
     groups = build_groups(wl, prev, results, data_date, prev.get("data_date", data_date.isoformat()),
                           edition, history, fred, notes)
     n_x = add_xchecks(groups, fred, data_date)
