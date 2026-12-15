@@ -211,7 +211,7 @@ def collect(items, fetch, data_date, fresh):
                     results[sym] = {"status": "ok", "url": url, **m}
             except Exception as e:  # one bad page never stops the run
                 results[sym] = {"status": "error", "reason": str(e)[:120], "url": url}
-        print(f"{sym:14} {results.get(sym, {}).get('status', 'fx')}", flush=True)
+        print(f"{sym:14} {results.get(sym, {}).get('status', 'fx')} {results.get(sym, {}).get('reason', '')[:100]}", flush=True)
 
     if fx_syms:
         try:

@@ -495,7 +495,10 @@ def main():
     prev_by_sym = {i["symbol"]: i for g in prev.get("groups", []) for i in g["items"]}
     te_syms = [x for x in te.PAGES if x in wanted and not (
         results.get(x, {}).get("status") == "ok" and results[x].get("as_of") == data_date.isoformat())]
-    results.update(te.collect(te_syms, fetch, data_date, prev_by_sym, lambda sy, t: hist_base(history, sy, t)))
+    te_res = te.collect(te_syms, fetch, data_date, prev_by_sym, lambda sy, t: hist_base(history, sy, t))
+    for sy, r in te_res.items():
+        print(f"TE {sy:10} {r['status']} {r.get('reason', '')}", flush=True)
+    results.update(te_res)
     backup_syms = [sym for sym in FRED_BACKUP if sym in wanted and not (
         results.get(sym, {}).get("status") == "ok" and results[sym].get("as_of") == data_date.isoformat())]
     for sym in backup_syms:

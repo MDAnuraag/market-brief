@@ -61,6 +61,20 @@ RATE = re.compile(r"last recorded at ([\d.]+) percent")
 NEG = {"fallen", "strengthened", "lost", "declined", "decreased"}
 
 
+def next_bday(d):
+    d += dt.timedelta(days=1)
+    while d.weekday() >= 5:
+        d += dt.timedelta(days=1)
+    return d
+
+
+def prev_bday(d):
+    d -= dt.timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= dt.timedelta(days=1)
+    return d
+
+
 def meta(page):
     m = re.search(r'<meta[^>]+name="description"[^>]+content="([^"]*)"', page, re.I) or \
         re.search(r'<meta[^>]+content="([^"]*)"[^>]+name="description"', page, re.I)
@@ -73,9 +87,13 @@ def parse_commodity(text, data_date):
         raise ValueError("description not in the expected shape")
     last = float(m.group(1).replace(",", ""))
     day = dt.datetime.strptime(m.group(3), "%B %d, %Y").date()
-    if not 0 <= (data_date - day).days <= 3:
-        raise ValueError(f"page is dated {day}, not within 3 days of {data_date}")
     d1 = 0.0 if not m.group(4) else (1 if m.group(4) == "up" else -1) * float(m.group(5))
+    if day == next_bday(data_date):
+        # A morning run sees the next session's quote. Its "from the previous day" change gives the earlier close back.
+        return {"last": round(last / (1 + d1 / 100), 4), "chg_1d": None, "chg_1w": None, "chg_1m": None,
+                "as_of": data_date.isoformat(), "derived": True}
+    if not 0 <= (data_date - day).days <= 3:
+        raise ValueError(f"page is dated {day}, not within 3 days of {data_date} or the next session")
     mm = MONTH.search(text)
     if not mm:
         d1m = None
@@ -91,8 +109,12 @@ def parse_yield(text, data_date):
     if not m:
         raise ValueError("description not in the expected shape")
     day = dt.datetime.strptime(m.group(2), "%B %d, %Y").date()
+    step = (1 if m.group(4) == "increase" else -1) * float(m.group(3))
+    if day == next_bday(data_date):
+        return {"last": round(float(m.group(1)) - step, 4), "chg_1d": None, "chg_1w": None, "chg_1m": None,
+                "as_of": data_date.isoformat(), "derived": True}
     if not 0 <= (data_date - day).days <= 3:
-        raise ValueError(f"page is dated {day}, not within 3 days of {data_date}")
+        raise ValueError(f"page is dated {day}, not within 3 days of {data_date} or the next session")
     mm = YMONTH.search(text)
     return {"last": float(m.group(1)), "chg_1d": (1 if m.group(4) == "increase" else -1) * float(m.group(3)),
             "chg_1w": None, "chg_1m": None if not mm else (-1 if mm.group(1) == "fallen" else 1) * float(mm.group(2)),
@@ -111,6 +133,12 @@ def collect(symbols, fetch, data_date, prev_items, base_of):
                 prev = (prev_items.get(sym) or {}).get("last")
                 if prev and not (1 / 3 < r["last"] / prev < 3):
                     raise ValueError(f"{r['last']} is far from the last recorded {prev}; unit or page changed?")
+                if r.pop("derived", False):
+                    ch = (lambda a, b: None if not b else round((a / b - 1) * 100, 2)) if kind == "c" else \
+                         (lambda a, b: None if b is None else round(a - b, 3))
+                    r["chg_1d"] = ch(r["last"], base_of(sym, prev_bday(data_date)))
+                    r["chg_1w"] = ch(r["last"], base_of(sym, data_date - dt.timedelta(days=7)))
+                    r["note"] = "Close of the data date worked out from the next session's quote and its stated change."
             else:
                 m = RATE.search(text)
                 if not m:
