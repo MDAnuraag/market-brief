@@ -122,3 +122,13 @@ data date and edition equal what is already published (a market holiday). Schedu
 - `src` now names the source actually used on the run instead of keeping the one from the previous brief.
 - Still not scripted: JKM, NdPr, SCFI, Drewry DCI, tanker rates, `indicators` (TSMC, Korea exports, SIA, SEAJ, FAO, WASDE,
   EIA and GIE gas storage, rigs, NRC, ICSG), earnings dates and per-item commentary.
+
+## Morning-run fixes (2026-12-15)
+
+- First scheduled run (Mon 14 Dec, 8:13 a.m. Central) published on its own but carried 21 prices: by 8 a.m. Trading Economics
+  already shows the next session's quote, and the parser only accepted a page dated on or just before the data date. It now
+  also accepts a page dated the next business day and recovers the data-date close from that quote and its stated change
+  (1m left to the FRED / own-history fallback; the item note says so).
+- investing.com now answers the GitHub runner with HTTP 403, so it can no longer be relied on. Indices come from FRED, futures
+  and yields from Trading Economics. Failures are now printed with their reason in the run log (`TE <symbol> ...`).
+- FRED values one session old are accepted (the item shows "as of") instead of carrying the previous brief's number.

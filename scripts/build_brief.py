@@ -506,7 +506,7 @@ def main():
         try:
             rows = fred.get(sym) or fred_rows(fetch, sid)
             m = fp.metrics(rows, data_date, kind)
-            if m and m["as_of"] == data_date.isoformat():
+            if m and m["as_of"] in (data_date.isoformat(), te.prev_bday(data_date).isoformat()):  # FRED can lag a session
                 results[sym] = {"status": "ok", **{k: m[k] for k in ("last", "chg_1d", "chg_1w", "chg_1m", "as_of")},
                                 "src": name, "note": note}
         except Exception as e:  # noqa: BLE001

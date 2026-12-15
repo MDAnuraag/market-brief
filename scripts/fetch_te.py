@@ -84,7 +84,7 @@ def meta(page):
 def parse_commodity(text, data_date):
     m = PRICE.search(text)
     if not m:
-        raise ValueError("description not in the expected shape")
+        raise ValueError("description not in the expected shape: " + text[:90])
     last = float(m.group(1).replace(",", ""))
     day = dt.datetime.strptime(m.group(3), "%B %d, %Y").date()
     d1 = 0.0 if not m.group(4) else (1 if m.group(4) == "up" else -1) * float(m.group(5))
