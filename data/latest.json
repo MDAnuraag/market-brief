@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T14:56:13Z",
- "data_date": "2026-12-16",
+ "generated_at": "2026-12-18T16:59:08Z",
+ "data_date": "2026-12-17",
  "edition": "weekday",
- "summary": "Prices are the 16 Dec closes. The S&P 500 rose 1.2% to 6,974.08, with the Nasdaq +1.5% and the Dow +0.4%, and the VIX fell 6.4% to 23.77. Among chip and equipment names, Entegris led (+12.2%) and SMIC lagged (-1.7%). Among country and regional funds, Taiwan led (+6.2%) and Turkey lagged (-1.5%). In resources, Brent +1.7%, US natural gas -1.8%, European gas -10.3%, gold -1.9%, copper -3.2%. In rates and currencies, the 10-year Treasury yield ended at 4.91% (+0.05 points) and the dollar was flat 0.0% against the yen. Flagged for a closer look: Australia: Down 10.0% this week, 3.3 times its usual weekly swing (about ±3.0%); 4.8 points below the Regional equity gauges median; LyondellBasell: Down 15.3% this week, 2.7 times its usual weekly swing (about ±5.6%); 9.2 points below the chemical companies median.",
+ "summary": "Prices are the 17 Dec closes. The S&P 500 rose 3.2% to 7,196.60, with the Nasdaq +4.1% and the Dow +2.2%, and the VIX fell 14.3% to 20.38. Among chip and equipment names, NVIDIA led (+11.8%) and SMIC lagged (+0.2%). Among country and regional funds, Taiwan led (+6.6%) and Vietnam lagged (-0.7%). In resources, Brent +4.0%, US natural gas -7.4%, European gas +4.2%, gold +1.0%, copper +3.7%. In rates and currencies, the dollar fell 0.5% against the yen. No move stood out against its own history or its comparison group.",
  "groups": [
   {
    "id": "macros",
@@ -14,30 +14,30 @@
      "name": "S&P 500",
      "src": "S&P Dow Jones Indices (via FRED)",
      "tier": "aggregator",
-     "last": 6974.08,
-     "chg_1d": 1.17,
-     "chg_1w": -3.91,
-     "chg_1m": -5.97
+     "last": 7196.6,
+     "chg_1d": 3.19,
+     "chg_1w": 2.13,
+     "chg_1m": -1.96
     },
     {
      "symbol": "^IXIC",
      "name": "Nasdaq Composite",
      "src": "Nasdaq (via FRED)",
      "tier": "aggregator",
-     "last": 23448.5,
-     "chg_1d": 1.48,
-     "chg_1w": -2.56,
-     "chg_1m": -4.33
+     "last": 24420.18,
+     "chg_1d": 4.14,
+     "chg_1w": 4.65,
+     "chg_1m": 0.38
     },
     {
      "symbol": "^DJI",
      "name": "Dow Jones",
      "src": "S&P Dow Jones Indices (via FRED)",
      "tier": "aggregator",
-     "last": 47916.42,
-     "chg_1d": 0.43,
-     "chg_1w": -5.56,
-     "chg_1m": -7.15
+     "last": 48973.79,
+     "chg_1d": 2.21,
+     "chg_1w": -0.36,
+     "chg_1m": -3.52
     },
     {
      "symbol": "^RUT",
@@ -56,21 +56,21 @@
      "name": "CBOE Volatility Index",
      "src": "Cboe (via FRED)",
      "tier": "aggregator",
-     "last": 23.77,
-     "chg_1d": -6.42,
-     "chg_1w": 14.66,
-     "chg_1m": 3.75
+     "last": 20.38,
+     "chg_1d": -14.26,
+     "chg_1w": -22.3,
+     "chg_1m": -19.95
     },
     {
      "symbol": "^TNX",
      "name": "10-year Treasury yield",
-     "src": "US Department of the Treasury (via Trading Economics)",
+     "src": "US Department of the Treasury (via FRED)",
      "tier": "aggregator",
-     "last": 4.91,
-     "chg_1d": 0.05,
-     "chg_1w": null,
-     "chg_1m": -0.21,
-     "note": "1m base from FRED (St. Louis Fed), 16 Nov close."
+     "last": 4.9,
+     "chg_1d": 0.06,
+     "chg_1w": -0.02,
+     "chg_1m": -0.22,
+     "as_of": "2026-12-16"
     }
    ]
   },
@@ -84,50 +84,50 @@
      "name": "Schwab Total Stock Market",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 16.73,
-     "chg_1d": 0.0,
-     "chg_1w": -5.0,
-     "chg_1m": -6.59
+     "last": 17.25,
+     "chg_1d": 3.11,
+     "chg_1w": 0.94,
+     "chg_1m": -2.65
     },
     {
      "symbol": "SWISX",
      "name": "Schwab International Index",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 29.27,
-     "chg_1d": -0.24,
-     "chg_1w": -5.4,
-     "chg_1m": -6.19
+     "last": 29.79,
+     "chg_1d": 1.78,
+     "chg_1w": -0.67,
+     "chg_1m": -3.31
     },
     {
      "symbol": "VOO",
      "name": "Vanguard S&P 500",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 639.83,
-     "chg_1d": 1.08,
-     "chg_1w": -3.94,
-     "chg_1m": -5.94
+     "last": 660.95,
+     "chg_1d": 3.3,
+     "chg_1w": 2.2,
+     "chg_1m": -1.82
     },
     {
      "symbol": "VTI",
      "name": "Vanguard Total Stock Market",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 343.82,
-     "chg_1d": 1.05,
-     "chg_1w": -3.95,
-     "chg_1m": -5.62
+     "last": 354.71,
+     "chg_1d": 3.17,
+     "chg_1w": 2.08,
+     "chg_1m": -1.52
     },
     {
      "symbol": "VXUS",
      "name": "Vanguard Total International",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 76.91,
-     "chg_1d": 0.42,
-     "chg_1w": -4.68,
-     "chg_1m": -5.04
+     "last": 78.53,
+     "chg_1d": 2.11,
+     "chg_1w": 0.51,
+     "chg_1m": -1.97
     }
    ]
   },
@@ -142,10 +142,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 333.4,
-     "chg_1d": 5.04,
-     "chg_1w": -2.35,
-     "chg_1m": -10.72
+     "last": 357.07,
+     "chg_1d": 7.1,
+     "chg_1w": 10.12,
+     "chg_1m": -0.73
     },
     {
      "symbol": "NVDA",
@@ -153,10 +153,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 123.28,
-     "chg_1d": 3.41,
-     "chg_1w": -7.18,
-     "chg_1m": -21.05
+     "last": 137.77,
+     "chg_1d": 11.75,
+     "chg_1w": 9.72,
+     "chg_1m": -11.38
     },
     {
      "symbol": "AVGO",
@@ -164,10 +164,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 360.68,
-     "chg_1d": 3.07,
-     "chg_1w": 14.01,
-     "chg_1m": 8.18
+     "last": 389.05,
+     "chg_1d": 7.87,
+     "chg_1w": 20.58,
+     "chg_1m": 13.89
     },
     {
      "symbol": "AMD",
@@ -175,10 +175,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 454.45,
-     "chg_1d": 9.3,
-     "chg_1w": 3.79,
-     "chg_1m": -9.88
+     "last": 507.18,
+     "chg_1d": 11.6,
+     "chg_1w": 24.48,
+     "chg_1m": 0.75
     },
     {
      "symbol": "QCOM",
@@ -186,10 +186,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 157.21,
-     "chg_1d": 7.69,
-     "chg_1w": -2.34,
-     "chg_1m": -6.71
+     "last": 168.01,
+     "chg_1d": 6.87,
+     "chg_1w": 10.56,
+     "chg_1m": 0.8
     },
     {
      "symbol": "ASML",
@@ -197,10 +197,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 1329.46,
-     "chg_1d": 4.52,
-     "chg_1w": 1.54,
-     "chg_1m": -5.5
+     "last": 1396.2,
+     "chg_1d": 5.02,
+     "chg_1w": 11.96,
+     "chg_1m": 0.95
     },
     {
      "symbol": "KLAC",
@@ -208,10 +208,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 140.91,
-     "chg_1d": 6.18,
-     "chg_1w": -1.87,
-     "chg_1m": -2.12
+     "last": 151.3,
+     "chg_1d": 7.37,
+     "chg_1w": 11.05,
+     "chg_1m": 4.66
     },
     {
      "symbol": "AMAT",
@@ -219,10 +219,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 304.9,
-     "chg_1d": 5.09,
-     "chg_1w": -6.47,
-     "chg_1m": -12.95
+     "last": 326.57,
+     "chg_1d": 7.11,
+     "chg_1w": 9.99,
+     "chg_1m": -6.49
     },
     {
      "symbol": "LRCX",
@@ -230,10 +230,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 184.87,
-     "chg_1d": 7.94,
-     "chg_1w": -3.57,
-     "chg_1m": -12.31
+     "last": 199.65,
+     "chg_1d": 7.99,
+     "chg_1w": 12.24,
+     "chg_1m": -5.24
     },
     {
      "symbol": "ONTO",
@@ -241,10 +241,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 175.66,
-     "chg_1d": 6.36,
-     "chg_1w": -2.63,
-     "chg_1m": -10.73
+     "last": 194.26,
+     "chg_1d": 10.59,
+     "chg_1w": 15.64,
+     "chg_1m": -2.66
     },
     {
      "symbol": "INTC",
@@ -252,10 +252,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 53.65,
-     "chg_1d": 4.54,
-     "chg_1w": -6.78,
-     "chg_1m": -3.28
+     "last": 58.59,
+     "chg_1d": 9.21,
+     "chg_1w": 9.97,
+     "chg_1m": 6.2
     },
     {
      "symbol": "005930.KS",
@@ -264,10 +264,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 174000.0,
-     "chg_1d": 1.34,
-     "chg_1w": -4.61,
-     "chg_1m": -11.59
+     "last": 179000.0,
+     "chg_1d": 2.87,
+     "chg_1w": -4.23,
+     "chg_1m": -5.94
     },
     {
      "symbol": "000660.KS",
@@ -276,10 +276,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 1176000.0,
-     "chg_1d": 1.82,
-     "chg_1w": -4.31,
-     "chg_1m": 5.0
+     "last": 1224000.0,
+     "chg_1d": 4.08,
+     "chg_1w": -3.47,
+     "chg_1m": 11.48
     },
     {
      "symbol": "8035.T",
@@ -288,10 +288,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 8116.0,
-     "chg_1d": 3.77,
-     "chg_1w": 0.47,
-     "chg_1m": -7.71,
+     "last": 8593.0,
+     "chg_1d": 5.88,
+     "chg_1w": 7.08,
+     "chg_1m": -0.74,
      "note": "Quoted in JPY."
     },
     {
@@ -301,10 +301,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 606.2,
-     "chg_1d": 0.3,
-     "chg_1w": -0.88,
-     "chg_1m": -9.5,
+     "last": 650.0,
+     "chg_1d": 7.23,
+     "chg_1w": 7.05,
+     "chg_1m": -0.46,
      "note": "Quoted in EUR."
     },
     {
@@ -314,10 +314,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 3510.0,
-     "chg_1d": 4.62,
-     "chg_1w": -2.64,
-     "chg_1m": -7.51
+     "last": 3610.0,
+     "chg_1d": 2.85,
+     "chg_1w": -4.87,
+     "chg_1m": -5.99
     },
     {
      "symbol": "0981.HK",
@@ -326,10 +326,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 49.98,
-     "chg_1d": -1.71,
-     "chg_1w": -3.88,
-     "chg_1m": 8.46,
+     "last": 50.1,
+     "chg_1d": 0.24,
+     "chg_1w": -2.53,
+     "chg_1m": 1.83,
      "note": "Quoted in HKD."
     },
     {
@@ -338,10 +338,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": "2026-12-17",
-     "last": 801.79,
-     "chg_1d": 7.87,
-     "chg_1w": 8.48,
-     "chg_1m": 11.51
+     "last": 859.81,
+     "chg_1d": 7.24,
+     "chg_1w": 21.14,
+     "chg_1m": 20.69
     },
     {
      "symbol": "TXN",
@@ -349,10 +349,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 273.26,
-     "chg_1d": 5.49,
-     "chg_1w": -3.96,
-     "chg_1m": -7.12
+     "last": 290.88,
+     "chg_1d": 6.45,
+     "chg_1w": 7.82,
+     "chg_1m": -1.68
     },
     {
      "symbol": "MCHP",
@@ -360,10 +360,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 59.3,
-     "chg_1d": 4.47,
-     "chg_1w": -2.64,
-     "chg_1m": 1.13
+     "last": 63.6,
+     "chg_1d": 7.25,
+     "chg_1w": 11.19,
+     "chg_1m": 7.02
     },
     {
      "symbol": "GFS",
@@ -371,10 +371,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 37.59,
-     "chg_1d": 4.56,
-     "chg_1w": -2.72,
-     "chg_1m": -4.64
+     "last": 40.34,
+     "chg_1d": 7.32,
+     "chg_1w": 10.98,
+     "chg_1m": 1.87
     },
     {
      "symbol": "ENTG",
@@ -382,10 +382,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 151.25,
-     "chg_1d": 12.2,
-     "chg_1w": 2.62,
-     "chg_1m": 8.02
+     "last": 161.46,
+     "chg_1d": 6.75,
+     "chg_1w": 19.95,
+     "chg_1m": 14.69
     }
    ]
   },
@@ -400,10 +400,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 326.57,
-     "chg_1d": -0.34,
-     "chg_1w": -7.3,
-     "chg_1m": -7.43
+     "last": 328.73,
+     "chg_1d": 0.66,
+     "chg_1w": -3.72,
+     "chg_1m": -6.59
     },
     {
      "symbol": "MSFT",
@@ -411,10 +411,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 422.29,
-     "chg_1d": 0.0,
-     "chg_1w": -7.77,
-     "chg_1m": -18.48
+     "last": 439.2,
+     "chg_1d": 4.0,
+     "chg_1w": -0.54,
+     "chg_1m": -13.24
     },
     {
      "symbol": "GOOGL",
@@ -422,10 +422,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 266.0,
-     "chg_1d": 1.31,
-     "chg_1w": -5.85,
-     "chg_1m": -6.25
+     "last": 279.92,
+     "chg_1d": 5.23,
+     "chg_1w": 2.92,
+     "chg_1m": -0.1
     },
     {
      "symbol": "AMZN",
@@ -433,10 +433,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 250.29,
-     "chg_1d": -0.23,
-     "chg_1w": -2.82,
-     "chg_1m": -2.89
+     "last": 259.43,
+     "chg_1d": 3.65,
+     "chg_1w": 3.82,
+     "chg_1m": 0.6
     },
     {
      "symbol": "META",
@@ -444,10 +444,10 @@
      "src": "stockanalysis.com",
      "tier": "aggregator",
      "next_earnings": null,
-     "last": 677.91,
-     "chg_1d": 3.07,
-     "chg_1w": 4.11,
-     "chg_1m": 8.22
+     "last": 703.8,
+     "chg_1d": 3.82,
+     "chg_1w": 8.39,
+     "chg_1m": 13.72
     }
    ]
   },
@@ -462,10 +462,10 @@
      "unit": "USD/bbl",
      "src": "ICE Futures Europe (via Trading Economics)",
      "tier": "aggregator",
-     "last": 86.1771,
-     "chg_1d": 1.66,
+     "last": 89.6607,
+     "chg_1d": 4.04,
      "chg_1w": null,
-     "chg_1m": -10.08,
+     "chg_1m": -6.45,
      "note": "1m base from this page's own history."
     },
     {
@@ -474,10 +474,10 @@
      "unit": "USD/bbl",
      "src": "CME Group, NYMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 78.3346,
-     "chg_1d": 1.47,
+     "last": 81.5071,
+     "chg_1d": 4.05,
      "chg_1w": null,
-     "chg_1m": -11.55,
+     "chg_1m": -7.96,
      "note": "1m base from this page's own history."
     },
     {
@@ -486,10 +486,10 @@
      "unit": "USD/MMBtu",
      "src": "CME Group, NYMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3.8982,
-     "chg_1d": -1.81,
+     "last": 3.61,
+     "chg_1d": -7.39,
      "chg_1w": null,
-     "chg_1m": 20.69,
+     "chg_1m": 11.76,
      "note": "1m base from this page's own history."
     },
     {
@@ -498,10 +498,10 @@
      "unit": "EUR/MWh",
      "src": "ICE Endex (via Trading Economics)",
      "tier": "aggregator",
-     "last": 67.0019,
-     "chg_1d": -10.27,
+     "last": 69.7965,
+     "chg_1d": 4.17,
      "chg_1w": null,
-     "chg_1m": -26.33,
+     "chg_1m": -23.26,
      "note": "1m base from this page's own history."
     },
     {
@@ -521,130 +521,130 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 159.65,
-     "chg_1d": -0.62,
+     "last": 160.55,
+     "chg_1d": 0.56,
      "chg_1w": null,
-     "chg_1m": 10.14
+     "chg_1m": 12.16
     },
     {
      "symbol": "XOM",
      "name": "Exxon Mobil",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 146.9,
-     "chg_1d": 0.18,
-     "chg_1w": -10.05,
-     "chg_1m": -11.97
+     "last": 150.13,
+     "chg_1d": 2.2,
+     "chg_1w": -6.76,
+     "chg_1m": -10.21
     },
     {
      "symbol": "SHEL",
      "name": "Shell",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 89.39,
-     "chg_1d": -0.55,
-     "chg_1w": -10.35,
-     "chg_1m": -8.51
+     "last": 92.35,
+     "chg_1d": 3.31,
+     "chg_1w": -5.64,
+     "chg_1m": -5.03
     },
     {
      "symbol": "TTE",
      "name": "TotalEnergies",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 79.05,
-     "chg_1d": -0.23,
-     "chg_1w": -9.64,
-     "chg_1m": -12.11
+     "last": 80.87,
+     "chg_1d": 2.3,
+     "chg_1w": -5.77,
+     "chg_1m": -10.54
     },
     {
      "symbol": "CVX",
      "name": "Chevron",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 192.81,
-     "chg_1d": 0.73,
-     "chg_1w": -9.21,
-     "chg_1m": -11.2
+     "last": 196.74,
+     "chg_1d": 2.04,
+     "chg_1w": -6.35,
+     "chg_1m": -8.97
     },
     {
      "symbol": "EQNR",
      "name": "Equinor",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 35.59,
-     "chg_1d": -0.25,
-     "chg_1w": -10.38,
-     "chg_1m": -13.3
+     "last": 36.79,
+     "chg_1d": 3.37,
+     "chg_1w": -6.65,
+     "chg_1m": -11.22
     },
     {
      "symbol": "BP.L",
      "name": "BP",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 525.4,
-     "chg_1d": -0.76,
-     "chg_1w": -8.63,
-     "chg_1m": -7.92
+     "last": 537.5,
+     "chg_1d": 2.3,
+     "chg_1w": -5.72,
+     "chg_1m": -5.37
     },
     {
      "symbol": "PBR",
      "name": "Petrobras",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 15.14,
-     "chg_1d": -0.2,
-     "chg_1w": -7.8,
-     "chg_1m": -12.49
+     "last": 15.87,
+     "chg_1d": 4.82,
+     "chg_1w": -2.28,
+     "chg_1m": -8.85
     },
     {
      "symbol": "COP",
      "name": "ConocoPhillips",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 123.54,
-     "chg_1d": 0.41,
-     "chg_1w": -9.24,
-     "chg_1m": -12.08
+     "last": 127.07,
+     "chg_1d": 2.86,
+     "chg_1w": -6.01,
+     "chg_1m": -8.9
     },
     {
      "symbol": "OXY",
      "name": "Occidental Petroleum",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 48.34,
-     "chg_1d": 1.02,
-     "chg_1w": -11.14,
-     "chg_1m": -15.73
+     "last": 49.24,
+     "chg_1d": 1.86,
+     "chg_1w": -6.35,
+     "chg_1m": -12.88
     },
     {
      "symbol": "SLB",
      "name": "SLB (Schlumberger)",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 41.9,
-     "chg_1d": 0.26,
-     "chg_1w": -13.79,
-     "chg_1m": -16.33
+     "last": 43.41,
+     "chg_1d": 3.6,
+     "chg_1w": -6.81,
+     "chg_1m": -11.32
     },
     {
      "symbol": "2222.SR",
      "name": "Saudi Aramco",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 25.92,
-     "chg_1d": -0.69,
-     "chg_1w": -3.07,
-     "chg_1m": -3.07
+     "last": 26.04,
+     "chg_1d": 0.46,
+     "chg_1w": -3.12,
+     "chg_1m": -1.29
     },
     {
      "symbol": "RELIANCE.NS",
      "name": "Reliance Industries",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 1240.0,
-     "chg_1d": -2.44,
-     "chg_1w": -6.41,
-     "chg_1m": -7.79,
+     "last": 1244.0,
+     "chg_1d": 0.32,
+     "chg_1w": -2.72,
+     "chg_1m": -9.0,
      "note": "Quoted in INR."
     },
     {
@@ -652,10 +652,10 @@
      "name": "Cheniere Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 300.97,
-     "chg_1d": -1.05,
-     "chg_1w": -6.94,
-     "chg_1m": -1.39
+     "last": 305.67,
+     "chg_1d": 1.56,
+     "chg_1w": -4.73,
+     "chg_1m": 1.23
     }
    ]
   },
@@ -671,69 +671,69 @@
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
      "last": 90.0,
-     "chg_1d": -0.06,
+     "chg_1d": 0.0,
      "chg_1w": null,
-     "chg_1m": -0.22
+     "chg_1m": 0.06
     },
     {
      "symbol": "CCJ",
      "name": "Cameco",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 64.29,
-     "chg_1d": 0.75,
-     "chg_1w": -2.46,
-     "chg_1m": -2.58
+     "last": 67.82,
+     "chg_1d": 5.49,
+     "chg_1w": 8.34,
+     "chg_1m": 5.13
     },
     {
      "symbol": "URA",
      "name": "Global X Uranium ETF",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 28.65,
-     "chg_1d": 0.14,
-     "chg_1w": -4.72,
-     "chg_1m": -5.88
+     "last": 30.09,
+     "chg_1d": 5.03,
+     "chg_1w": 5.69,
+     "chg_1m": 0.17
     },
     {
      "symbol": "NXE",
      "name": "NexGen Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 7.11,
-     "chg_1d": 0.42,
-     "chg_1w": -4.69,
-     "chg_1m": -4.05
+     "last": 7.37,
+     "chg_1d": 3.66,
+     "chg_1w": 1.94,
+     "chg_1m": 0.68
     },
     {
      "symbol": "UEC",
      "name": "Uranium Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 5.15,
-     "chg_1d": -0.39,
-     "chg_1w": -14.17,
-     "chg_1m": -15.99
+     "last": 5.51,
+     "chg_1d": 6.99,
+     "chg_1w": 9.11,
+     "chg_1m": -9.23
     },
     {
      "symbol": "KAP.L",
      "name": "Kazatomprom",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 54.5,
-     "chg_1d": -2.5,
-     "chg_1w": -2.85,
-     "chg_1m": -9.32
+     "last": 56.0,
+     "chg_1d": 2.75,
+     "chg_1w": -0.88,
+     "chg_1m": -6.35
     },
     {
      "symbol": "PDN.AX",
      "name": "Paladin Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 7.5,
-     "chg_1d": 1.35,
-     "chg_1w": 8.23,
-     "chg_1m": 6.99,
+     "last": 7.43,
+     "chg_1d": -0.93,
+     "chg_1w": 3.19,
+     "chg_1m": 10.07,
      "note": "Quoted in AUD."
     },
     {
@@ -741,40 +741,40 @@
      "name": "Centrus Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 69.2,
-     "chg_1d": -0.82,
-     "chg_1w": -13.54,
-     "chg_1m": -29.05
+     "last": 74.11,
+     "chg_1d": 7.1,
+     "chg_1w": -0.19,
+     "chg_1m": -21.32
     },
     {
      "symbol": "BWXT",
      "name": "BWX Technologies",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 128.6,
-     "chg_1d": 1.85,
-     "chg_1w": -4.83,
-     "chg_1m": 9.83
+     "last": 133.09,
+     "chg_1d": 3.49,
+     "chg_1w": 5.43,
+     "chg_1m": 12.01
     },
     {
      "symbol": "CEG",
      "name": "Constellation Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 252.0,
-     "chg_1d": 4.01,
-     "chg_1w": 3.99,
-     "chg_1m": -9.29
+     "last": 268.03,
+     "chg_1d": 6.36,
+     "chg_1w": 14.96,
+     "chg_1m": -0.01
     },
     {
      "symbol": "VST",
      "name": "Vistra",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 130.27,
-     "chg_1d": 0.66,
-     "chg_1w": -4.94,
-     "chg_1m": 0.08
+     "last": 135.5,
+     "chg_1d": 4.01,
+     "chg_1w": 2.95,
+     "chg_1m": 6.57
     }
    ]
   },
@@ -789,10 +789,10 @@
      "unit": "EUR/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 82.1418,
-     "chg_1d": 1.86,
+     "last": 85.4334,
+     "chg_1d": 4.01,
      "chg_1w": null,
-     "chg_1m": -6.82,
+     "chg_1m": -3.08,
      "note": "1m base from this page's own history."
     },
     {
@@ -800,10 +800,10 @@
      "name": "KraneShares Global Carbon Strategy ETF",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 31.77,
-     "chg_1d": 0.63,
-     "chg_1w": -2.43,
-     "chg_1m": -7.89
+     "last": 32.61,
+     "chg_1d": 2.64,
+     "chg_1w": 1.34,
+     "chg_1m": -5.12
     }
    ]
   },
@@ -817,40 +817,40 @@
      "name": "X-energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 8.3,
-     "chg_1d": -3.94,
-     "chg_1w": 5.33,
-     "chg_1m": -19.57
+     "last": 8.78,
+     "chg_1d": 5.78,
+     "chg_1w": 16.29,
+     "chg_1m": -13.24
     },
     {
      "symbol": "OKLO",
      "name": "Oklo",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 18.6,
-     "chg_1d": 2.03,
-     "chg_1w": -5.58,
-     "chg_1m": -19.24
+     "last": 20.22,
+     "chg_1d": 8.71,
+     "chg_1w": 9.89,
+     "chg_1m": -9.61
     },
     {
      "symbol": "SMR",
      "name": "NuScale Power",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 2.65,
-     "chg_1d": -2.57,
-     "chg_1w": -13.68,
-     "chg_1m": -37.94
+     "last": 2.68,
+     "chg_1d": 1.13,
+     "chg_1w": -3.6,
+     "chg_1m": -34.47
     },
     {
      "symbol": "NNE",
      "name": "NANO Nuclear Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 6.48,
-     "chg_1d": -1.22,
-     "chg_1w": -15.62,
-     "chg_1m": -39.66
+     "last": 7.04,
+     "chg_1d": 8.64,
+     "chg_1w": 0.43,
+     "chg_1m": -32.89
     }
    ]
   },
@@ -865,10 +865,10 @@
      "unit": "USD/lb",
      "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 5.2186,
-     "chg_1d": -3.18,
+     "last": 5.4116,
+     "chg_1d": 3.7,
      "chg_1w": null,
-     "chg_1m": -14.32,
+     "chg_1m": -11.15,
      "note": "1m base from this page's own history."
     },
     {
@@ -877,10 +877,10 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 2633.8795,
-     "chg_1d": -1.68,
+     "last": 2725.8065,
+     "chg_1d": 3.49,
      "chg_1w": null,
-     "chg_1m": -12.47,
+     "chg_1m": -9.41,
      "note": "1m base from this page's own history."
     },
     {
@@ -889,10 +889,10 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 15009.2676,
-     "chg_1d": -1.41,
+     "last": 15119.9095,
+     "chg_1d": 0.74,
      "chg_1w": null,
-     "chg_1m": -5.63,
+     "chg_1m": -4.94,
      "note": "1m base from this page's own history."
     },
     {
@@ -901,10 +901,10 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 89.55,
-     "chg_1d": -0.31,
+     "last": 89.62,
+     "chg_1d": 0.08,
      "chg_1w": null,
-     "chg_1m": -1.18
+     "chg_1m": -1.21
     },
     {
      "symbol": "LITHIUM",
@@ -912,10 +912,10 @@
      "unit": "CNY/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 88502.491,
-     "chg_1d": 3.39,
+     "last": 90599.7238,
+     "chg_1d": 2.37,
      "chg_1w": null,
-     "chg_1m": -4.17,
+     "chg_1m": -1.9,
      "note": "1m base from this page's own history."
     },
     {
@@ -946,10 +946,10 @@
      "unit": "USD/oz",
      "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3656.6979,
-     "chg_1d": -1.86,
+     "last": 3693.8734,
+     "chg_1d": 1.02,
      "chg_1w": null,
-     "chg_1m": -5.91,
+     "chg_1m": -4.95,
      "note": "1m base from this page's own history."
     },
     {
@@ -958,10 +958,10 @@
      "unit": "USD/oz",
      "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 42.3539,
-     "chg_1d": -3.26,
+     "last": 43.3533,
+     "chg_1d": 2.36,
      "chg_1w": null,
-     "chg_1m": -13.78,
+     "chg_1m": -11.74,
      "note": "1m base from this page's own history."
     },
     {
@@ -969,100 +969,100 @@
      "name": "Freeport-McMoRan",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 48.11,
-     "chg_1d": 0.67,
-     "chg_1w": -10.73,
-     "chg_1m": -12.83
+     "last": 50.49,
+     "chg_1d": 4.95,
+     "chg_1w": -1.69,
+     "chg_1m": -8.7
     },
     {
      "symbol": "BHP",
      "name": "BHP Group",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 70.8,
-     "chg_1d": 0.01,
-     "chg_1w": -8.41,
-     "chg_1m": -6.29
+     "last": 73.66,
+     "chg_1d": 4.04,
+     "chg_1w": -0.24,
+     "chg_1m": -0.32
     },
     {
      "symbol": "RIO",
      "name": "Rio Tinto",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 74.68,
-     "chg_1d": -0.37,
-     "chg_1w": -8.26,
-     "chg_1m": -6.71
+     "last": 76.74,
+     "chg_1d": 2.76,
+     "chg_1w": -2.0,
+     "chg_1m": -3.44
     },
     {
      "symbol": "VALE",
      "name": "Vale",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 9.44,
-     "chg_1d": -0.74,
-     "chg_1w": -7.99,
-     "chg_1m": -9.75
+     "last": 9.7,
+     "chg_1d": 2.75,
+     "chg_1w": -2.41,
+     "chg_1m": -6.91
     },
     {
      "symbol": "GLEN.L",
      "name": "Glencore",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 450.2,
-     "chg_1d": -0.88,
-     "chg_1w": -7.32,
-     "chg_1m": -10.14
+     "last": 461.0,
+     "chg_1d": 2.4,
+     "chg_1w": -3.66,
+     "chg_1m": -6.2
     },
     {
      "symbol": "SCCO",
      "name": "Southern Copper",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 133.9,
-     "chg_1d": 0.68,
-     "chg_1w": -11.88,
-     "chg_1m": -12.98
+     "last": 139.35,
+     "chg_1d": 4.07,
+     "chg_1w": -3.4,
+     "chg_1m": -10.34
     },
     {
      "symbol": "AA",
      "name": "Alcoa",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 33.83,
-     "chg_1d": 0.27,
-     "chg_1w": -7.29,
-     "chg_1m": -12.49
+     "last": 35.3,
+     "chg_1d": 4.35,
+     "chg_1w": 0.97,
+     "chg_1m": -5.29
     },
     {
      "symbol": "ALB",
      "name": "Albemarle",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 78.25,
-     "chg_1d": 1.93,
-     "chg_1w": -4.39,
-     "chg_1m": -11.24
+     "last": 82.16,
+     "chg_1d": 5.0,
+     "chg_1w": 5.12,
+     "chg_1m": -6.28
     },
     {
      "symbol": "MP",
      "name": "MP Materials",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 32.52,
-     "chg_1d": -1.99,
-     "chg_1w": -16.03,
-     "chg_1m": -9.89
+     "last": 33.2,
+     "chg_1d": 2.09,
+     "chg_1w": -8.51,
+     "chg_1m": -4.76
     },
     {
      "symbol": "AI.PA",
      "name": "Air Liquide",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 181.64,
-     "chg_1d": -1.59,
-     "chg_1w": -5.87,
-     "chg_1m": -6.0,
+     "last": 181.44,
+     "chg_1d": -0.11,
+     "chg_1w": -2.78,
+     "chg_1m": -4.98,
      "note": "Quoted in EUR."
     },
     {
@@ -1070,20 +1070,20 @@
      "name": "Linde",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 487.91,
-     "chg_1d": 0.01,
-     "chg_1w": -6.16,
-     "chg_1m": -6.79
+     "last": 492.24,
+     "chg_1d": 0.89,
+     "chg_1w": -3.1,
+     "chg_1m": -4.44
     },
     {
      "symbol": "APD",
      "name": "Air Products",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 281.89,
-     "chg_1d": -0.52,
-     "chg_1w": -8.78,
-     "chg_1m": -10.2
+     "last": 288.83,
+     "chg_1d": 2.46,
+     "chg_1w": -3.02,
+     "chg_1m": -5.89
     }
    ]
   },
@@ -1097,50 +1097,50 @@
      "name": "Dow",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 25.03,
-     "chg_1d": -0.24,
-     "chg_1w": -11.27,
-     "chg_1m": -21.68
+     "last": 25.75,
+     "chg_1d": 2.88,
+     "chg_1w": -4.66,
+     "chg_1m": -17.92
     },
     {
      "symbol": "LYB",
      "name": "LyondellBasell",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 44.88,
-     "chg_1d": -3.32,
-     "chg_1w": -15.32,
-     "chg_1m": -27.23
+     "last": 46.5,
+     "chg_1d": 3.61,
+     "chg_1w": -7.74,
+     "chg_1m": -23.38
     },
     {
      "symbol": "DD",
      "name": "DuPont",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 148.95,
-     "chg_1d": 0.11,
-     "chg_1w": -6.55,
-     "chg_1m": -0.69
+     "last": 152.11,
+     "chg_1d": 2.12,
+     "chg_1w": 0.03,
+     "chg_1m": 1.31
     },
     {
      "symbol": "BAS.DE",
      "name": "BASF",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 49.0,
-     "chg_1d": -0.43,
-     "chg_1w": -5.79,
-     "chg_1m": -9.26
+     "last": 48.92,
+     "chg_1d": -0.16,
+     "chg_1w": -3.49,
+     "chg_1m": -6.37
     },
     {
      "symbol": "2010.SR",
      "name": "SABIC",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 48.0,
-     "chg_1d": -1.32,
-     "chg_1w": -2.64,
-     "chg_1m": -0.83
+     "last": 47.98,
+     "chg_1d": -0.04,
+     "chg_1w": -3.5,
+     "chg_1m": -1.56
     }
    ]
   },
@@ -1155,10 +1155,10 @@
      "unit": "USc/bu",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 546.2552,
-     "chg_1d": 2.15,
+     "last": 552.5058,
+     "chg_1d": 1.14,
      "chg_1w": null,
-     "chg_1m": -7.92,
+     "chg_1m": -6.87,
      "note": "1m base from this page's own history."
     },
     {
@@ -1167,10 +1167,10 @@
      "unit": "USD/cwt",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 18.6488,
-     "chg_1d": 0.75,
+     "last": 18.742,
+     "chg_1d": 0.5,
      "chg_1w": null,
-     "chg_1m": 1.41,
+     "chg_1m": 1.91,
      "note": "1m base from this page's own history."
     },
     {
@@ -1179,10 +1179,10 @@
      "unit": "MYR/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 4383.965,
-     "chg_1d": 2.03,
+     "last": 4614.8388,
+     "chg_1d": 5.27,
      "chg_1w": null,
-     "chg_1m": -1.75,
+     "chg_1m": 3.43,
      "note": "1m base from this page's own history."
     },
     {
@@ -1191,90 +1191,90 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 390.0,
-     "chg_1d": 0.26,
+     "last": 393.5,
+     "chg_1d": 0.9,
      "chg_1w": null,
-     "chg_1m": -7.25
+     "chg_1m": -6.86
     },
     {
      "symbol": "DE",
      "name": "Deere",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 604.01,
-     "chg_1d": -1.32,
-     "chg_1w": -9.02,
-     "chg_1m": -7.64
+     "last": 613.52,
+     "chg_1d": 1.57,
+     "chg_1w": -3.31,
+     "chg_1m": -5.5
     },
     {
      "symbol": "NTR",
      "name": "Nutrien",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 63.67,
-     "chg_1d": -1.61,
-     "chg_1w": -5.1,
-     "chg_1m": -7.64
+     "last": 64.6,
+     "chg_1d": 1.46,
+     "chg_1w": -2.4,
+     "chg_1m": -6.67
     },
     {
      "symbol": "MOS",
      "name": "Mosaic",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 20.88,
-     "chg_1d": 0.19,
-     "chg_1w": -0.9,
-     "chg_1m": -1.65
+     "last": 20.62,
+     "chg_1d": -1.25,
+     "chg_1w": -0.34,
+     "chg_1m": -0.58
     },
     {
      "symbol": "ADM",
      "name": "Archer-Daniels-Midland",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 60.83,
-     "chg_1d": -0.34,
-     "chg_1w": -4.6,
-     "chg_1m": -13.86
+     "last": 61.72,
+     "chg_1d": 1.46,
+     "chg_1w": -2.12,
+     "chg_1m": -11.16
     },
     {
      "symbol": "BG",
      "name": "Bunge",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 86.35,
-     "chg_1d": 0.08,
-     "chg_1w": -2.01,
-     "chg_1m": -12.8
+     "last": 87.87,
+     "chg_1d": 1.76,
+     "chg_1w": -2.59,
+     "chg_1m": -8.09
     },
     {
      "symbol": "CTVA",
      "name": "Corteva",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 7.58,
-     "chg_1d": -0.92,
-     "chg_1w": -6.19,
-     "chg_1m": -16.15
+     "last": 7.91,
+     "chg_1d": 4.35,
+     "chg_1w": 1.28,
+     "chg_1m": -10.32
     },
     {
      "symbol": "CF",
      "name": "CF Industries",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 105.42,
-     "chg_1d": -0.58,
-     "chg_1w": -10.02,
-     "chg_1m": -12.04
+     "last": 107.07,
+     "chg_1d": 1.57,
+     "chg_1w": -7.35,
+     "chg_1m": -10.28
     },
     {
      "symbol": "YAR.OL",
      "name": "Yara",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 386.4,
-     "chg_1d": 0.7,
-     "chg_1w": 0.49,
-     "chg_1m": -4.76,
+     "last": 384.4,
+     "chg_1d": -0.52,
+     "chg_1w": 1.13,
+     "chg_1m": -2.95,
      "note": "Quoted in NOK."
     }
    ]
@@ -1289,10 +1289,11 @@
      "name": "Baltic Dry Index",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 3193.0,
-     "chg_1d": 0.0,
+     "last": 3172.9519,
+     "chg_1d": -0.63,
      "chg_1w": null,
-     "chg_1m": 10.37
+     "chg_1m": 6.47,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "SCFI",
@@ -1335,80 +1336,80 @@
      "name": "Dry bulk freight futures ETF",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 14.08,
-     "chg_1d": 3.07,
-     "chg_1w": 1.44,
-     "chg_1m": 11.75
+     "last": 14.43,
+     "chg_1d": 2.49,
+     "chg_1w": 7.05,
+     "chg_1m": 12.21
     },
     {
      "symbol": "IYT",
      "name": "Transportation ETF",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 76.33,
-     "chg_1d": -0.48,
-     "chg_1w": -6.02,
-     "chg_1m": -9.11
+     "last": 77.56,
+     "chg_1d": 1.61,
+     "chg_1w": -1.3,
+     "chg_1m": -5.81
     },
     {
      "symbol": "MAERSK-B.CO",
      "name": "A.P. Moller-Maersk",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 20140.0,
-     "chg_1d": -0.93,
-     "chg_1w": -8.25,
-     "chg_1m": -0.54
+     "last": 21000.0,
+     "chg_1d": 4.27,
+     "chg_1w": -1.69,
+     "chg_1m": 3.14
     },
     {
      "symbol": "ZIM",
      "name": "ZIM Integrated Shipping",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 32.77,
-     "chg_1d": 1.8,
-     "chg_1w": 0.24,
-     "chg_1m": 12.57
+     "last": 32.65,
+     "chg_1d": -0.37,
+     "chg_1w": 0.25,
+     "chg_1m": 9.97
     },
     {
      "symbol": "HLAG.DE",
      "name": "Hapag-Lloyd",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 125.4,
-     "chg_1d": -1.42,
-     "chg_1w": -3.46,
-     "chg_1m": -3.09
+     "last": 126.8,
+     "chg_1d": 1.12,
+     "chg_1w": -5.44,
+     "chg_1m": 2.26
     },
     {
      "symbol": "1919.HK",
      "name": "COSCO Shipping Holdings",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 16.6,
-     "chg_1d": -0.6,
-     "chg_1w": -6.16,
-     "chg_1m": -3.99
+     "last": 16.7,
+     "chg_1d": 0.6,
+     "chg_1w": -3.19,
+     "chg_1m": -3.58
     },
     {
      "symbol": "FDX",
      "name": "FedEx",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 292.2,
-     "chg_1d": 0.86,
-     "chg_1w": -4.87,
-     "chg_1m": -10.82
+     "last": 299.65,
+     "chg_1d": 2.55,
+     "chg_1w": -0.12,
+     "chg_1m": -6.34
     },
     {
      "symbol": "UPS",
      "name": "UPS",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 107.69,
-     "chg_1d": 0.49,
-     "chg_1w": -5.37,
-     "chg_1m": -3.69
+     "last": 109.16,
+     "chg_1d": 1.37,
+     "chg_1w": -0.06,
+     "chg_1m": -1.04
     }
    ]
   },
@@ -1423,10 +1424,10 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 28.78,
-     "chg_1d": 0.24,
-     "chg_1w": -7.7,
-     "chg_1m": -6.92
+     "last": 29.6,
+     "chg_1d": 2.85,
+     "chg_1w": -1.86,
+     "chg_1m": -4.58
     },
     {
      "symbol": "EWW",
@@ -1434,10 +1435,10 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 67.05,
-     "chg_1d": -1.27,
-     "chg_1w": -7.82,
-     "chg_1m": -12.27
+     "last": 68.18,
+     "chg_1d": 1.69,
+     "chg_1w": -2.64,
+     "chg_1m": -11.27
     },
     {
      "symbol": "ECH",
@@ -1445,10 +1446,10 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 34.79,
-     "chg_1d": -0.4,
-     "chg_1w": -1.75,
-     "chg_1m": -0.77
+     "last": 34.96,
+     "chg_1d": 0.49,
+     "chg_1w": 2.49,
+     "chg_1m": -0.68
     },
     {
      "symbol": "ARGT",
@@ -1456,10 +1457,10 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 69.51,
-     "chg_1d": -0.13,
-     "chg_1w": 0.42,
-     "chg_1m": -1.47
+     "last": 71.53,
+     "chg_1d": 2.91,
+     "chg_1w": 4.81,
+     "chg_1m": 1.07
     },
     {
      "symbol": "VGK",
@@ -1467,10 +1468,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 82.25,
-     "chg_1d": -0.34,
-     "chg_1w": -5.38,
-     "chg_1m": -6.58
+     "last": 83.36,
+     "chg_1d": 1.35,
+     "chg_1w": -0.96,
+     "chg_1m": -4.15
     },
     {
      "symbol": "EPOL",
@@ -1478,10 +1479,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 37.98,
-     "chg_1d": -1.12,
-     "chg_1w": -7.93,
-     "chg_1m": -13.17
+     "last": 39.15,
+     "chg_1d": 3.08,
+     "chg_1w": -0.53,
+     "chg_1m": -9.31
     },
     {
      "symbol": "TUR",
@@ -1489,10 +1490,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 27.06,
-     "chg_1d": -1.46,
-     "chg_1w": -7.01,
-     "chg_1m": -15.7
+     "last": 27.65,
+     "chg_1d": 2.18,
+     "chg_1w": -4.06,
+     "chg_1m": -12.64
     },
     {
      "symbol": "KSA",
@@ -1500,10 +1501,10 @@
      "region": "Middle East and Africa",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 33.48,
-     "chg_1d": -0.27,
-     "chg_1w": -5.32,
-     "chg_1m": -6.56
+     "last": 33.92,
+     "chg_1d": 1.31,
+     "chg_1w": -3.44,
+     "chg_1m": -5.57
     },
     {
      "symbol": "UAE",
@@ -1511,10 +1512,10 @@
      "region": "Middle East and Africa",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 23.19,
-     "chg_1d": 0.91,
-     "chg_1w": 0.52,
-     "chg_1m": 11.06
+     "last": 23.22,
+     "chg_1d": 0.13,
+     "chg_1w": 1.84,
+     "chg_1m": 9.94
     },
     {
      "symbol": "EZA",
@@ -1522,10 +1523,10 @@
      "region": "Middle East and Africa",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 58.41,
-     "chg_1d": -0.7,
-     "chg_1w": -7.06,
-     "chg_1m": -7.32
+     "last": 59.29,
+     "chg_1d": 1.51,
+     "chg_1w": -0.77,
+     "chg_1m": -5.89
     },
     {
      "symbol": "AFK",
@@ -1533,10 +1534,10 @@
      "region": "Middle East and Africa",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 23.48,
-     "chg_1d": -0.55,
-     "chg_1w": -5.74,
-     "chg_1m": -7.19
+     "last": 23.78,
+     "chg_1d": 1.28,
+     "chg_1w": -0.42,
+     "chg_1m": -6.16
     },
     {
      "symbol": "INDA",
@@ -1544,10 +1545,10 @@
      "region": "South Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 52.8,
-     "chg_1d": -0.81,
-     "chg_1w": -0.55,
-     "chg_1m": 2.4
+     "last": 53.01,
+     "chg_1d": 0.4,
+     "chg_1w": 1.07,
+     "chg_1m": 2.14
     },
     {
      "symbol": "EWJ",
@@ -1555,10 +1556,10 @@
      "region": "East Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 85.42,
-     "chg_1d": 0.49,
-     "chg_1w": -5.22,
-     "chg_1m": -4.93
+     "last": 88.37,
+     "chg_1d": 3.45,
+     "chg_1w": 1.45,
+     "chg_1m": -0.36
     },
     {
      "symbol": "EWY",
@@ -1566,10 +1567,10 @@
      "region": "East Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 123.53,
-     "chg_1d": 3.53,
-     "chg_1w": -18.12,
-     "chg_1m": -9.53
+     "last": 128.78,
+     "chg_1d": 4.25,
+     "chg_1w": -9.9,
+     "chg_1m": -4.83
     },
     {
      "symbol": "EWT",
@@ -1577,10 +1578,10 @@
      "region": "East Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 75.35,
-     "chg_1d": 6.25,
-     "chg_1w": -14.25,
-     "chg_1m": -17.02
+     "last": 80.3,
+     "chg_1d": 6.57,
+     "chg_1w": -3.49,
+     "chg_1m": -9.46
     },
     {
      "symbol": "MCHI",
@@ -1588,10 +1589,10 @@
      "region": "East Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 45.88,
-     "chg_1d": -0.04,
-     "chg_1w": -2.78,
-     "chg_1m": -6.46
+     "last": 46.26,
+     "chg_1d": 0.83,
+     "chg_1w": -0.86,
+     "chg_1m": -4.44
     },
     {
      "symbol": "EIDO",
@@ -1599,10 +1600,10 @@
      "region": "Southeast Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 9.8,
-     "chg_1d": -0.31,
-     "chg_1w": -6.93,
-     "chg_1m": -6.76
+     "last": 9.83,
+     "chg_1d": 0.31,
+     "chg_1w": -6.29,
+     "chg_1m": -6.91
     },
     {
      "symbol": "VNM",
@@ -1610,10 +1611,10 @@
      "region": "Southeast Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 16.18,
-     "chg_1d": 1.57,
-     "chg_1w": 0.0,
-     "chg_1m": -3.75
+     "last": 16.06,
+     "chg_1d": -0.74,
+     "chg_1w": 0.56,
+     "chg_1m": -3.66
     },
     {
      "symbol": "THD",
@@ -1621,10 +1622,10 @@
      "region": "Southeast Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 63.84,
-     "chg_1d": 0.46,
-     "chg_1w": -3.27,
-     "chg_1m": -5.38
+     "last": 64.78,
+     "chg_1d": 1.47,
+     "chg_1w": -0.06,
+     "chg_1m": -2.83
     },
     {
      "symbol": "EPHE",
@@ -1632,10 +1633,10 @@
      "region": "Southeast Asia",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 21.23,
-     "chg_1d": -0.84,
-     "chg_1w": -2.53,
-     "chg_1m": -0.75
+     "last": 21.37,
+     "chg_1d": 0.66,
+     "chg_1w": -1.02,
+     "chg_1m": -0.79
     },
     {
      "symbol": "EWA",
@@ -1643,10 +1644,10 @@
      "region": "Oceania",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 25.6,
-     "chg_1d": -1.35,
-     "chg_1w": -10.02,
-     "chg_1m": -10.43
+     "last": 26.03,
+     "chg_1d": 1.68,
+     "chg_1w": -5.55,
+     "chg_1m": -7.56
     },
     {
      "symbol": "VWO",
@@ -1654,10 +1655,10 @@
      "region": "Broad emerging",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 52.6,
-     "chg_1d": 1.41,
-     "chg_1w": -2.88,
-     "chg_1m": -4.12
+     "last": 53.9,
+     "chg_1d": 2.47,
+     "chg_1w": 2.28,
+     "chg_1m": -0.74
     }
    ]
   },
@@ -1716,7 +1717,7 @@
      "src": "European Central Bank (via Trading Economics)",
      "tier": "aggregator",
      "last": 2.9,
-     "chg_1d": 0.25,
+     "chg_1d": 0.0,
      "chg_1w": null,
      "chg_1m": 0.25,
      "note": "Rate changed since the previous brief; decision date not read, see the central bank."
@@ -1770,12 +1771,11 @@
      "region": "East Asia",
      "src": "Bank of Japan (via Trading Economics)",
      "tier": "aggregator",
-     "last": 1.25,
-     "chg_1d": 0.0,
+     "last": 1.5,
+     "chg_1d": 0.25,
      "chg_1w": null,
-     "chg_1m": 0.0,
-     "as_of": "2026-10-30",
-     "note": "Held on 30 Oct. Next decision 18 Dec."
+     "chg_1m": 0.25,
+     "note": "Rate changed since the previous brief; decision date not read, see the central bank."
     },
     {
      "symbol": "BOK",
@@ -1813,7 +1813,7 @@
      "src": "Bank Indonesia (via Trading Economics)",
      "tier": "aggregator",
      "last": 6.25,
-     "chg_1d": 0.25,
+     "chg_1d": 0.0,
      "chg_1w": null,
      "chg_1m": 0.5,
      "note": "Rate changed since the previous brief; decision date not read, see the central bank."
@@ -1826,7 +1826,7 @@
      "src": "Bangko Sentral ng Pilipinas (via Trading Economics)",
      "tier": "aggregator",
      "last": 5.75,
-     "chg_1d": 0.25,
+     "chg_1d": 0.0,
      "chg_1w": null,
      "chg_1m": 0.25,
      "note": "Rate changed since the previous brief; decision date not read, see the central bank."
@@ -1873,10 +1873,10 @@
      "region": "Americas",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 5.7535,
-     "chg_1d": -0.5,
-     "chg_1w": 1.14,
-     "chg_1m": 0.84
+     "last": 5.7207,
+     "chg_1d": -0.57,
+     "chg_1w": 0.15,
+     "chg_1m": -1.06
     },
     {
      "symbol": "USDCLP",
@@ -1885,10 +1885,10 @@
      "region": "Americas",
      "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 1015.2307,
-     "chg_1d": -0.75,
+     "last": 1012.9804,
+     "chg_1d": -0.22,
      "chg_1w": null,
-     "chg_1m": 1.99,
+     "chg_1m": 1.76,
      "note": "1m base from this page's own history."
     },
     {
@@ -1898,10 +1898,10 @@
      "region": "Americas",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 19.8645,
-     "chg_1d": 0.42,
-     "chg_1w": 0.35,
-     "chg_1m": 7.02
+     "last": 19.8562,
+     "chg_1d": -0.04,
+     "chg_1w": 0.18,
+     "chg_1m": 7.54
     },
     {
      "symbol": "EURUSD",
@@ -1910,10 +1910,10 @@
      "region": "Europe",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 1.0704,
-     "chg_1d": -0.27,
-     "chg_1w": -1.62,
-     "chg_1m": -2.81
+     "last": 1.0711,
+     "chg_1d": 0.07,
+     "chg_1w": -1.33,
+     "chg_1m": -2.53
     },
     {
      "symbol": "USDTRY",
@@ -1922,8 +1922,8 @@
      "region": "Europe",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 51.283,
-     "chg_1d": 0.06,
+     "last": 51.307,
+     "chg_1d": 0.05,
      "chg_1w": 0.41,
      "chg_1m": 1.77
     },
@@ -1934,10 +1934,10 @@
      "region": "Middle East and Africa",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 17.6734,
-     "chg_1d": 0.51,
-     "chg_1w": 1.58,
-     "chg_1m": 4.31
+     "last": 17.6791,
+     "chg_1d": 0.03,
+     "chg_1w": 1.48,
+     "chg_1m": 4.41
     },
     {
      "symbol": "USDNGN",
@@ -1946,10 +1946,10 @@
      "region": "Middle East and Africa",
      "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 1374.7629,
-     "chg_1d": 0.47,
+     "last": 1377.0214,
+     "chg_1d": 0.16,
      "chg_1w": null,
-     "chg_1m": 2.32,
+     "chg_1m": 2.49,
      "note": "1m base from this page's own history."
     },
     {
@@ -1959,10 +1959,10 @@
      "region": "Middle East and Africa",
      "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 3.7553,
-     "chg_1d": 0.05,
+     "last": 3.752,
+     "chg_1d": -0.09,
      "chg_1w": null,
-     "chg_1m": 0.06,
+     "chg_1m": -0.03,
      "note": "1m base from this page's own history."
     },
     {
@@ -1972,10 +1972,10 @@
      "region": "South Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 92.1,
-     "chg_1d": 0.11,
-     "chg_1w": -0.43,
-     "chg_1m": -1.95
+     "last": 92.3,
+     "chg_1d": 0.22,
+     "chg_1w": -0.52,
+     "chg_1m": -1.26
     },
     {
      "symbol": "USDJPY",
@@ -1984,10 +1984,10 @@
      "region": "East Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 162.01,
-     "chg_1d": -0.02,
-     "chg_1w": 0.51,
-     "chg_1m": 1.51
+     "last": 161.19,
+     "chg_1d": -0.51,
+     "chg_1w": -0.01,
+     "chg_1m": 1.19
     },
     {
      "symbol": "USDKRW",
@@ -1996,10 +1996,10 @@
      "region": "East Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 1351.5,
-     "chg_1d": 0.74,
-     "chg_1w": 2.43,
-     "chg_1m": 1.25
+     "last": 1344.58,
+     "chg_1d": -0.51,
+     "chg_1w": 1.69,
+     "chg_1m": 0.63
     },
     {
      "symbol": "USDCNY",
@@ -2008,10 +2008,10 @@
      "region": "East Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 6.7118,
-     "chg_1d": 0.2,
-     "chg_1w": 0.56,
-     "chg_1m": 0.68
+     "last": 6.7051,
+     "chg_1d": -0.1,
+     "chg_1w": 0.49,
+     "chg_1m": 0.59
     },
     {
      "symbol": "USDIDR",
@@ -2020,10 +2020,10 @@
      "region": "Southeast Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 18412,
-     "chg_1d": -0.02,
-     "chg_1w": 0.2,
-     "chg_1m": 0.84
+     "last": 18447,
+     "chg_1d": 0.19,
+     "chg_1w": 0.35,
+     "chg_1m": 0.96
     },
     {
      "symbol": "USDPHP",
@@ -2032,10 +2032,10 @@
      "region": "Southeast Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 64.036,
-     "chg_1d": -0.04,
-     "chg_1w": -0.19,
-     "chg_1m": 0.13
+     "last": 64.148,
+     "chg_1d": 0.17,
+     "chg_1w": 0.15,
+     "chg_1m": 0.74
     },
     {
      "symbol": "USDTHB",
@@ -2044,10 +2044,10 @@
      "region": "Southeast Asia",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 33.99,
-     "chg_1d": 0.06,
-     "chg_1w": 0.32,
-     "chg_1m": 0.3
+     "last": 34.035,
+     "chg_1d": 0.13,
+     "chg_1w": 0.49,
+     "chg_1m": 0.58
     },
     {
      "symbol": "AUDUSD",
@@ -2056,10 +2056,10 @@
      "region": "Oceania",
      "src": "European Central Bank (via Frankfurter API mirror)",
      "tier": "aggregator",
-     "last": 0.64008,
-     "chg_1d": -0.64,
-     "chg_1w": -2.89,
-     "chg_1m": -5.27
+     "last": 0.64404,
+     "chg_1d": 0.62,
+     "chg_1w": -2.19,
+     "chg_1m": -4.37
     }
    ]
   },
@@ -2073,70 +2073,70 @@
      "name": "ESG US equity",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 152.03,
-     "chg_1d": 1.12,
-     "chg_1w": -4.45,
-     "chg_1m": -6.14
+     "last": 157.0,
+     "chg_1d": 3.27,
+     "chg_1w": 1.76,
+     "chg_1m": -1.98
     },
     {
      "symbol": "ESGD",
      "name": "ESG developed ex-US",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 94.98,
-     "chg_1d": -0.09,
-     "chg_1w": -5.97,
-     "chg_1m": -6.88
+     "last": 96.68,
+     "chg_1d": 1.79,
+     "chg_1w": -1.04,
+     "chg_1m": -4.05
     },
     {
      "symbol": "ESGE",
      "name": "ESG emerging markets",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 44.87,
-     "chg_1d": 2.05,
-     "chg_1w": -6.27,
-     "chg_1m": -6.21
+     "last": 46.18,
+     "chg_1d": 2.92,
+     "chg_1w": -0.17,
+     "chg_1m": -2.37
     },
     {
      "symbol": "CRBN",
      "name": "Low-carbon global equity",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 230.52,
-     "chg_1d": 0.73,
-     "chg_1w": -5.29,
-     "chg_1m": -6.56
+     "last": 237.45,
+     "chg_1d": 3.01,
+     "chg_1w": 0.55,
+     "chg_1m": -2.51
     },
     {
      "symbol": "DSI",
      "name": "Social index",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 126.57,
-     "chg_1d": 1.28,
-     "chg_1w": -4.93,
-     "chg_1m": -7.84
+     "last": 131.35,
+     "chg_1d": 3.78,
+     "chg_1w": 2.08,
+     "chg_1m": -3.03
     },
     {
      "symbol": "GRNB",
      "name": "Green bonds (USD)",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 23.36,
-     "chg_1d": 0.09,
-     "chg_1w": 0.39,
-     "chg_1m": 0.73
+     "last": 23.29,
+     "chg_1d": -0.3,
+     "chg_1w": 0.09,
+     "chg_1m": 0.39
     },
     {
      "symbol": "BGRN",
      "name": "Green bonds (global)",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 45.95,
-     "chg_1d": -0.2,
-     "chg_1w": 0.04,
-     "chg_1m": 0.26
+     "last": 45.84,
+     "chg_1d": -0.24,
+     "chg_1w": -0.17,
+     "chg_1m": 0.07
     }
    ]
   },
@@ -2150,150 +2150,150 @@
      "name": "Clean energy, global",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 14.51,
-     "chg_1d": 1.33,
-     "chg_1w": -1.63,
-     "chg_1m": -5.1
+     "last": 14.92,
+     "chg_1d": 2.83,
+     "chg_1w": 4.26,
+     "chg_1m": 0.47
     },
     {
      "symbol": "TAN",
      "name": "Solar",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 37.06,
-     "chg_1d": 1.26,
-     "chg_1w": -1.85,
-     "chg_1m": -7.81
+     "last": 38.53,
+     "chg_1d": 3.97,
+     "chg_1w": 6.5,
+     "chg_1m": 1.08
     },
     {
      "symbol": "FAN",
      "name": "Wind",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 21.09,
-     "chg_1d": 0.62,
-     "chg_1w": -1.72,
-     "chg_1m": -4.18
+     "last": 21.49,
+     "chg_1d": 1.9,
+     "chg_1w": 1.9,
+     "chg_1m": -0.83
     },
     {
      "symbol": "PBW",
      "name": "Clean energy, small cap",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 21.31,
-     "chg_1d": 2.5,
-     "chg_1w": -4.57,
-     "chg_1m": -10.57
+     "last": 22.43,
+     "chg_1d": 5.26,
+     "chg_1w": 5.5,
+     "chg_1m": -2.65
     },
     {
      "symbol": "PHO",
      "name": "Water, US",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 74.2,
-     "chg_1d": 0.84,
-     "chg_1w": -4.61,
-     "chg_1m": -2.75
+     "last": 74.79,
+     "chg_1d": 0.8,
+     "chg_1w": -0.68,
+     "chg_1m": -1.01
     },
     {
      "symbol": "CGW",
      "name": "Water, global",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 63.16,
-     "chg_1d": -0.32,
-     "chg_1w": -4.09,
-     "chg_1m": -2.67
+     "last": 63.68,
+     "chg_1d": 0.82,
+     "chg_1w": -0.87,
+     "chg_1m": -0.73
     },
     {
      "symbol": "LIT",
      "name": "Lithium and batteries",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 54.82,
-     "chg_1d": 1.73,
-     "chg_1w": -0.76,
-     "chg_1m": -3.55
+     "last": 55.97,
+     "chg_1d": 2.1,
+     "chg_1w": 3.69,
+     "chg_1m": -0.8
     },
     {
      "symbol": "REMX",
      "name": "Rare earths and strategic metals",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 44.8,
-     "chg_1d": 1.73,
-     "chg_1w": -2.5,
-     "chg_1m": -4.8
+     "last": 46.46,
+     "chg_1d": 3.71,
+     "chg_1w": 4.71,
+     "chg_1m": 1.11
     },
     {
      "symbol": "COPX",
      "name": "Copper miners",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 58.8,
-     "chg_1d": 0.55,
-     "chg_1w": -8.77,
-     "chg_1m": -10.24
+     "last": 61.39,
+     "chg_1d": 4.4,
+     "chg_1w": 1.07,
+     "chg_1m": -6.0
     },
     {
      "symbol": "PICK",
      "name": "Metals and mining, global",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 47.04,
-     "chg_1d": 0.49,
-     "chg_1w": -8.94,
-     "chg_1m": -8.85
+     "last": 48.47,
+     "chg_1d": 3.04,
+     "chg_1w": -1.9,
+     "chg_1m": -5.37
     },
     {
      "symbol": "IGF",
      "name": "Infrastructure, global",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 62.62,
-     "chg_1d": -0.56,
-     "chg_1w": -5.99,
-     "chg_1m": -6.09
+     "last": 63.45,
+     "chg_1d": 1.33,
+     "chg_1w": -2.67,
+     "chg_1m": -4.05
     },
     {
      "symbol": "PAVE",
      "name": "Infrastructure, US",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 50.5,
-     "chg_1d": 0.96,
-     "chg_1w": -5.66,
-     "chg_1m": -3.11
+     "last": 51.64,
+     "chg_1d": 2.26,
+     "chg_1w": 1.33,
+     "chg_1m": -0.06
     },
     {
      "symbol": "FSLR",
      "name": "First Solar",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 140.54,
-     "chg_1d": 1.7,
-     "chg_1w": -3.95,
-     "chg_1m": -13.49
+     "last": 148.21,
+     "chg_1d": 5.46,
+     "chg_1w": 5.31,
+     "chg_1m": -3.11
     },
     {
      "symbol": "ENPH",
      "name": "Enphase Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 20.57,
-     "chg_1d": 4.47,
-     "chg_1w": -0.53,
-     "chg_1m": -17.56
+     "last": 21.55,
+     "chg_1d": 4.76,
+     "chg_1w": 9.39,
+     "chg_1m": -6.55
     },
     {
      "symbol": "BE",
      "name": "Bloom Energy",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 192.02,
-     "chg_1d": 7.78,
-     "chg_1w": -0.81,
-     "chg_1m": 8.31
+     "last": 212.21,
+     "chg_1d": 10.51,
+     "chg_1w": 17.69,
+     "chg_1m": 22.34
     }
    ]
   },
@@ -2308,10 +2308,10 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 80.09,
-     "chg_1d": 1.12,
-     "chg_1w": -5.68,
-     "chg_1m": -6.15
+     "last": 81.33,
+     "chg_1d": 1.55,
+     "chg_1w": -1.33,
+     "chg_1m": -3.66
     },
     {
      "symbol": "BEP",
@@ -2319,10 +2319,10 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 34.47,
-     "chg_1d": -0.98,
-     "chg_1w": 1.03,
-     "chg_1m": 15.05
+     "last": 34.73,
+     "chg_1d": 0.75,
+     "chg_1w": 3.86,
+     "chg_1m": 15.34
     },
     {
      "symbol": "ORSTED.CO",
@@ -2330,10 +2330,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 155.15,
-     "chg_1d": 0.1,
-     "chg_1w": 5.29,
-     "chg_1m": 8.04,
+     "last": 153.3,
+     "chg_1d": -1.19,
+     "chg_1w": 1.56,
+     "chg_1m": 8.53,
      "note": "Quoted in DKK."
     },
     {
@@ -2342,10 +2342,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 164.45,
-     "chg_1d": 5.01,
-     "chg_1w": 7.62,
-     "chg_1m": -15.47
+     "last": 168.35,
+     "chg_1d": 2.37,
+     "chg_1w": 3.82,
+     "chg_1m": -10.02
     },
     {
      "symbol": "SU.PA",
@@ -2353,10 +2353,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 221.1,
-     "chg_1d": -0.76,
-     "chg_1w": -3.83,
-     "chg_1m": -8.47,
+     "last": 229.65,
+     "chg_1d": 3.87,
+     "chg_1w": 0.48,
+     "chg_1m": -2.94,
      "note": "Quoted in EUR."
     },
     {
@@ -2365,10 +2365,10 @@
      "region": "Europe",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 36.05,
-     "chg_1d": -0.91,
-     "chg_1w": -0.96,
-     "chg_1m": 3.5,
+     "last": 35.62,
+     "chg_1d": -1.19,
+     "chg_1w": -1.22,
+     "chg_1m": 3.67,
      "note": "Quoted in EUR."
     },
     {
@@ -2377,39 +2377,133 @@
      "region": "Americas",
      "src": "stockanalysis.com",
      "tier": "aggregator",
-     "last": 90.79,
-     "chg_1d": -1.74,
-     "chg_1w": -8.45,
-     "chg_1m": -5.36
+     "last": 94.69,
+     "chg_1d": 4.3,
+     "chg_1w": -1.46,
+     "chg_1m": 0.04
     }
    ]
   }
  ],
  "headlines": [
   {
-   "story": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "date": "2026-12-17",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+   "story": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "date": "2026-12-18",
+   "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to...",
    "coverage": [
     {
-     "outlet": "BBC News",
+     "outlet": "The Guardian",
      "region": "Europe",
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East and Africa",
-     "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-     "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+     "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
      "kind": "press"
     },
     {
      "outlet": "NPR",
      "region": "Americas",
-     "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "kind": "press"
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
+     "url": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
+   "story": "India offers airlines a $3.6 bn cheque to fly local",
+   "date": "2026-12-18",
+   "summary": "Reported by Economic Times, The Straits Times.",
+   "coverage": [
+    {
+     "outlet": "Economic Times",
+     "region": "South Asia",
+     "title": "India offers airlines a $3.6 bn cheque to fly local",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-weighs-3-6-billion-plan-to-get-airlines-buy-locally-made-smaller-jets/articleshow/136844691.cms",
+     "kind": "press"
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "India weighs $3.6 billion plan to get airlines to buy locally made smaller jets",
+     "url": "https://www.straitstimes.com/business/india-weighs-3-6-billion-plan-to-get-airlines-to-buy-locally-made-smaller-jets",
+     "kind": "press"
+    }
+   ],
+   "overlap": [
+    {
+     "symbol": "INDA",
+     "strength": "direct",
+     "reason": "India is named in the headline."
+    }
+   ]
+  },
+  {
+   "story": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+   "date": "2026-12-18",
+   "summary": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any...",
+   "coverage": [
+    {
+     "outlet": "South China Morning Post",
+     "region": "East Asia",
+     "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+     "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+     "kind": "press"
+    },
+    {
+     "outlet": "ABC News Australia",
+     "region": "Oceania",
+     "title": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
+     "url": "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
+   "story": "Elizabeth Holmes files motion to be released from prison",
+   "date": "2026-12-18",
+   "summary": "The disgraced founder of the blood-testing start-up Theranos seeks to overturn her fraud conviction, alleging prosecutors concealed millions of files that could have helped her defence.",
+   "coverage": [
+    {
+     "outlet": "ABC News Australia",
+     "region": "Oceania",
+     "title": "Elizabeth Holmes files motion to be released from prison",
+     "url": "https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+     "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
+   "story": "Lutnick grilled in US Senate over Nvidia scandal",
+   "date": "2026-12-17",
+   "summary": "US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump...",
+   "coverage": [
+    {
+     "outlet": "France 24",
+     "region": "Europe",
+     "title": "Lutnick grilled in US Senate over Nvidia scandal",
+     "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+     "kind": "press"
+    },
+    {
+     "outlet": "NPR",
+     "region": "Americas",
+     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
      "kind": "press"
     }
    ],
@@ -2427,139 +2521,22 @@
    ]
   },
   {
-   "story": "EU, India sign 'mother of all trade deals'",
-   "date": "2026-12-17",
-   "summary": "The EU and India have signed what they've dubbed the \"mother of all trade deals\". The pact has been two decades in the making, but took on new urgency as both sides try to reduce...",
+   "story": "PM Surya Ghar pauses fresh applications as one-crore target is reached",
+   "date": "2026-12-18",
+   "summary": "The scheme has received more than 93 lakh applications with approximately 63 installations facilitated, according to the dashboard, as on December 17",
    "coverage": [
     {
-     "outlet": "France 24",
-     "region": "Europe",
-     "title": "EU, India sign 'mother of all trade deals'",
-     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "PM Surya Ghar pauses fresh applications as one-crore target is reached",
+     "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-halts-fresh-applications-on-its-portal/article71830127.ece",
      "kind": "press"
     },
     {
-     "outlet": "BBC News",
-     "region": "Europe",
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East and Africa",
-     "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-     "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "INDA",
-     "strength": "direct",
-     "reason": "India is named in the headline."
-    },
-    {
-     "symbol": "AMZN",
-     "strength": "loose",
-     "reason": "Amazon is named in the feed excerpt."
-    },
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "story": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-   "date": "2026-12-17",
-   "summary": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
-   "coverage": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East and Africa",
-     "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-     "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "CNBC",
-     "region": "Americas",
-     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-     "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-     "kind": "press"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "Trump vetoes legislation requiring release of Epstein files",
-   "date": "2026-12-17",
-   "summary": "US President Donald Trump has vetoed legislation that would require the Justice Department to force the release of more records related to convicted sex offender Jeffrey Epstein.",
-   "coverage": [
-    {
-     "outlet": "ABC News Australia",
-     "region": "Oceania",
-     "title": "Trump vetoes legislation requiring release of Epstein files",
-     "url": "https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404",
-     "kind": "press"
-    },
-    {
-     "outlet": "CNBC",
-     "region": "Americas",
-     "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-     "kind": "press"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
-   "date": "2026-12-17",
-   "summary": "Indonesia’s central bank has raised the benchmark rate by 150 basis points since May.",
-   "coverage": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
-     "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah",
-     "kind": "press"
-    },
-    {
-     "outlet": "CNBC",
-     "region": "Americas",
-     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "EIDO",
-     "strength": "direct",
-     "reason": "Indonesia is named in the headline."
-    }
-   ]
-  },
-  {
-   "story": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "date": "2026-12-16",
-   "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-   "coverage": [
-    {
-     "outlet": "BBC News",
-     "region": "Europe",
-     "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-     "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "The Guardian",
-     "region": "Europe",
-     "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-     "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+     "outlet": "Economic Times",
+     "region": "South Asia",
+     "title": "Govt pauses PM Surya Ghar applications as target met",
+     "url": "https://economictimes.indiatimes.com/industry/renewables/government-pauses-fresh-applications-under-pm-surya-ghar-scheme-as-1-crore-target-reached/articleshow/136851802.cms",
      "kind": "press"
     }
    ],
@@ -2569,474 +2546,383 @@
  "reading": [
   {
    "source": "EE Times",
-   "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-   "url": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
+   "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+   "url": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
    "published": "2026-12-17",
    "source_url": "https://www.eetimes.com",
    "topic": "Chips",
    "access": "teaser",
-   "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust.",
+   "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS.",
    "overlap": []
   },
   {
    "source": "EE Times",
-   "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
-   "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
-   "published": "2026-12-17",
+   "title": "The Hidden Cost of Idle Qubits",
+   "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
+   "published": "2026-12-18",
    "source_url": "https://www.eetimes.com",
    "topic": "Chips",
    "access": "teaser",
-   "summary": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest...",
+   "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles.",
    "overlap": []
   },
   {
    "source": "EE Times",
-   "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
-   "url": "https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
-   "published": "2026-12-17",
+   "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
+   "url": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
+   "published": "2026-12-18",
    "source_url": "https://www.eetimes.com",
    "topic": "Chips",
    "access": "teaser",
-   "summary": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades.",
+   "summary": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care.",
    "overlap": []
   },
   {
-   "source": "SemiWiki",
-   "title": "IEDM 2026 Highlights in Advanced Logic, Memory, and 3D Integration",
-   "url": "https://semiwiki.com/events/377500-iedm-2026-highlights-in-advanced-logic-memory-and-3d-integration/",
-   "published": "2026-12-16",
-   "source_url": "https://semiwiki.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "The 72nd International Electron Devices Meeting accepted 275 of a record 931 submissions, plus one late-news paper, across 42 sessions. The December 14 press briefing highlighted research on logic scaling,...",
-   "overlap": []
-  },
-  {
-   "source": "SemiWiki",
-   "title": "What do the ‘typical’ or ‘maximum’ network switch power consumption figures actually mean in reality?",
-   "url": "https://semiwiki.com/semiconductor-manufacturers/377291-what-do-the-typical-or-maximum-network-switch-power-consumption-figures-actually-mean-in-reality/",
-   "published": "2026-12-16",
-   "source_url": "https://semiwiki.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "In a data center, network hardware accounts for around 10% of total power consumption. When hyperscalers source data center switches, one of the key things they look at is the...",
-   "overlap": []
-  },
-  {
-   "source": "SemiWiki",
-   "title": "Two Models One Blind Spot",
-   "url": "https://semiwiki.com/eda/376871-two-models-one-blind-spot/",
+   "source": "SemiAnalysis",
+   "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+   "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
    "published": "2026-12-17",
-   "source_url": "https://semiwiki.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "Why two AI models agreeing on a verification summary is not yet evidence that the claim was checked By Andreas Ehstand In his SemiWiki article Agentic AI Can Reach GDS....",
-   "overlap": []
-  },
-  {
-   "source": "Semiconductor Engineering",
-   "title": "High-NA EUV: Up In Stitches",
-   "url": "https://semiengineering.com/high-na-euv-up-in-stitches/",
-   "published": "2026-12-17",
-   "source_url": "https://semiengineering.com",
+   "source_url": "https://newsletter.semianalysis.com",
    "topic": "Chips",
    "access": "full",
-   "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge.",
-   "overlap": []
-  },
-  {
-   "source": "Semiconductor Engineering",
-   "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-   "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
-   "published": "2026-12-17",
-   "source_url": "https://semiengineering.com",
-   "topic": "Chips",
-   "access": "full",
-   "summary": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history.",
-   "overlap": []
-  },
-  {
-   "source": "Semiconductor Engineering",
-   "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-   "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-   "published": "2026-12-17",
-   "source_url": "https://semiengineering.com",
-   "topic": "Chips",
-   "access": "full",
-   "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck.",
-   "overlap": []
-  },
-  {
-   "source": "Canary Media",
-   "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
-   "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
-   "published": "2026-12-16",
-   "source_url": "https://www.canarymedia.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to...",
-   "overlap": []
-  },
-  {
-   "source": "Canary Media",
-   "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
-   "url": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
-   "published": "2026-12-16",
-   "source_url": "https://www.canarymedia.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo said that...",
-   "overlap": []
-  },
-  {
-   "source": "Canary Media",
-   "title": "Could wind and solar reinvigorate this rural Indiana county?",
-   "url": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
-   "published": "2026-12-17",
-   "source_url": "https://www.canarymedia.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "NEWTON COUNTY, Ind. — Mike Blanding could easily have left Newton County behind. His family’s roots in this part of northwest Indiana trace back to the 1860s. He still farms...",
+   "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers...",
    "overlap": [
     {
      "symbol": "TAN",
      "strength": "direct",
      "reason": "Solar is named in the headline."
-    }
-   ]
-  },
-  {
-   "source": "Energy Monitor",
-   "title": "AMEA Power secures $326m for two BESS projects in Egypt",
-   "url": "https://www.energymonitor.ai/news/amea-power-secures-326m-bess-egypt/",
-   "published": "2026-12-14",
-   "source_url": "https://www.energymonitor.ai",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "AMEA Power has secured a financing package worth $326m to support the construction of two standalone BESS projects in Egypt.",
-   "overlap": []
-  },
-  {
-   "source": "Energy Monitor",
-   "title": "Doral Renewables completes 1.3GW Mammoth Solar complex in Indiana",
-   "url": "https://www.energymonitor.ai/news/doral-renewables-completes-mammoth-solar/",
-   "published": "2026-12-16",
-   "source_url": "https://www.energymonitor.ai",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Doral Renewables announced that its Mammoth Solar complex, located across Starke and Pulaski counties in Indiana, is now fully operational.",
-   "overlap": [
-    {
-     "symbol": "TAN",
-     "strength": "direct",
-     "reason": "Solar is named in the headline."
-    }
-   ]
-  },
-  {
-   "source": "Energy Monitor",
-   "title": "Arevon secures $566m financing for Cormorant Energy Storage Project",
-   "url": "https://www.energymonitor.ai/news/arevon-secures-financing-cormorant-project/",
-   "published": "2026-12-16",
-   "source_url": "https://www.energymonitor.ai",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Arevon has closed approximately $566m in financing for the Cormorant Energy Storage Project, a 250MW/1GWh battery storage facility.",
-   "overlap": []
-  },
-  {
-   "source": "Latitude Media",
-   "title": "Nscale is pausing its neocloud bid. What does that mean for the market?",
-   "url": "https://www.latitudemedia.com/news/nscale-is-pausing-its-neocloud-bid-what-does-that-mean-for-the-market/",
-   "published": "2026-12-16",
-   "source_url": "https://www.latitudemedia.com",
-   "topic": "Energy",
-   "access": "full",
-   "summary": "The construction halt on the company’s West Virginia project may be a bad sign for the 13 gigawatts of neoclouds across the U.S.",
-   "overlap": [
-    {
-     "symbol": "MSFT",
-     "strength": "loose",
-     "reason": "Microsoft is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Latitude Media",
-   "title": "A hotly contested auction caps off a messy year at PJM",
-   "url": "https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/",
-   "published": "2026-12-16",
-   "source_url": "https://www.latitudemedia.com",
-   "topic": "Energy",
-   "access": "full",
-   "summary": "The December capacity auction proceeded as normal, in a highly abnormal year for the grid operator.",
-   "overlap": []
-  },
-  {
-   "source": "Latitude Media",
-   "title": "The Trump administration’s $4.8-billion bet on Fervo",
-   "url": "https://www.latitudemedia.com/news/the-trump-administrations-4-8-billion-bet-on-fervo/",
-   "published": "2026-12-16",
-   "source_url": "https://www.latitudemedia.com",
-   "topic": "Energy",
-   "access": "full",
-   "summary": "The capital is intended to help the advanced geothermal company scale up and bring down costs.",
-   "overlap": []
-  },
-  {
-   "source": "Oilprice.com",
-   "title": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
-   "published": "2026-12-17",
-   "source_url": "https://oilprice.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "Households in the European Union have not yet felt the full extent of this year’s spike in wholesale gas prices due to the Iran war. The shock could come in...",
-   "overlap": [
-    {
-     "symbol": "VGK",
-     "strength": "loose",
-     "reason": "Europe is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Oilprice.com",
-   "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
-   "published": "2026-12-17",
-   "source_url": "https://oilprice.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "Europe’s benchmark natural gas prices rose early on Thursday for the first time in days, amid a second day of a rally in oil prices and continuously falling levels of...",
-   "overlap": [
-    {
-     "symbol": "VGK",
-     "strength": "loose",
-     "reason": "Europe is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Oilprice.com",
-   "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
-   "published": "2026-12-17",
-   "source_url": "https://oilprice.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "China’s eight national AI computing clusters could use workload flexibility for lower-sensitivity tasks to reduce data center and power costs, ease the grid congestion, and lower emissions, a new report...",
-   "overlap": [
+    },
     {
      "symbol": "MCHI",
+     "strength": "loose",
+     "reason": "China is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "SemiWiki",
+   "title": "Scaling Optical Interconnects: The Production Test Challenge",
+   "url": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
+   "published": "2026-12-17",
+   "source_url": "https://semiwiki.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to...",
+   "overlap": []
+  },
+  {
+   "source": "SemiWiki",
+   "title": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026",
+   "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/",
+   "published": "2026-12-18",
+   "source_url": "https://semiwiki.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced...",
+   "overlap": []
+  },
+  {
+   "source": "SemiWiki",
+   "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
+   "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
+   "published": "2026-12-18",
+   "source_url": "https://semiwiki.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih-Hao Chang described...",
+   "overlap": []
+  },
+  {
+   "source": "Semiconductor Engineering",
+   "title": "Does Photonics Have a Moore’s Law?",
+   "url": "https://semiengineering.com/does-photonics-have-a-moores-law/",
+   "published": "2026-12-17",
+   "source_url": "https://semiengineering.com",
+   "topic": "Chips",
+   "access": "full",
+   "summary": "Electronics has scaled feature sizes. What can photonics scale?",
+   "overlap": [
+    {
+     "symbol": "LRCX",
+     "strength": "loose",
+     "reason": "Lam Research is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Semiconductor Engineering",
+   "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+   "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+   "published": "2026-12-17",
+   "source_url": "https://semiengineering.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, accelerate process development, and co-optimize device and package performance.",
+   "overlap": []
+  },
+  {
+   "source": "Semiconductor Engineering",
+   "title": "Chip Industry Week In Review",
+   "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+   "published": "2026-12-18",
+   "source_url": "https://semiengineering.com",
+   "topic": "Chips",
+   "access": "full",
+   "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design;...",
+   "overlap": [
+    {
+     "symbol": "LRCX",
+     "strength": "loose",
+     "reason": "Lam Research is named in the feed excerpt."
+    },
+    {
+     "symbol": "INTC",
+     "strength": "loose",
+     "reason": "Intel is named in the feed excerpt."
+    },
+    {
+     "symbol": "MU",
+     "strength": "loose",
+     "reason": "Micron is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Canary Media",
+   "title": "The 10 biggest US clean energy stories of 2026",
+   "url": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+   "published": "2026-12-18",
+   "source_url": "https://www.canarymedia.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with...",
+   "overlap": []
+  },
+  {
+   "source": "Canary Media",
+   "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+   "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+   "published": "2026-12-18",
+   "source_url": "https://www.canarymedia.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials....",
+   "overlap": [
+    {
+     "symbol": "TAN",
      "strength": "direct",
-     "reason": "China is named in the headline."
+     "reason": "Solar is named in the headline."
+    },
+    {
+     "symbol": "FSLR",
+     "strength": "direct",
+     "reason": "First Solar is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "Canary Media",
+   "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
+   "url": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
+   "published": "2026-12-18",
+   "source_url": "https://www.canarymedia.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "See more from Canary Media’s ​“Chart of the Week” column . Patience is a virtue — one that data center developers in the U.S. don’t seem to have. In their...",
+   "overlap": []
+  },
+  {
+   "source": "Energy Monitor",
+   "title": "Can the energy sector conquer its methane emissions nemesis?",
+   "url": "https://www.energymonitor.ai/sponsored/can-the-energy-sector-conquer-its-methane-emissions-nemesis/",
+   "published": "2026-12-17",
+   "source_url": "https://www.energymonitor.ai",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance.",
+   "overlap": []
+  },
+  {
+   "source": "Energy Monitor",
+   "title": "US DOE backs Fervo’s geothermal expansion with conditional $4.8bn loan",
+   "url": "https://www.energymonitor.ai/news/us-backs-fervo-geothermal-loan/",
+   "published": "2026-12-17",
+   "source_url": "https://www.energymonitor.ai",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Fervo Energy has secured a conditional loan commitment of up to $4.8bn from the US DOE's Office of Energy Dominance Financing.",
+   "overlap": []
+  },
+  {
+   "source": "Energy Monitor",
+   "title": "Recurrent Energy starts operations at two Arizona energy projects",
+   "url": "https://www.energymonitor.ai/news/recurrent-energy-starts-operations-arizona-projects/",
+   "published": "2026-12-18",
+   "source_url": "https://www.energymonitor.ai",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Recurrent Energy has announced that two projects in Maricopa County, Arizona, have reached commercial operation.",
+   "overlap": []
+  },
+  {
+   "source": "Latitude Media",
+   "title": "Which battery makers can take advantage of rising Megapack prices?",
+   "url": "https://www.latitudemedia.com/news/teslas-high-megapack-prices-are-a-window-of-opportunity-for-the-market/",
+   "published": "2026-12-17",
+   "source_url": "https://www.latitudemedia.com",
+   "topic": "Energy",
+   "access": "full",
+   "summary": "Analysts say price hikes could open a window for competitors — but only if they can overcome manufacturing hurdles.",
+   "overlap": []
+  },
+  {
+   "source": "Latitude Media",
+   "title": "2027 trends to watch, with Jesse Jenkins",
+   "url": "https://www.latitudemedia.com/news/catalyst-2027-trends-to-watch-with-jesse-jenkins/",
+   "published": "2026-12-17",
+   "source_url": "https://www.latitudemedia.com",
+   "topic": "Energy",
+   "access": "full",
+   "summary": "The Princeton professor and Firma co-founder delves into his outlook for next year.",
+   "overlap": []
+  },
+  {
+   "source": "Latitude Media",
+   "title": "What Colorado’s new large load tariff means for its data center pipeline",
+   "url": "https://www.latitudemedia.com/news/what-colorados-new-large-load-tariff-means-for-its-data-center-pipeline/",
+   "published": "2026-12-18",
+   "source_url": "https://www.latitudemedia.com",
+   "topic": "Energy",
+   "access": "full",
+   "summary": "The state just became the second in the U.S., after Nevada, to adopt a clean transition tariff.",
+   "overlap": [
+    {
+     "symbol": "TAN",
+     "strength": "loose",
+     "reason": "Solar is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Oilprice.com",
+   "title": "Russia’s Subsidies for Fuel Producers Double to Record High",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+   "published": "2026-12-18",
+   "source_url": "https://oilprice.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "Russia is set to pay record-high annual subsidies to its fuel producers, more than double the 2025 expense, while its fuel production has been hit by incessant Ukrainian drone strikes....",
+   "overlap": []
+  },
+  {
+   "source": "Oilprice.com",
+   "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+   "published": "2026-12-18",
+   "source_url": "https://oilprice.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was...",
+   "overlap": []
+  },
+  {
+   "source": "Oilprice.com",
+   "title": "Angola’s Oil Production Dips Below Government Target",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
+   "published": "2026-12-18",
+   "source_url": "https://oilprice.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to...",
+   "overlap": [
+    {
+     "symbol": "AFK",
+     "strength": "loose",
+     "reason": "Africa is named in the feed excerpt."
     }
    ]
   },
   {
    "source": "Rigzone",
-   "title": "Papua LNG Reaches FID",
-   "url": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article/?rss=true",
-   "published": "2026-12-17",
+   "title": "USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week",
+   "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_drop_over_2mm_barrels_week_on_week-18-dec-2026-185355-article/?rss=true",
+   "published": "2026-12-18",
    "source_url": "https://www.rigzone.com",
    "topic": "Energy",
    "access": "teaser",
-   "summary": "ExxonMobil and its partners made a Final Investment Decision to proceed with the development of Papua LNG, with a capacity of six million metric tons per annum.",
+   "summary": "Commercial crude oil stocks, not including the SPR, came in at 422.481 million barrels on December 11, the EIA's latest weekly petroleum status report revealed.",
    "overlap": []
   },
   {
    "source": "Rigzone",
-   "title": "Was Landman Right About 'Perfect' Oil Price?",
-   "url": "https://www.rigzone.com/news/was_landman_right_about_perfect_oil_price-17-dec-2026-185337-article/?rss=true",
-   "published": "2026-12-17",
+   "title": "Oil Pipeline Cos Push to Overhaul Contracting Rules",
+   "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/?rss=true",
+   "published": "2026-12-18",
    "source_url": "https://www.rigzone.com",
    "topic": "Energy",
    "access": "teaser",
-   "summary": "'You want oil to live above $60 but below $90', Tommy Norris, played by Billy Bob Thornton, said in one episode in the first series of Landman.",
+   "summary": "Six of the largest U.S. oil and fuel pipeline operators wrote to lawmakers saying they want federal regulators to change rules preventing the use of long-term shipping contracts on existing...",
    "overlap": []
   },
   {
    "source": "Rigzone",
-   "title": "Recovering Refinery Throughput to Boost Brent Demand",
-   "url": "https://www.rigzone.com/news/recovering_refinery_throughput_to_boost_brent_demand-17-dec-2026-185336-article/?rss=true",
-   "published": "2026-12-17",
+   "title": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+   "url": "https://www.rigzone.com/news/repsol_reliance_ongc_target_210000_bpd_at_venezuelas_carabobo-18-dec-2026-185350-article/?rss=true",
+   "published": "2026-12-18",
    "source_url": "https://www.rigzone.com",
    "topic": "Energy",
    "access": "teaser",
-   "summary": "Analysts at BMI, a unit of Fitch Solutions, revealed that they expect the Brent demand outlook to 'strengthen' into early 2027, 'supported by recovering global refinery throughput'.",
-   "overlap": []
-  },
-  {
-   "source": "Utility Dive",
-   "title": "Highland Electric Fleets adding edge compute to school bus yards",
-   "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
-   "published": "2026-12-16",
-   "source_url": "https://www.utilitydive.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
-   "overlap": []
-  },
-  {
-   "source": "Utility Dive",
-   "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
-   "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
-   "published": "2026-12-16",
-   "source_url": "https://www.utilitydive.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
-   "overlap": []
-  },
-  {
-   "source": "Utility Dive",
-   "title": "Georgia PSC orders large load customers to cover additional fuel costs",
-   "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
-   "published": "2026-12-16",
-   "source_url": "https://www.utilitydive.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public...",
-   "overlap": []
-  },
-  {
-   "source": "World Nuclear News",
-   "title": "Approval sought for Polish SMR project",
-   "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
-   "published": "2026-12-16",
-   "source_url": "https://www.world-nuclear-news.org",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at...",
+   "summary": "Spain's Repsol and Indian companies ONGC and Reliance Industries agreed to redevelop the Carabobo 1 heavy-oil block in Venezuela's Orinoco Belt, targeting to grow production from about 7,000 bpd currently...",
    "overlap": [
     {
-     "symbol": "EPOL",
+     "symbol": "RELIANCE.NS",
      "strength": "loose",
-     "reason": "Poland is named in the feed excerpt."
+     "reason": "Reliance Industries is named in the feed excerpt."
     }
    ]
   },
   {
-   "source": "World Nuclear News",
-   "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
-   "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
+   "source": "Utility Dive",
+   "title": "States file FERC complaint over PJM governance, citing permitting reform law",
+   "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
    "published": "2026-12-17",
+   "source_url": "https://www.utilitydive.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as...",
+   "overlap": []
+  },
+  {
+   "source": "Utility Dive",
+   "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+   "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+   "published": "2026-12-18",
+   "source_url": "https://www.utilitydive.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+   "overlap": []
+  },
+  {
+   "source": "Utility Dive",
+   "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+   "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+   "published": "2026-12-18",
+   "source_url": "https://www.utilitydive.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a...",
+   "overlap": []
+  },
+  {
+   "source": "World Nuclear News",
+   "title": "Installation of Bailong 2 containment starts",
+   "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
+   "published": "2026-12-18",
    "source_url": "https://www.world-nuclear-news.org",
    "topic": "Energy",
    "access": "teaser",
-   "summary": "Newcleo has completed the assembly of the primary system of its non-nuclear reactor demonstrator, and has begun melting the lead that will act as coolant in the system.",
-   "overlap": []
-  },
-  {
-   "source": "World Nuclear News",
-   "title": "First criticality for Kaleidos microreactor",
-   "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
-   "published": "2026-12-17",
-   "source_url": "https://www.world-nuclear-news.org",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Radiant's microreactor has become the sixth US Department of Energy-authorised advanced reactor to achieve criticality and is the first reactor to do so at the new DOME test bed.",
-   "overlap": []
-  },
-  {
-   "source": "AgFunder News",
-   "title": "MycoTechnology’s sweet protein clears US regulatory hurdle, CEO calls for ‘rational’ approach to UPFs",
-   "url": "https://agfundernews.com/mycotechnologys-sweet-protein-clears-us-regulatory-hurdle-ceo-calls-for-rational-approach-to-upfs",
-   "published": "2026-12-15",
-   "source_url": "https://agfundernews.com",
-   "topic": "Food and farm",
-   "access": "full",
-   "summary": "If the final UPF definition is not more consistent, warns CEO Jordi Ferre, “All we will end up doing is confusing the consumer.”",
-   "overlap": [
-    {
-     "symbol": "SI=F",
-     "strength": "loose",
-     "reason": "Silver is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "AgFunder News",
-   "title": "In Türkiye, Cargill and Doktar put farmer livelihoods ahead of technology",
-   "url": "https://agfundernews.com/in-turkiye-cargill-and-doktar-put-farmer-livelihoods-ahead-of-technology",
-   "published": "2026-12-16",
-   "source_url": "https://agfundernews.com",
-   "topic": "Food and farm",
-   "access": "full",
-   "summary": "The 1000 Farmers Endless Prosperity program provides a model on how to implement agtech that actually helps farmers.",
-   "overlap": []
-  },
-  {
-   "source": "AgFunder News",
-   "title": "From waste dairy protein to designer fibers: Grouse Fibre targets photonics",
-   "url": "https://agfundernews.com/from-waste-dairy-protein-to-designer-fibers-grouse-fibre-targets-photonics",
-   "published": "2026-12-16",
-   "source_url": "https://agfundernews.com",
-   "topic": "Food and farm",
-   "access": "full",
-   "summary": "Grouse Fibre is converting casein into high-performance fibers that could work in everything from data centers to industrial lasers.",
-   "overlap": []
-  },
-  {
-   "source": "farmdoc daily",
-   "title": "Brazilian Ranchers with Labor Violations Continue to Sell Cattle into International Supply Chains",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/brazilian-ranchers-with-labor-violations-continue-to-sell-cattle-into-international-supply-chains.html",
-   "published": "2026-12-16",
-   "source_url": "https://farmdocdaily.illinois.edu",
-   "topic": "Food and farm",
-   "access": "teaser",
-   "summary": "Brazil is the world’s leading exporter of beef and is increasingly an exporter of beef to the United States (Hanrahan, May 7, 2026, Farm Policy News). In September of this…",
-   "overlap": [
-    {
-     "symbol": "EWZ",
-     "strength": "loose",
-     "reason": "Brazil is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "farmdoc daily",
-   "title": "Changes to SCO in 2027",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/changes-to-sco-in-2027.html",
-   "published": "2026-12-16",
-   "source_url": "https://farmdocdaily.illinois.edu",
-   "topic": "Food and farm",
-   "access": "teaser",
-   "summary": "For Illinois corn and soybeans in 2027, the Supplemental Coverage Option (SCO) coverage level will increase from 86% to 90% while the Enhanced Coverage Option (ECO) will only be available…",
-   "overlap": []
-  },
-  {
-   "source": "Container News",
-   "title": "Interview with Christoforos Tsolis, Head of Product at HarborLab: The hidden cost of manual port cost management",
-   "url": "https://container-news.com/interview-with-christoforos-tsolis-head-of-product-at-harborlab-the-hidden-cost-of-manual-port-cost-management/",
-   "published": "2026-12-17",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "full",
-   "summary": "The shipping industry has made significant progress in digitalising voyage planning, fuel management and emissions monitoring. Yet the management of one of its largest operating expenses, port costs, continues to...",
-   "overlap": []
-  },
-  {
-   "source": "Container News",
-   "title": "Suez Canal revenues double as vessel traffic surges in first half of December",
-   "url": "https://container-news.com/suez-canal-revenues-double-as-vessel-traffic-surges-in-first-half-of-december/",
-   "published": "2026-12-17",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "full",
-   "summary": "The Suez Canal recorded a significant year-on-year increase in vessel traffic and revenues during the first half of December 2026, amid the gradual return of major shipping lines to the...",
-   "overlap": []
-  },
-  {
-   "source": "Container News",
-   "title": "Eastern Pacific Shipping’s RS Atlantico achieves dual DNV noise certification in industry first",
-   "url": "https://container-news.com/eastern-pacific-shippings-rs-atlantico-achieves-dual-dnv-noise-certification-in-industry-first/",
-   "published": "2026-12-17",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "full",
-   "summary": "Eastern Pacific Shipping’s (EPS) recently delivered pure car and truck carrier (PCTC), RS ATLANTICO, has become the first vessel in the world to be delivered with both DNV’s Silent(E) and...",
+   "summary": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power...",
    "overlap": [
     {
      "symbol": "MCHI",
@@ -3046,257 +2932,486 @@
    ]
   },
   {
-   "source": "Hellenic Shipping News",
-   "title": "Baltic Dry Index falls to 3173 down 20 points",
-   "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3173-down-20-points/",
-   "published": "2026-12-17",
-   "source_url": "https://www.hellenicshippingnews.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Today, Thursday, December 17 2026, the Baltic Dry Index decreased by 20 points, reaching 3173 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for...",
+   "source": "World Nuclear News",
+   "title": "US data centre developer to evaluate Xe-100 deployment",
+   "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+   "published": "2026-12-18",
+   "source_url": "https://www.world-nuclear-news.org",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled reactors at Tract's data...",
    "overlap": [
     {
-     "symbol": "BDI",
-     "strength": "direct",
-     "reason": "Baltic Dry Index is named in the headline."
+     "symbol": "XE",
+     "strength": "loose",
+     "reason": "X-energy is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "World Nuclear News",
+   "title": "Taipower applies to restart second nuclear power plant",
+   "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+   "published": "2026-12-18",
+   "source_url": "https://www.world-nuclear-news.org",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the restart...",
+   "overlap": [
+    {
+     "symbol": "EWT",
+     "strength": "loose",
+     "reason": "Taiwan is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "AgFunder News",
+   "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
+   "url": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
+   "published": "2026-12-17",
+   "source_url": "https://agfundernews.com",
+   "topic": "Food and farm",
+   "access": "full",
+   "summary": "Plus: Dubai's new Gigafarm",
+   "overlap": [
+    {
+     "symbol": "VGK",
+     "strength": "loose",
+     "reason": "Europe is named in the feed excerpt."
     },
     {
-     "symbol": "IRONORE",
+     "symbol": "AFK",
      "strength": "loose",
-     "reason": "Iron ore is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Hellenic Shipping News",
-   "title": "New Research Highlights Cargo Owners’ Willingness To Pay For Green Shipping",
-   "url": "https://www.hellenicshippingnews.com/new-research-highlights-cargo-owners-willingness-to-pay-for-green-shipping/",
-   "published": "2026-12-17",
-   "source_url": "https://www.hellenicshippingnews.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "New research dives deep into the willingness of cargo owners to pay for green shipping. Using secondary research and first-hand fieldwork that included interviews and questionnaires conducted between April and...",
-   "overlap": []
-  },
-  {
-   "source": "Hellenic Shipping News",
-   "title": "Asian LSFO market under pressure amid supply recovery, moderate demand",
-   "url": "https://www.hellenicshippingnews.com/asian-lsfo-market-under-pressure-amid-supply-recovery-moderate-demand/",
-   "published": "2026-12-17",
-   "source_url": "https://www.hellenicshippingnews.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "The Asian low sulfur fuel oil market will likely face downward pressure in 2027 as recuperating Middle East oil flows and recovering refinery runs help gradually rebuild regional stockpiles, market...",
-   "overlap": []
-  },
-  {
-   "source": "Splash247",
-   "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
-   "url": "https://splash247.com/shearwater-adds-more-time-to-totalenergies-seismic-campaign-off-angola/",
-   "published": "2026-12-17",
-   "source_url": "https://splash247.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Norwegian seismic specialist Shearwater has secured additional work from TotalEnergies offshore Angola, extending its previously announced 4D seismic acquisition campaign by approximately two months. The latest award covers two surveys...",
-   "overlap": [
-    {
-     "symbol": "TTE",
-     "strength": "direct",
-     "reason": "TotalEnergies is named in the headline."
+     "reason": "Africa is named in the feed excerpt."
     },
     {
-     "symbol": "AMZN",
+     "symbol": "INDA",
      "strength": "loose",
-     "reason": "Amazon is named in the feed excerpt."
+     "reason": "India is named in the feed excerpt."
     }
    ]
   },
   {
-   "source": "Splash247",
-   "title": "Noble jackup lined up for North Sea CO2 well",
-   "url": "https://splash247.com/noble-jackup-lined-up-for-north-sea-co2-well/",
+   "source": "AgFunder News",
+   "title": "Vivici bets on India to scale precision-fermented dairy proteins",
+   "url": "https://agfundernews.com/vivici-bets-on-india-to-scale-precision-fermented-dairy-proteins",
    "published": "2026-12-17",
-   "source_url": "https://splash247.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Noble Corporation’s Noble Intrepid jackup is in line for up to 76 days of drilling and testing at the Northern Endurance Partnership’s carbon storage project in the UK sector of...",
-   "overlap": []
-  },
-  {
-   "source": "Splash247",
-   "title": "Wood secures fresh work on three Irish Sea gas fields",
-   "url": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/",
-   "published": "2026-12-17",
-   "source_url": "https://splash247.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Aberdeen-based engineering contractor Wood has secured a $68m deal from Spirit Energy covering three gas fields in the East Irish Sea and the terminal that processes their output. The three-year...",
-   "overlap": []
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Mixed reception to EU green light for heavier and longer trucks",
-   "url": "https://theloadstar.com/mixed-reception-to-eu-green-light-for-heavier-and-longer-trucks/",
-   "published": "2026-12-17",
-   "source_url": "https://theloadstar.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Road transport operators have welcomed an EU agreement to allow heavier and longer trucks to operate cross-border services, but safety campaigners have slammed the change, warning it lacks adequate safeguards....",
-   "overlap": []
-  },
-  {
-   "source": "The Loadstar",
-   "title": "MSC port switch ends its direct UK-US box shipping connection",
-   "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
-   "published": "2026-12-17",
-   "source_url": "https://theloadstar.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "The world’s largest box shipping line, MSC, appears to be retreating from the oldest container shipping routes – the westbound transatlantic – revealing today that it will no longer offer...",
+   "source_url": "https://agfundernews.com",
+   "topic": "Food and farm",
+   "access": "full",
+   "summary": "“Brands can now confidently launch innovative new consumer products knowing their supply is locked in,\" says Vivici CCO Simon Penfold.",
    "overlap": [
     {
-     "symbol": "EWW",
+     "symbol": "INDA",
+     "strength": "direct",
+     "reason": "India is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "AgFunder News",
+   "title": "The race to build better crops: 15 plant breeding startups to watch in 2027",
+   "url": "https://agfundernews.com/the-race-to-build-better-crops-15-plant-breeding-startups-to-watch-in-2027",
+   "published": "2026-12-18",
+   "source_url": "https://agfundernews.com",
+   "topic": "Food and farm",
+   "access": "full",
+   "summary": "From designer enzymes that could enable gene editing in planta to tech that can precisely move large chunks of DNA around the genome, a new generation of startups is expanding...",
+   "overlap": [
+    {
+     "symbol": "INDA",
      "strength": "loose",
-     "reason": "Mexico is named in the feed excerpt."
+     "reason": "India is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "farmdoc daily",
+   "title": "When Creating 2027 Crop Budgets, Keep In Mind Family Living Costs",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/when-creating-2027-crop-budgets-keep-in-mind-family-living-costs.html",
+   "published": "2026-12-18",
+   "source_url": "https://farmdocdaily.illinois.edu",
+   "topic": "Food and farm",
+   "access": "teaser",
+   "summary": "In 2025, the total noncapital living expenses of 1,313 farm families enrolled in the Illinois Farm Business Farm Management Association (FBFM) averaged $96,383–or about $8,000 a month for each family…",
+   "overlap": []
+  },
+  {
+   "source": "farmdoc daily",
+   "title": "The 119th Congress Will Finally Finish the Farm Bill",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/the-119th-congress-will-finally-finish-the-farm-bill.html",
+   "published": "2026-12-18",
+   "source_url": "https://farmdocdaily.illinois.edu",
+   "topic": "Food and farm",
+   "access": "teaser",
+   "summary": "On Friday, December 18, 2026, Congress will finally finish the Farm Bill. On Thursday, Senators voted 92 to 7 to invoke cloture on the compromise version previously passed by the…",
+   "overlap": []
+  },
+  {
+   "source": "Container News",
+   "title": "Maersk revises peak season surcharge from Far East Asia to Oman",
+   "url": "https://container-news.com/maersk-revises-peak-season-surcharge-from-far-east-asia-to-oman/",
+   "published": "2026-12-18",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Maersk has announced revised Peak Season Surcharge (PSS) levels for container shipments from Far East Asia to Oman, effective from January 2027. The revised surcharge will take effect on 1...",
+   "overlap": [
+    {
+     "symbol": "EWJ",
+     "strength": "loose",
+     "reason": "Japan is named in the feed excerpt."
+    },
+    {
+     "symbol": "EWY",
+     "strength": "loose",
+     "reason": "South Korea is named in the feed excerpt."
+    },
+    {
+     "symbol": "EWT",
+     "strength": "loose",
+     "reason": "Taiwan is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Container News",
+   "title": "CMA CGM launches MIDAS 3 service connecting Indian subcontinent and West Africa",
+   "url": "https://container-news.com/cma-cgm-launches-midas-3-service-connecting-indian-subcontinent-and-west-africa/",
+   "published": "2026-12-18",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "full",
+   "summary": "CMA CGM has announced the launch of its new MIDAS 3 service, expanding its shipping network between the Indian subcontinent and West and Central Africa. The fortnightly service will be...",
+   "overlap": [
+    {
+     "symbol": "AFK",
+     "strength": "direct",
+     "reason": "Africa is named in the headline."
+    },
+    {
+     "symbol": "INDA",
+     "strength": "loose",
+     "reason": "India is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Container News",
+   "title": "MSC raises Far East freight rates to Europe, North Africa and Black Sea for January",
+   "url": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea-for-january/",
+   "published": "2026-12-18",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "full",
+   "summary": "MSC Mediterranean Shipping Company has announced higher Freight All Kinds (FAK) rates for shipments from the Far East to Northern Europe, the Mediterranean, North Africa and the Black Sea, effective...",
+   "overlap": [
+    {
+     "symbol": "VGK",
+     "strength": "direct",
+     "reason": "Europe is named in the headline."
+    },
+    {
+     "symbol": "AFK",
+     "strength": "direct",
+     "reason": "Africa is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "European bunker demand under pressure as policy reshapes buying",
+   "url": "https://www.hellenicshippingnews.com/european-bunker-demand-under-pressure-as-policy-reshapes-buying/",
+   "published": "2026-12-18",
+   "source_url": "https://www.hellenicshippingnews.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "European conventional bunker fuel demand could weaken in 2027 as emissions regulations weigh on consumption, although shifting compliance costs and relatively cheap alternatives to biofuels could reshape fuel purchasing patterns,...",
+   "overlap": []
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "Ageing fleet increases need for ship recycling capacity",
+   "url": "https://www.hellenicshippingnews.com/ageing-fleet-increases-need-for-ship-recycling-capacity/",
+   "published": "2026-12-18",
+   "source_url": "https://www.hellenicshippingnews.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "New analysis from Danish Shipping shows that the global fleet is ageing while the number of ships being recycled has fallen sharply. As new, more energy-efficient ships enter service, the...",
+   "overlap": [
+    {
+     "symbol": "INDA",
+     "strength": "loose",
+     "reason": "India is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "LNG and biofuels fuelled FuelEU’s first-year surplus market – DNV",
+   "url": "https://www.hellenicshippingnews.com/lng-and-biofuels-fuelled-fueleus-first-year-surplus-market-dnv/",
+   "published": "2026-12-18",
+   "source_url": "https://www.hellenicshippingnews.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "LNG and biofuels generated most of the compliance surplus in the first year of FuelEU Maritime despite accounting for a small share of the energy consumed by ships, according to...",
+   "overlap": []
+  },
+  {
+   "source": "Splash247",
+   "title": "2026: The year shipping monetised mayhem",
+   "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+   "published": "2026-12-18",
+   "source_url": "https://splash247.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter...",
+   "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "loose",
+     "reason": "China is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Splash247",
+   "title": "Avenir LNG returns to China for bunker newbuild brace",
+   "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
+   "published": "2026-12-18",
+   "source_url": "https://splash247.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for...",
+   "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "direct",
+     "reason": "China is named in the headline."
+    },
+    {
+     "symbol": "EWJ",
+     "strength": "loose",
+     "reason": "Japan is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "Splash247",
+   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+   "url": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
+   "published": "2026-12-18",
+   "source_url": "https://splash247.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans...",
+   "overlap": []
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Ocean freight rates ex-India set to rise as export volumes grow",
+   "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/",
+   "published": "2026-12-18",
+   "source_url": "https://theloadstar.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Container freight rates on major Indian trades to the Persian Gulf and western markets appear to be heading into further upward swings. Indian exporters are beginning to see a renewed...",
+   "overlap": [
+    {
+     "symbol": "INDA",
+     "strength": "direct",
+     "reason": "India is named in the headline."
     }
    ]
   },
   {
    "source": "The Loadstar",
-   "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
-   "url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/",
-   "published": "2026-12-17",
+   "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
+   "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
+   "published": "2026-12-18",
    "source_url": "https://theloadstar.com",
    "topic": "Shipping and logistics",
    "access": "partial",
-   "summary": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overlap for the first time since the...",
+   "summary": "Container spot freight rates on the Asia-Europe trades had another week of double-digit increases, spurred by a series of mid-week price hikes by carriers. Drewry’s World Container Index (WCI), this...",
+   "overlap": [
+    {
+     "symbol": "VGK",
+     "strength": "loose",
+     "reason": "Europe is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Fears a pre-CNY shipping rush could increase port congestion",
+   "url": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
+   "published": "2026-12-18",
+   "source_url": "https://theloadstar.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Strong Chinese export growth and tightening vessel capacity could herald a traditional pre-Chinese New Year (CNY) shipping rush, threatening to exacerbate congestion across already disrupted container shipping networks. With CNY...",
+   "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "loose",
+     "reason": "China is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "gCaptain",
+   "title": "Gulf Shipping Attacks Reach Wartime High",
+   "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+   "published": "2026-12-18",
+   "source_url": "https://gcaptain.com",
+   "topic": "Shipping and logistics",
+   "access": "teaser",
+   "summary": "Iranian attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, according to Orbital Risk Intelligence, with 14 ships struck over four days and...",
    "overlap": []
   },
   {
    "source": "gCaptain",
-   "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
-   "url": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships/",
-   "published": "2026-12-16",
+   "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+   "url": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+   "published": "2026-12-18",
    "source_url": "https://gcaptain.com",
    "topic": "Shipping and logistics",
    "access": "teaser",
-   "summary": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
+   "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
    "overlap": []
   },
   {
    "source": "gCaptain",
-   "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-   "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
-   "published": "2026-12-16",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+   "published": "2026-12-18",
    "source_url": "https://gcaptain.com",
    "topic": "Shipping and logistics",
    "access": "teaser",
-   "summary": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
-   "overlap": []
+   "summary": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the...",
+   "overlap": [
+    {
+     "symbol": "VGK",
+     "strength": "direct",
+     "reason": "Europe is named in the headline."
+    }
+   ]
   },
   {
-   "source": "gCaptain",
-   "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
-   "url": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
-   "published": "2026-12-16",
-   "source_url": "https://gcaptain.com",
-   "topic": "Shipping and logistics",
-   "access": "teaser",
-   "summary": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings. In...",
+   "source": "Carbon Brief",
+   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "published": "2026-12-17",
+   "source_url": "https://www.carbonbrief.org",
+   "topic": "Climate and policy",
+   "access": "full",
+   "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
    "overlap": []
   },
   {
    "source": "Carbon Brief",
-   "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
-   "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
-   "published": "2026-12-16",
+   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+   "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+   "published": "2026-12-18",
    "source_url": "https://www.carbonbrief.org",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including…",
+   "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
+   "overlap": []
+  },
+  {
+   "source": "Carbon Brief",
+   "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+   "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+   "published": "2026-12-18",
+   "source_url": "https://www.carbonbrief.org",
+   "topic": "Climate and policy",
+   "access": "full",
+   "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+   "overlap": []
+  },
+  {
+   "source": "Carbon Herald",
+   "title": "SBTi Clarifies Carbon Removal Rules As Companies Face New Net-Zero Requirements",
+   "url": "https://carbonherald.com/sbti-clarifies-carbon-removal-rules-companies-net-zero-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=sbti-clarifies-carbon-removal-rules-companies-net-zero-requirements",
+   "published": "2026-12-18",
+   "source_url": "https://carbonherald.com",
+   "topic": "Climate and policy",
+   "access": "teaser",
+   "summary": "The Science Based Targets initiative (SBTi) has published new guidance on carbon removal under its Corporate Net-Zero Standard…",
+   "overlap": []
+  },
+  {
+   "source": "Carbon Herald",
+   "title": "Eco-Power Nusantara Partners With Crystalchain To Scale Biochar In Indonesia",
+   "url": "https://carbonherald.com/eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia",
+   "published": "2026-12-18",
+   "source_url": "https://carbonherald.com",
+   "topic": "Climate and policy",
+   "access": "teaser",
+   "summary": "Eco-Power Nusantara, an industrial biochar producer in West Kalimantan, Indonesia, has partnered with Parisian traceability solutions firm Crystalchain…",
    "overlap": [
     {
      "symbol": "EIDO",
-     "strength": "loose",
-     "reason": "Indonesia is named in the feed excerpt."
-    },
-    {
-     "symbol": "EPHE",
-     "strength": "loose",
-     "reason": "Philippines is named in the feed excerpt."
+     "strength": "direct",
+     "reason": "Indonesia is named in the headline."
     }
    ]
   },
   {
    "source": "Carbon Herald",
-   "title": "Regenerate The Economy Buys 50% Stake In A Dutch BECCS Project & Appoints New Chief Investment Officer",
-   "url": "https://carbonherald.com/regenerate-the-economy-buys-50-stake-in-a-dutch-beccs-project-appoints-new-chief-investment-officer/",
-   "published": "2026-12-17",
+   "title": "Frontier Backs Arca On A First-Of-Its-Kind Surficial Mineralization Project In Canada",
+   "url": "https://carbonherald.com/frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada",
+   "published": "2026-12-18",
    "source_url": "https://carbonherald.com",
    "topic": "Climate and policy",
    "access": "teaser",
-   "summary": "Dutch clean energy and carbon removal group Regenerate the Economy (RTE) has appointed Jonny Mulligan as its new…",
-   "overlap": []
-  },
-  {
-   "source": "Carbon Herald",
-   "title": "Gold Standard Appoints Three New Members To Board Of Directors",
-   "url": "https://carbonherald.com/gold-standard-appoints-three-new-members-to-board-of-directors/",
-   "published": "2026-12-17",
-   "source_url": "https://carbonherald.com",
-   "topic": "Climate and policy",
-   "access": "teaser",
-   "summary": "The Gold Standard Foundation has appointed Charles Ehrhart, Kamran Khan, and Steven Tebbe to its Board of Directors,…",
-   "overlap": []
-  },
-  {
-   "source": "Carbon Herald",
-   "title": "atNorth Explores Direct Air Capture Using Surplus Heat From Danish Data Center",
-   "url": "https://carbonherald.com/atnorth-explores-direct-air-capture-using-surplus-heat-from-danish-data-center/",
-   "published": "2026-12-17",
-   "source_url": "https://carbonherald.com",
-   "topic": "Climate and policy",
-   "access": "teaser",
-   "summary": "Nordic data center operator atNorth has launched a collaborative feasibility study with the University of Southern Denmark (SDU),…",
+   "summary": "This week, Arca announced its first commercial carbon dioxide removal (CDR) project called Activation Minérale Industrielle (AMI), which…",
    "overlap": []
   },
   {
    "source": "Dialogue Earth",
-   "title": "How far can China tap overseas green finance?",
-   "url": "https://dialogue.earth/en/climate/how-far-can-china-tap-overseas-green-finance/",
-   "published": "2026-12-16",
+   "title": "Colombia’s El Alacrán copper mine prompts sacrifice zone fears",
+   "url": "https://dialogue.earth/en/energy/colombias-el-alacran-copper-mine-prompts-sacrifice-zone-fears/",
+   "published": "2026-12-17",
    "source_url": "https://dialogue.earth/en/",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "China is exploring ways to use overseas capital to support its green development, but financing costs and regulation pose a challenge",
+   "summary": "Four hundred families are facing relocation for the country’s first industrial-scale copper mine in Córdoba",
    "overlap": [
     {
-     "symbol": "MCHI",
+     "symbol": "HG=F",
      "strength": "direct",
-     "reason": "China is named in the headline."
+     "reason": "Copper is named in the headline."
+    },
+    {
+     "symbol": "ECH",
+     "strength": "loose",
+     "reason": "Chile is named in the feed excerpt."
     }
    ]
   },
   {
    "source": "Mongabay",
-   "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
-   "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
-   "published": "2026-12-17",
+   "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
+   "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
+   "published": "2026-12-18",
    "source_url": "https://news.mongabay.com",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and...",
+   "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a...",
    "overlap": []
   },
   {
    "source": "Mongabay",
-   "title": "Gonzalo Ortuño on the power of reporting from a place of indignation in Latin America",
-   "url": "https://news.mongabay.com/2026/12/gonzalo-ortuno-on-the-power-of-reporting-from-a-place-of-indignation-in-latin-america/",
-   "published": "2026-12-17",
+   "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+   "published": "2026-12-18",
    "source_url": "https://news.mongabay.com",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "For Gonzalo Ortuño, working from a place of indignation “gives meaning and purpose” to his reporting on the natural world. He shares that feeling with his colleagues at Mongabay Latam....",
+   "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported...",
    "overlap": [
     {
      "symbol": "AMZN",
@@ -3304,92 +3419,48 @@
      "reason": "Amazon is named in the feed excerpt."
     },
     {
-     "symbol": "EWW",
+     "symbol": "VGK",
      "strength": "loose",
-     "reason": "Mexico is named in the feed excerpt."
+     "reason": "Europe is named in the feed excerpt."
+    },
+    {
+     "symbol": "AFK",
+     "strength": "loose",
+     "reason": "Africa is named in the feed excerpt."
     }
    ]
   },
   {
    "source": "Mongabay",
-   "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
-   "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
-   "published": "2026-12-17",
+   "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+   "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+   "published": "2026-12-18",
    "source_url": "https://news.mongabay.com",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor...",
-   "overlap": []
-  },
-  {
-   "source": "ChinaTalk",
-   "title": "WarTalk with Colin Kahl on AI",
-   "url": "https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai",
-   "published": "2026-12-16",
-   "source_url": "https://www.chinatalk.media",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "+ Mutually assured denial",
+   "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC),...",
    "overlap": [
     {
-     "symbol": "MCHI",
+     "symbol": "INDA",
      "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "ChinaTalk",
-   "title": "The LARP Gap",
-   "url": "https://www.chinatalk.media/p/the-larp-gap",
-   "published": "2026-12-17",
-   "source_url": "https://www.chinatalk.media",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "Chinese leaders learn to knife-fight. Ours write memos.",
-   "overlap": []
-  },
-  {
-   "source": "Culpium (Tim Culpan)",
-   "title": "How US Cloud Providers Service Sanctioned Chinese Entities",
-   "url": "https://www.culpium.com/p/how-us-cloud-providers-service-sanctioned",
-   "published": "2026-12-17",
-   "source_url": "https://www.culpium.com",
-   "topic": "China and Asia",
-   "access": "partial",
-   "summary": "[Exclusive] AWS has multiple ties to flagged entities, Microsoft’s China partner works closely with Huawei, while Google seems cleanest of the lot",
-   "overlap": [
-    {
-     "symbol": "MSFT",
-     "strength": "loose",
-     "reason": "Microsoft is named in the feed excerpt."
-    },
-    {
-     "symbol": "AMZN",
-     "strength": "loose",
-     "reason": "Amazon is named in the feed excerpt."
-    },
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
+     "reason": "India is named in the feed excerpt."
     }
    ]
   },
   {
    "source": "Hello China Tech",
-   "title": "ByteDance Centralizes AI Under a Chip Ceiling",
-   "url": "https://hellochinatech.com/p/bytedance-ai-restructuring",
-   "published": "2026-12-16",
+   "title": "DeepSeek Puts Ascend Kernel Skills in Open Weights",
+   "url": "https://hellochinatech.com/p/deepseek-huawei-ascend-kernels",
+   "published": "2026-12-18",
    "source_url": "https://hellochinatech.com",
    "topic": "China and Asia",
    "access": "full",
-   "summary": "CEO Liang Rubo's AI restructuring pools ByteDance's compute and engineering under shared teams as tighter US chip rules delay financing in Brazil.",
+   "summary": "DeepSeek's open weights let rival AI labs write and test training code for Huawei's Ascend chips on their own systems.",
    "overlap": [
     {
-     "symbol": "EWZ",
+     "symbol": "NVDA",
      "strength": "loose",
-     "reason": "Brazil is named in the feed excerpt."
+     "reason": "NVIDIA is named in the feed excerpt."
     },
     {
      "symbol": "MCHI",
@@ -3400,82 +3471,83 @@
   },
   {
    "source": "TechCrunch Climate",
-   "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-   "published": "2026-12-16",
+   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+   "published": "2026-12-17",
    "source_url": "https://techcrunch.com/category/climate/",
    "topic": "Startups and deals",
    "access": "teaser",
-   "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+   "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
    "overlap": []
   },
   {
    "source": "TechCrunch Climate",
-   "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-   "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-   "published": "2026-12-16",
+   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+   "published": "2026-12-17",
    "source_url": "https://techcrunch.com/category/climate/",
    "topic": "Startups and deals",
    "access": "teaser",
-   "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+   "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
    "overlap": []
   }
  ],
  "reading_quiet": [
-  "SemiAnalysis",
   "Chipstrat",
+  "Culpium (Tim Culpan)",
+  "ChinaTalk",
   "Fabricated Knowledge",
   "CTVC"
  ],
  "climate": [
   {
    "region": "Americas",
-   "headline": "Gonzalo Ortuño on the power of reporting from a place of indignation in Latin America",
-   "detail": "For Gonzalo Ortuño, working from a place of indignation “gives meaning and purpose” to his reporting on the natural world. He shares that feeling with his colleagues at Mongabay Latam. “It’s like a little engine that helps our articles be...",
-   "source": "Mongabay, 17 Dec",
-   "source_url": "https://news.mongabay.com/2026/12/gonzalo-ortuno-on-the-power-of-reporting-from-a-place-of-indignation-in-latin-america/"
+   "headline": "Frontier Backs Arca On A First-Of-Its-Kind Surficial Mineralization Project In Canada",
+   "detail": "This week, Arca announced its first commercial carbon dioxide removal (CDR) project called Activation Minérale Industrielle (AMI), which…",
+   "source": "Carbon Herald, 18 Dec",
+   "source_url": "https://carbonherald.com/frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada"
   },
   {
    "region": "East Asia",
-   "headline": "How far can China tap overseas green finance?",
-   "detail": "China is exploring ways to use overseas capital to support its green development, but financing costs and regulation pose a challenge",
-   "source": "Dialogue Earth, 16 Dec",
-   "source_url": "https://dialogue.earth/en/climate/how-far-can-china-tap-overseas-green-finance/"
+   "headline": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
+   "detail": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme. Sino-Metals Leach Zambia, a subsidiary...",
+   "source": "Mongabay, 17 Dec",
+   "source_url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/"
   },
   {
    "region": "Europe",
-   "headline": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
-   "detail": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the...",
-   "source": "Mongabay, 16 Dec",
-   "source_url": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/"
+   "headline": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+   "detail": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+   "source": "Carbon Brief, 18 Dec",
+   "source_url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded"
   },
   {
    "region": "Middle East and Africa",
-   "headline": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
-   "detail": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village....",
-   "source": "Mongabay, 16 Dec",
-   "source_url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/"
+   "headline": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+   "detail": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is equipping young people and communities in the Niger Delta region in southern Nigeria with digital tools to document...",
+   "source": "Mongabay, 17 Dec",
+   "source_url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/"
   },
   {
    "region": "Oceania",
-   "headline": "Air New Zealand Selects Deep Sky For First Direct Air Capture Credit Purchase",
-   "detail": "Air New Zealand has agreed to purchase direct air capture (DAC) carbon removal credits from Canada’s Deep Sky,…",
+   "headline": "ExxonMobil Invests $14.5 Billion In Papua LNG Project Featuring Carbon Capture Technology",
+   "detail": "ExxonMobil is stepping up its investment in Papua LNG, committing billions of dollars to expand liquefied natural gas…",
    "source": "Carbon Herald, 17 Dec",
-   "source_url": "https://carbonherald.com/air-new-zealand-selects-deep-sky-for-first-direct-air-capture-credit-purchase/"
+   "source_url": "https://carbonherald.com/exxonmobil-invests-14-5-billion-in-papua-lng-project-featuring-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=exxonmobil-invests-14-5-billion-in-papua-lng-project-featuring-carbon-capture-technology"
   },
   {
    "region": "South Asia",
-   "headline": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
-   "detail": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor Malaka Rodrigo for Mongabay. Researchers monitored 443 female Asian elephants...",
-   "source": "Mongabay, 17 Dec",
-   "source_url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/"
+   "headline": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+   "detail": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son...",
+   "source": "Mongabay, 18 Dec",
+   "source_url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/"
   },
   {
    "region": "Southeast Asia",
-   "headline": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
-   "detail": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and...",
-   "source": "Mongabay, 16 Dec",
-   "source_url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/"
+   "headline": "Eco-Power Nusantara Partners With Crystalchain To Scale Biochar In Indonesia",
+   "detail": "Eco-Power Nusantara, an industrial biochar producer in West Kalimantan, Indonesia, has partnered with Parisian traceability solutions firm Crystalchain…",
+   "source": "Carbon Herald, 18 Dec",
+   "source_url": "https://carbonherald.com/eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia"
   }
  ],
  "gaps": [
@@ -5022,14 +5094,10 @@
    "name": "Brent minus WTI",
    "unit": "USD/bbl",
    "kind": "diff",
-   "value": 7.84,
-   "prev": 7.57,
-   "change": 0.27,
+   "value": 8.15,
+   "prev": 7.84,
+   "change": 0.31,
    "spark": [
-    {
-     "p": "2026-11-10",
-     "v": 5.45
-    },
     {
      "p": "2026-11-11",
      "v": 5.45
@@ -5105,6 +5173,10 @@
     {
      "p": "2026-12-16",
      "v": 7.843
+    },
+    {
+     "p": "2026-12-17",
+     "v": 8.154
     }
    ],
    "touches": [
@@ -5118,21 +5190,17 @@
    ],
    "inputs": "BZ=F and CL=F",
    "note": "Gap between the two main crude benchmarks.",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "id": "copper_aluminum",
    "name": "Copper to aluminum price ratio",
    "unit": "x",
    "kind": "ratio",
-   "value": 4.37,
-   "prev": 4.44,
-   "change": -0.07,
+   "value": 4.38,
+   "prev": 4.37,
+   "change": 0.01,
    "spark": [
-    {
-     "p": "2026-11-10",
-     "v": 4.562
-    },
     {
      "p": "2026-11-11",
      "v": 4.527
@@ -5208,6 +5276,10 @@
     {
      "p": "2026-12-16",
      "v": 4.368
+    },
+    {
+     "p": "2026-12-17",
+     "v": 4.377
     }
    ],
    "touches": [
@@ -5220,21 +5292,17 @@
    ],
    "inputs": "HG=F and ALI=F",
    "note": "Copper in USD per tonne (pounds converted) divided by aluminum in USD per tonne.",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "id": "copper_gold",
    "name": "Copper to gold ratio",
    "unit": "x 1000",
    "kind": "ratio",
-   "value": 1.43,
-   "prev": 1.45,
-   "change": -0.02,
+   "value": 1.47,
+   "prev": 1.43,
+   "change": 0.04,
    "spark": [
-    {
-     "p": "2026-11-10",
-     "v": 1.531
-    },
     {
      "p": "2026-11-11",
      "v": 1.572
@@ -5310,6 +5378,10 @@
     {
      "p": "2026-12-16",
      "v": 1.427
+    },
+    {
+     "p": "2026-12-17",
+     "v": 1.465
     }
    ],
    "touches": [
@@ -5321,73 +5393,14 @@
    ],
    "inputs": "HG=F and GC=F",
    "note": "Copper USD per pound divided by gold USD per ounce, times 1000. A familiar growth-versus-safety gauge.",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   }
  ],
- "flags": [
-  {
-   "symbol": "EWA",
-   "tier": "look_into",
-   "reason": "Down 10.0% this week, 3.3 times its usual weekly swing (about ±3.0%); 4.8 points below the Regional equity gauges median.",
-   "z_own": -3.3,
-   "z_peer": -2.07,
-   "verified": {
-    "status": "single",
-    "text": "one source so far"
-   }
-  },
-  {
-   "symbol": "LYB",
-   "tier": "keep_an_eye",
-   "reason": "Down 15.3% this week, 2.7 times its usual weekly swing (about ±5.6%); 9.2 points below the chemical companies median.",
-   "z_own": -2.74,
-   "z_peer": -2.01,
-   "verified": {
-    "status": "single",
-    "text": "one source so far"
-   }
-  },
-  {
-   "symbol": "USDKRW",
-   "tier": "keep_an_eye",
-   "reason": "Up 2.4% this week, 2.7 times its usual weekly swing (about ±0.9%); 2.1 points above the emerging-market currencies median.",
-   "z_own": 2.7,
-   "z_peer": 2.32,
-   "verified": {
-    "status": "single",
-    "text": "one source so far"
-   }
-  },
-  {
-   "symbol": "EWW",
-   "tier": "keep_an_eye",
-   "reason": "Down 7.8% this week, 2.7 times its usual weekly swing (about ±2.9%); 6.1 points below the Latin America median.",
-   "z_own": -2.7,
-   "z_peer": -1.98,
-   "news": [
-    {
-     "kind": "reading",
-     "title": "MSC port switch ends its direct UK-US box shipping connection",
-     "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
-     "strength": "loose"
-    },
-    {
-     "kind": "reading",
-     "title": "Gonzalo Ortuño on the power of reporting from a place of indignation in Latin America",
-     "url": "https://news.mongabay.com/2026/12/gonzalo-ortuno-on-the-power-of-reporting-from-a-place-of-indignation-in-latin-america/",
-     "strength": "loose"
-    }
-   ],
-   "verified": {
-    "status": "single",
-    "text": "one source so far"
-   }
-  }
- ],
+ "flags": [],
  "flag_basis": {
-  "sessions": 33,
+  "sessions": 34,
   "mode": "mostly learned",
-  "note": "33 earlier sessions on record; normal ranges come mostly from each item's own history.",
+  "note": "34 earlier sessions on record; normal ranges come mostly from each item's own history.",
   "below_the_bar": 0
  },
  "quality": {
@@ -5400,8 +5413,8 @@
   "agreed": 0,
   "differed": 0,
   "flags_confirmed": 0,
-  "flags_total": 4,
-  "planned_flagged": 4,
+  "flags_total": 0,
+  "planned_flagged": 0,
   "planned_sample": 8,
   "untiered": [],
   "differences": []
