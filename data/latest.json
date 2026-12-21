@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T16:07:35Z",
+ "generated_at": "2026-12-21T20:28:17Z",
  "data_date": "2026-12-18",
- "edition": "saturday",
- "summary": "Among chip and equipment names, Texas Instruments led (+3.1%) and Micron lagged (-6.2%). Among country and regional funds, Indonesia led (+2.9%) and South Korea lagged (-2.6%). In resources, Brent +0.9%, US natural gas -1.0%, European gas +2.3%, gold -1.1%, copper -0.2%. In rates and currencies, the 10-year Treasury yield ended at 4.98% (-0.01 points) and the dollar rose 0.2% against the yen. No move stood out against its own history or its comparison group.",
+ "edition": "weekday",
+ "summary": "Prices are the 18 Dec closes. The Nasdaq rose 1.9% to 24,888.18, and the VIX fell 14.7% to 17.39. Among chip and equipment names, Texas Instruments led (+3.1%) and Micron lagged (-6.2%). Among country and regional funds, Indonesia led (+2.9%) and South Korea lagged (-2.6%). In resources, Brent +0.4%, US natural gas -1.2%, European gas +2.7%, gold -1.1%, copper -0.5%. In rates and currencies, the 10-year Treasury yield ended at 4.98% (+0.08 points) and the dollar rose 0.2% against the yen. No move stood out against its own history or its comparison group.",
  "groups": [
   {
    "id": "macros",
@@ -26,12 +26,10 @@
      "name": "Nasdaq Composite",
      "src": "Nasdaq (via FRED)",
      "tier": "aggregator",
-     "last": 24420.18,
-     "chg_1d": null,
-     "chg_1w": null,
-     "chg_1m": null,
-     "as_of": "2026-12-17",
-     "note": "Carried from the 17 Dec brief: HTTP 403."
+     "last": 24888.18,
+     "chg_1d": 1.92,
+     "chg_1w": 5.51,
+     "chg_1m": 1.88
     },
     {
      "symbol": "^DJI",
@@ -62,12 +60,10 @@
      "name": "CBOE Volatility Index",
      "src": "Cboe (via FRED)",
      "tier": "aggregator",
-     "last": 20.38,
-     "chg_1d": null,
-     "chg_1w": null,
-     "chg_1m": null,
-     "as_of": "2026-12-17",
-     "note": "Carried from the 17 Dec brief: HTTP 403."
+     "last": 17.39,
+     "chg_1d": -14.67,
+     "chg_1w": -25.2,
+     "chg_1m": -29.19
     },
     {
      "symbol": "^TNX",
@@ -75,9 +71,10 @@
      "src": "US Department of the Treasury (via Trading Economics)",
      "tier": "aggregator",
      "last": 4.98,
-     "chg_1d": -0.01,
-     "chg_1w": null,
-     "chg_1m": -0.07
+     "chg_1d": 0.08,
+     "chg_1w": 0.082,
+     "chg_1m": -0.09,
+     "note": "1m base from FRED (St. Louis Fed), 18 Nov close."
     }
    ]
   },
@@ -135,53 +132,6 @@
      "chg_1d": -2.05,
      "chg_1w": -1.71,
      "chg_1m": -2.93
-    }
-   ]
-  },
-  {
-   "id": "funds_401k",
-   "title": "401(k) funds",
-   "group_by": null,
-   "items": [
-    {
-     "symbol": "FXAIX",
-     "name": "Fidelity 500 Index",
-     "last": 253.47,
-     "chg_1d": 1.12,
-     "chg_1w": 3.01,
-     "chg_1m": -0.51,
-     "src": "stockanalysis.com",
-     "tier": "aggregator"
-    },
-    {
-     "symbol": "FSMDX",
-     "name": "Fidelity Mid Cap Index",
-     "last": 39.25,
-     "chg_1d": -4.94,
-     "chg_1w": -4.34,
-     "chg_1m": -5.58,
-     "src": "stockanalysis.com",
-     "tier": "aggregator"
-    },
-    {
-     "symbol": "FSSNX",
-     "name": "Fidelity Small Cap Index",
-     "last": 33.0,
-     "chg_1d": -1.76,
-     "chg_1w": -0.9,
-     "chg_1m": -3.31,
-     "src": "stockanalysis.com",
-     "tier": "aggregator"
-    },
-    {
-     "symbol": "FTIHX",
-     "name": "Fidelity Total International Index",
-     "last": 17.75,
-     "chg_1d": 0.06,
-     "chg_1w": 0.17,
-     "chg_1m": -3.27,
-     "src": "stockanalysis.com",
-     "tier": "aggregator"
     }
    ]
   },
@@ -516,10 +466,11 @@
      "unit": "USD/bbl",
      "src": "ICE Futures Europe (via Trading Economics)",
      "tier": "aggregator",
-     "last": 90.48,
-     "chg_1d": 0.91,
-     "chg_1w": null,
-     "chg_1m": -1.63
+     "last": 90.0238,
+     "chg_1d": 0.4,
+     "chg_1w": 6.2,
+     "chg_1m": -6.07,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "CL=F",
@@ -527,10 +478,11 @@
      "unit": "USD/bbl",
      "src": "CME Group, NYMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 81.6,
-     "chg_1d": 0.11,
-     "chg_1w": null,
-     "chg_1m": -1.02
+     "last": 80.6901,
+     "chg_1d": -1.0,
+     "chg_1w": 4.52,
+     "chg_1m": -8.89,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "NG=F",
@@ -538,10 +490,11 @@
      "unit": "USD/MMBtu",
      "src": "CME Group, NYMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3.57,
-     "chg_1d": -0.98,
-     "chg_1w": null,
-     "chg_1m": 9.29
+     "last": 3.5678,
+     "chg_1d": -1.17,
+     "chg_1w": -10.13,
+     "chg_1m": 10.46,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "TTF=F",
@@ -549,10 +502,11 @@
      "unit": "EUR/MWh",
      "src": "ICE Endex (via Trading Economics)",
      "tier": "aggregator",
-     "last": 71.41,
-     "chg_1d": 2.32,
-     "chg_1w": null,
-     "chg_1m": -15.44
+     "last": 71.6979,
+     "chg_1d": 2.72,
+     "chg_1w": -3.98,
+     "chg_1m": -21.17,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "JKM",
@@ -571,11 +525,10 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 160.55,
-     "chg_1d": 0.56,
+     "last": 161.05,
+     "chg_1d": 0.31,
      "chg_1w": null,
-     "chg_1m": 12.16,
-     "as_of": "2026-12-17"
+     "chg_1m": 11.11
     },
     {
      "symbol": "XOM",
@@ -725,8 +678,7 @@
      "last": 90.0,
      "chg_1d": 0.0,
      "chg_1w": null,
-     "chg_1m": 0.06,
-     "as_of": "2026-12-17"
+     "chg_1m": -0.11
     },
     {
      "symbol": "CCJ",
@@ -842,10 +794,11 @@
      "unit": "EUR/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 86.08,
-     "chg_1d": 0.76,
-     "chg_1w": null,
-     "chg_1m": 5.0
+     "last": 85.92,
+     "chg_1d": 0.57,
+     "chg_1w": 3.96,
+     "chg_1m": -2.53,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "KRBN",
@@ -917,10 +870,11 @@
      "unit": "USD/lb",
      "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 5.4,
-     "chg_1d": -0.22,
-     "chg_1w": null,
-     "chg_1m": -4.15
+     "last": 5.3871,
+     "chg_1d": -0.45,
+     "chg_1w": -0.05,
+     "chg_1m": -11.55,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "ALI=F",
@@ -928,10 +882,11 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 2744.2,
-     "chg_1d": 0.67,
-     "chg_1w": null,
-     "chg_1m": -4.33
+     "last": 2744.2906,
+     "chg_1d": 0.68,
+     "chg_1w": -0.16,
+     "chg_1m": -8.8,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "NICKEL",
@@ -939,10 +894,11 @@
      "unit": "USD/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 15105.0,
-     "chg_1d": -0.1,
-     "chg_1w": null,
-     "chg_1m": -3.67
+     "last": 15040.04,
+     "chg_1d": -0.53,
+     "chg_1w": -1.21,
+     "chg_1m": -5.44,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "IRONORE",
@@ -953,7 +909,7 @@
      "last": 89.51,
      "chg_1d": -0.12,
      "chg_1w": null,
-     "chg_1m": -1.33
+     "chg_1m": -1.49
     },
     {
      "symbol": "LITHIUM",
@@ -961,10 +917,11 @@
      "unit": "CNY/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 91850.0,
+     "last": 91848.0451,
      "chg_1d": 1.38,
-     "chg_1w": null,
-     "chg_1m": 0.6
+     "chg_1w": 7.3,
+     "chg_1m": -0.54,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "COBALT",
@@ -975,8 +932,7 @@
      "last": 49585.0,
      "chg_1d": 0.0,
      "chg_1w": null,
-     "chg_1m": 47.9,
-     "as_of": "2026-12-17"
+     "chg_1m": 47.9
     },
     {
      "symbol": "NDPR",
@@ -995,10 +951,11 @@
      "unit": "USD/oz",
      "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 3654.53,
-     "chg_1d": -1.06,
-     "chg_1w": null,
-     "chg_1m": 0.78
+     "last": 3654.4958,
+     "chg_1d": -1.07,
+     "chg_1w": -1.92,
+     "chg_1m": -5.96,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "SI=F",
@@ -1006,10 +963,11 @@
      "unit": "USD/oz",
      "src": "CME Group, COMEX (via Trading Economics)",
      "tier": "aggregator",
-     "last": 42.89,
+     "last": 42.8863,
      "chg_1d": -1.08,
-     "chg_1w": null,
-     "chg_1m": 0.1
+     "chg_1w": -2.04,
+     "chg_1m": -12.69,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "FCX",
@@ -1203,10 +1161,11 @@
      "unit": "USc/bu",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 551.75,
-     "chg_1d": -0.14,
-     "chg_1w": null,
-     "chg_1m": -4.58
+     "last": 550.5041,
+     "chg_1d": -0.36,
+     "chg_1w": 2.95,
+     "chg_1m": -7.21,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "RICE",
@@ -1214,10 +1173,11 @@
      "unit": "USD/cwt",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 19.37,
-     "chg_1d": 3.34,
-     "chg_1w": null,
-     "chg_1m": 4.31
+     "last": 19.3695,
+     "chg_1d": 3.35,
+     "chg_1w": 4.64,
+     "chg_1m": 5.33,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "PALM",
@@ -1225,10 +1185,11 @@
      "unit": "MYR/t",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 4553.0,
+     "last": 4552.9801,
      "chg_1d": -1.34,
-     "chg_1w": null,
-     "chg_1m": 5.08
+     "chg_1w": 6.8,
+     "chg_1m": 2.04,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "UREA",
@@ -1239,7 +1200,7 @@
      "last": 396.0,
      "chg_1d": 0.64,
      "chg_1w": null,
-     "chg_1m": -6.27
+     "chg_1m": -6.6
     },
     {
      "symbol": "DE",
@@ -1334,10 +1295,11 @@
      "name": "Baltic Dry Index",
      "src": "Trading Economics (benchmark market, CFD)",
      "tier": "aggregator",
-     "last": 3172.0,
+     "last": 3172.0168,
      "chg_1d": -0.03,
-     "chg_1w": null,
-     "chg_1m": 9.34
+     "chg_1w": -2.31,
+     "chg_1m": 6.44,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "SCFI",
@@ -1929,10 +1891,11 @@
      "region": "Americas",
      "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 1014.1,
-     "chg_1d": 0.11,
-     "chg_1w": null,
-     "chg_1m": -0.16
+     "last": 1012.3979,
+     "chg_1d": -0.06,
+     "chg_1w": -1.03,
+     "chg_1m": 1.7,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "USDMXN",
@@ -1989,10 +1952,11 @@
      "region": "Middle East and Africa",
      "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 1378.13,
-     "chg_1d": 0.08,
-     "chg_1w": null,
-     "chg_1m": 1.91
+     "last": 1377.6105,
+     "chg_1d": 0.04,
+     "chg_1w": 0.68,
+     "chg_1m": 2.54,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "USDSAR",
@@ -2001,12 +1965,11 @@
      "region": "Middle East and Africa",
      "src": "Trading Economics (currency quote)",
      "tier": "aggregator",
-     "last": 3.752,
-     "chg_1d": null,
-     "chg_1w": null,
-     "chg_1m": null,
-     "note": "Carried from the 17 Dec brief: Trading Economics: description not in the expected shape: The USD/SAR exchange rate was unchanged at 3.7518 o.",
-     "as_of": "2026-12-17"
+     "last": 3.7525,
+     "chg_1d": 0.01,
+     "chg_1w": -0.03,
+     "chg_1m": -0.01,
+     "note": "1m base from this page's own history."
     },
     {
      "symbol": "USDINR",
@@ -2430,158 +2393,44 @@
  ],
  "headlines": [
   {
-   "story": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-   "date": "2026-12-19",
-   "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-   "coverage": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East and Africa",
-     "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-     "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "East Asia",
-     "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-     "kind": "press"
-    },
-    {
-     "outlet": "CNBC",
-     "region": "Americas",
-     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-     "kind": "press"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "date": "2026-12-19",
-   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-   "coverage": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East and Africa",
-     "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-     "kind": "press"
-    },
-    {
-     "outlet": "Japan Times",
-     "region": "East Asia",
-     "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "EWY",
-     "strength": "direct",
-     "reason": "South Korea is named in the headline."
-    }
-   ]
-  },
-  {
-   "story": "Lutnick grilled in US Senate over Nvidia scandal",
-   "date": "2026-12-17",
-   "summary": "US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump...",
+   "story": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+   "date": "2026-12-21",
+   "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head...",
    "coverage": [
     {
      "outlet": "France 24",
      "region": "Europe",
-     "title": "Lutnick grilled in US Senate over Nvidia scandal",
-     "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+     "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
      "kind": "press"
     },
     {
-     "outlet": "NPR",
-     "region": "Americas",
-     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "NVDA",
-     "strength": "direct",
-     "reason": "NVIDIA is named in the headline."
-    },
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "story": "Stocks close higher for third day, but Micron weighs on chip rally",
-   "date": "2026-12-18",
-   "summary": "The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63.",
-   "coverage": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Stocks close higher for third day, but Micron weighs on chip rally",
-     "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+     "outlet": "The Guardian",
+     "region": "Europe",
+     "title": "US Senate passes export-control bill amid Nvidia concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
      "kind": "press"
     },
     {
      "outlet": "CNA",
      "region": "Southeast Asia",
-     "title": "US stocks close higher for third day but Micron weighs on chip rally",
-     "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+     "title": "US Senate passes export-control legislation amid Nvidia concerns",
+     "url": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
      "kind": "press"
     }
    ],
    "overlap": [
     {
-     "symbol": "MU",
+     "symbol": "NVDA",
      "strength": "direct",
-     "reason": "Micron is named in the headline."
-    },
-    {
-     "symbol": "^DJI",
-     "strength": "loose",
-     "reason": "Dow Jones is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "story": "EU, India sign 'mother of all trade deals'",
-   "date": "2026-12-17",
-   "summary": "The EU and India have signed what they've dubbed the \"mother of all trade deals\". The pact has been two decades in the making, but took on new urgency as both sides try to reduce...",
-   "coverage": [
-    {
-     "outlet": "France 24",
-     "region": "Europe",
-     "title": "EU, India sign 'mother of all trade deals'",
-     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
-     "kind": "press"
-    },
-    {
-     "outlet": "BBC News",
-     "region": "Europe",
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "kind": "press"
-    }
-   ],
-   "overlap": [
-    {
-     "symbol": "INDA",
-     "strength": "direct",
-     "reason": "India is named in the headline."
-    },
-    {
-     "symbol": "AMZN",
-     "strength": "loose",
-     "reason": "Amazon is named in the feed excerpt."
+     "reason": "NVIDIA is named in the headline."
     },
     {
      "symbol": "MCHI",
@@ -2591,147 +2440,67 @@
    ]
   },
   {
-   "story": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "date": "2026-12-18",
-   "summary": "Reported by European Central Bank.",
+   "story": "OpenAI opens powerful AI models to select cos",
+   "date": "2026-12-21",
+   "summary": "Reported by Economic Times, The Straits Times, CNA, CNBC.",
    "coverage": [
     {
-     "outlet": "European Central Bank",
-     "region": "Europe",
-     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-     "kind": "primary"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "ECB wage tracker at 2.7% in 2027",
-   "date": "2026-12-18",
-   "summary": "Reported by European Central Bank.",
-   "coverage": [
-    {
-     "outlet": "European Central Bank",
-     "region": "Europe",
-     "title": "ECB wage tracker at 2.7% in 2027",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-     "kind": "primary"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regu",
-   "date": "2026-12-17",
-   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "coverage": [
-    {
-     "outlet": "Federal Reserve",
-     "region": "Americas",
-     "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-     "kind": "primary"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "date": "2026-12-17",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "coverage": [
-    {
-     "outlet": "Federal Reserve",
-     "region": "Americas",
-     "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-     "kind": "primary"
-    }
-   ],
-   "overlap": []
-  },
-  {
-   "story": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "date": "2026-12-17",
-   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "coverage": [
-    {
-     "outlet": "Federal Reserve",
-     "region": "Americas",
-     "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-     "kind": "primary"
-    }
-   ],
-   "overlap": []
-  }
- ],
- "reading": [
-  {
-   "source": "Chipstrat",
-   "title": "Peak Nvidia?",
-   "url": "https://newsletter.chipstrat.com/p/peak-nvidia",
-   "published": "2026-12-15",
-   "source_url": "https://newsletter.chipstrat.com",
-   "topic": "Chips",
-   "access": "full",
-   "summary": "How much of Nvidia's run came from industry tailwinds, and why those tailwinds are fading",
-   "overlap": [
-    {
-     "symbol": "NVDA",
-     "strength": "direct",
-     "reason": "NVIDIA is named in the headline."
+     "outlet": "Economic Times",
+     "region": "South Asia",
+     "title": "OpenAI opens powerful AI models to select cos",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/articleshow/136925976.cms",
+     "kind": "press"
     },
     {
-     "symbol": "MSFT",
-     "strength": "loose",
-     "reason": "Microsoft is named in the feed excerpt."
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "OpenAI offers some firms access to powerful internal AI models days after agents go off-script",
+     "url": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNA",
+     "region": "Southeast Asia",
+     "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+     "url": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+     "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+     "kind": "press"
     }
-   ]
-  },
-  {
-   "source": "EE Times",
-   "title": "Spain Creates One Semiconductor Company Every Month",
-   "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
-   "published": "2026-12-18",
-   "source_url": "https://www.eetimes.com",
-   "topic": "Chips",
-   "access": "teaser",
-   "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain.",
+   ],
    "overlap": []
   },
   {
-   "source": "EE Times",
-   "title": "The Hidden Cost of Idle Qubits",
-   "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
-   "published": "2026-12-18",
-   "source_url": "https://www.eetimes.com",
-   "topic": "Chips",
-   "access": "teaser",
-   "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles.",
-   "overlap": []
-  },
-  {
-   "source": "EE Times",
-   "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-   "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
-   "published": "2026-12-19",
-   "source_url": "https://www.eetimes.com",
-   "topic": "Chips",
-   "access": "teaser",
-   "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit.",
-   "overlap": []
-  },
-  {
-   "source": "SemiAnalysis",
-   "title": "Is the US Running Out of People to Build Datacenters?",
-   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-   "published": "2026-12-12",
-   "source_url": "https://newsletter.semianalysis.com",
-   "topic": "Chips",
-   "access": "full",
-   "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+   "story": "China vows measures against US laws to restrict AI chip exports",
+   "date": "2026-12-21",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "region": "Europe",
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "kind": "press"
+    },
+    {
+     "outlet": "ABC News Australia",
+     "region": "Oceania",
+     "title": "China vows 'resolute measures' if US tightens AI chip export laws",
+     "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+     "kind": "press"
+    }
+   ],
    "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "direct",
+     "reason": "China is named in the headline."
+    },
     {
      "symbol": "NVDA",
      "strength": "loose",
@@ -2740,20 +2509,100 @@
    ]
   },
   {
-   "source": "SemiAnalysis",
-   "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
-   "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
-   "published": "2026-12-17",
-   "source_url": "https://newsletter.semianalysis.com",
-   "topic": "Chips",
-   "access": "full",
-   "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers...",
+   "story": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "date": "2026-12-21",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "region": "Europe",
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
+   "story": "Anthropic launches Claude 5.6 models with tighter safeguards",
+   "date": "2026-12-21",
+   "summary": "Reported by CNA, CNBC.",
+   "coverage": [
+    {
+     "outlet": "CNA",
+     "region": "Southeast Asia",
+     "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+     "url": "https://www.channelnewsasia.com/business/anthropic-launches-claude-56-models-tighter-safeguards-6730536",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "kind": "press"
+    }
+   ],
+   "overlap": []
+  },
+  {
+   "story": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "date": "2026-12-21",
+   "summary": "Reported by CNA, CNBC.",
+   "coverage": [
+    {
+     "outlet": "CNA",
+     "region": "Southeast Asia",
+     "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+     "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
+     "kind": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "region": "Americas",
+     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+     "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+     "kind": "press"
+    }
+   ],
    "overlap": [
     {
-     "symbol": "TAN",
+     "symbol": "AMZN",
      "strength": "direct",
-     "reason": "Solar is named in the headline."
-    },
+     "reason": "Amazon is named in the headline."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "source": "EE Times",
+   "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+   "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+   "published": "2026-12-21",
+   "source_url": "https://www.eetimes.com",
+   "topic": "Chips",
+   "access": "teaser",
+   "summary": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.",
+   "overlap": []
+  },
+  {
+   "source": "EE Times",
+   "title": "Link the Supply Chain for Shared Resilience",
+   "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
+   "published": "2026-12-21",
+   "source_url": "https://www.eetimes.com",
+   "topic": "Chips",
+   "access": "teaser",
+   "summary": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around...",
+   "overlap": [
     {
      "symbol": "MCHI",
      "strength": "loose",
@@ -2762,86 +2611,114 @@
    ]
   },
   {
-   "source": "SemiWiki",
-   "title": "Scaling Optical Interconnects: The Production Test Challenge",
-   "url": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
-   "published": "2026-12-17",
-   "source_url": "https://semiwiki.com",
+   "source": "EE Times",
+   "title": "Smarter Chip for A Clearer View Ahead",
+   "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
+   "published": "2026-12-21",
+   "source_url": "https://www.eetimes.com",
    "topic": "Chips",
-   "access": "partial",
-   "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to...",
-   "overlap": []
-  },
-  {
-   "source": "SemiWiki",
-   "title": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026",
-   "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/",
-   "published": "2026-12-18",
-   "source_url": "https://semiwiki.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced...",
-   "overlap": []
-  },
-  {
-   "source": "SemiWiki",
-   "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
-   "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
-   "published": "2026-12-18",
-   "source_url": "https://semiwiki.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih-Hao Chang described...",
-   "overlap": []
-  },
-  {
-   "source": "Semiconductor Engineering",
-   "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-   "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
-   "published": "2026-12-18",
-   "source_url": "https://semiengineering.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables...",
-   "overlap": []
-  },
-  {
-   "source": "Semiconductor Engineering",
-   "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-   "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-   "published": "2026-12-18",
-   "source_url": "https://semiengineering.com",
-   "topic": "Chips",
-   "access": "partial",
-   "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor...",
+   "access": "teaser",
+   "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen...",
    "overlap": [
     {
-     "symbol": "MU",
-     "strength": "direct",
-     "reason": "Micron is named in the headline."
+     "symbol": "MCHI",
+     "strength": "loose",
+     "reason": "China is named in the feed excerpt."
     }
    ]
   },
   {
+   "source": "SemiAnalysis",
+   "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+   "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+   "published": "2026-12-20",
+   "source_url": "https://newsletter.semianalysis.com",
+   "topic": "Chips",
+   "access": "full",
+   "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+   "overlap": [
+    {
+     "symbol": "MCHI",
+     "strength": "direct",
+     "reason": "China is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "SemiWiki",
+   "title": "How Deep a Moat Does PDF Solutions Have?",
+   "url": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
+   "published": "2026-12-21",
+   "source_url": "https://semiwiki.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "Examining the Moats Protecting PDF Solutions’ Infrastructure for Semiconductor Autonomy The decision to invest in a software company has become fraught with the fear that AI is coming to eat...",
+   "overlap": []
+  },
+  {
+   "source": "SemiWiki",
+   "title": "Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0",
+   "url": "https://semiwiki.com/eda/siemens-eda/377287-scaling-coherent-chiplet-systems-with-cxl-4-0-over-ucie-3-0/",
+   "published": "2026-12-21",
+   "source_url": "https://semiwiki.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "By Kartik Sahajpal and Karan Tiwari, Siemens EDA Chiplet architectures allow system designers to integrate processors, GPUs, accelerators, memory, and I/O across multiple dies in a single package. Compute Express...",
+   "overlap": []
+  },
+  {
+   "source": "SemiWiki",
+   "title": "Why Chiplet Packaging Matters for UCIe",
+   "url": "https://semiwiki.com/eda/synopsys/377129-why-chiplet-packaging-matters-for-ucie/",
+   "published": "2026-12-21",
+   "source_url": "https://semiwiki.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "The performance of a chiplet-based system depends on how quickly and efficiently its pieces exchange data. Splitting a large chip into smaller pieces of silicon, called dies, lets designers build...",
+   "overlap": []
+  },
+  {
    "source": "Semiconductor Engineering",
-   "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-   "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
-   "published": "2026-12-18",
+   "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+   "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
+   "published": "2026-12-21",
    "source_url": "https://semiengineering.com",
    "topic": "Chips",
    "access": "partial",
-   "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not...",
+   "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors...",
+   "overlap": []
+  },
+  {
+   "source": "Semiconductor Engineering",
+   "title": "Five Levels of Agentic AI Autonomy (eBook)",
+   "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
+   "published": "2026-12-21",
+   "source_url": "https://semiengineering.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3.",
+   "overlap": []
+  },
+  {
+   "source": "Semiconductor Engineering",
+   "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+   "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
+   "published": "2026-12-21",
+   "source_url": "https://semiengineering.com",
+   "topic": "Chips",
+   "access": "partial",
+   "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.",
    "overlap": []
   },
   {
    "source": "Canary Media",
-   "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
-   "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
-   "published": "2026-12-18",
+   "title": "New York plug-in solar bill blocked by last-minute veto",
+   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
+   "published": "2026-12-21",
    "source_url": "https://www.canarymedia.com",
    "topic": "Energy",
    "access": "partial",
-   "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald...",
+   "summary": "At the end of what’s been a banner year for plug-in solar in the U.S., the emissions-free technology has hit its first serious snag. On Saturday, New York’s Democratic Gov....",
    "overlap": [
     {
      "symbol": "TAN",
@@ -2852,107 +2729,79 @@
   },
   {
    "source": "Canary Media",
-   "title": "The 10 biggest US clean energy stories of 2026",
-   "url": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
-   "published": "2026-12-18",
+   "title": "It’s hard to decarbonize factories. These states have blueprints.",
+   "url": "https://www.canarymedia.com/articles/clean-energy-manufacturing/decarbonize-factories-states-blueprints",
+   "published": "2026-12-21",
    "source_url": "https://www.canarymedia.com",
    "topic": "Energy",
    "access": "partial",
-   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with...",
+   "summary": "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead...",
    "overlap": []
   },
   {
    "source": "Canary Media",
-   "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
-   "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
-   "published": "2026-12-18",
+   "title": "Could Virginia make data centers pay for their carbon pollution?",
+   "url": "https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+   "published": "2026-12-21",
    "source_url": "https://www.canarymedia.com",
    "topic": "Energy",
    "access": "partial",
-   "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials....",
-   "overlap": [
-    {
-     "symbol": "TAN",
-     "strength": "direct",
-     "reason": "Solar is named in the headline."
-    },
-    {
-     "symbol": "FSLR",
-     "strength": "direct",
-     "reason": "First Solar is named in the headline."
-    }
-   ]
-  },
-  {
-   "source": "Energy Monitor",
-   "title": "Can the energy sector conquer its methane emissions nemesis?",
-   "url": "https://www.energymonitor.ai/sponsored/can-the-energy-sector-conquer-its-methane-emissions-nemesis/",
-   "published": "2026-12-17",
-   "source_url": "https://www.energymonitor.ai",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance.",
+   "summary": "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted...",
    "overlap": []
   },
   {
    "source": "Energy Monitor",
-   "title": "Making the most of every ray: The next chapter of solar and energy storage",
-   "url": "https://www.energymonitor.ai/sponsored/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
-   "published": "2026-12-17",
+   "title": "2026: the year that rewrote the energy security rulebook",
+   "url": "https://www.energymonitor.ai/features/2026-the-year-that-rewrote-the-energy-security-rulebook/",
+   "published": "2026-12-21",
    "source_url": "https://www.energymonitor.ai",
    "topic": "Energy",
    "access": "teaser",
-   "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
-   "overlap": [
-    {
-     "symbol": "TAN",
-     "strength": "direct",
-     "reason": "Solar is named in the headline."
-    }
-   ]
+   "summary": "The Hormuz crisis has changed how governments, companies and households buy and use energy. Many of those changes will stay after the strait reopens, writes Sverre Alvik.",
+   "overlap": []
   },
   {
    "source": "Energy Monitor",
-   "title": "Recurrent Energy starts operations at two Arizona energy projects",
-   "url": "https://www.energymonitor.ai/news/recurrent-energy-starts-operations-arizona-projects/",
-   "published": "2026-12-18",
+   "title": "Prysmian secures notice to proceed for Peninsula–Baleares 2 project",
+   "url": "https://www.energymonitor.ai/news/prysmian-notice-to-proceed-peninsula-baleares-2/",
+   "published": "2026-12-21",
    "source_url": "https://www.energymonitor.ai",
    "topic": "Energy",
    "access": "teaser",
-   "summary": "Recurrent Energy has announced that two projects in Maricopa County, Arizona, have reached commercial operation.",
+   "summary": "Prysmian has received a notice to proceed from Spain's Red Eléctrica for a submarine power cable connecting Mallorca to the mainland grid.",
+   "overlap": []
+  },
+  {
+   "source": "Energy Monitor",
+   "title": "Eiffage to acquire majority stake in Netherlands-based Baas Verkley",
+   "url": "https://www.energymonitor.ai/news/eiffage-acquire-stake-baas-verkley/",
+   "published": "2026-12-21",
+   "source_url": "https://www.energymonitor.ai",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Eiffage to acquire at least 95% of Baas Verkley, a Dutch network and underground infrastructure services company.",
    "overlap": []
   },
   {
    "source": "Latitude Media",
-   "title": "Which battery makers can take advantage of rising Megapack prices?",
-   "url": "https://www.latitudemedia.com/news/teslas-high-megapack-prices-are-a-window-of-opportunity-for-the-market/",
-   "published": "2026-12-17",
+   "title": "Will PJM’s capacity auction be allowed to stand?",
+   "url": "https://www.latitudemedia.com/news/will-pjms-capacity-auction-be-allowed-to-stand/",
+   "published": "2026-12-16",
    "source_url": "https://www.latitudemedia.com",
    "topic": "Energy",
    "access": "full",
-   "summary": "Analysts say price hikes could open a window for competitors — but only if they can overcome manufacturing hurdles.",
+   "summary": "As consumer advocate complaints flood the courts, the grid operator’s auction proceeded as normal.",
    "overlap": []
   },
   {
    "source": "Latitude Media",
-   "title": "The year of large load tariffs",
-   "url": "https://www.latitudemedia.com/news/the-year-of-large-load-tariffs/",
-   "published": "2026-12-18",
+   "title": "Modular generator power for the hyperscaler era",
+   "url": "https://www.latitudemedia.com/news/green-blueprint-modular-generator-power-for-the-hyperscaler-era/",
+   "published": "2026-12-16",
    "source_url": "https://www.latitudemedia.com",
    "topic": "Energy",
    "access": "full",
-   "summary": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
-   "overlap": []
-  },
-  {
-   "source": "Latitude Media",
-   "title": "What Colorado’s new large load tariff means for its data center pipeline",
-   "url": "https://www.latitudemedia.com/news/what-colorados-new-large-load-tariff-means-for-its-data-center-pipeline/",
-   "published": "2026-12-18",
-   "source_url": "https://www.latitudemedia.com",
-   "topic": "Energy",
-   "access": "full",
-   "summary": "The state just became the second in the U.S., after Nevada, to adopt a clean transition tariff.",
+   "summary": "Mainspring Energy President Shannon Miller on fuel-flexible linear generators and solving the data center energy bottleneck.",
    "overlap": [
     {
      "symbol": "TAN",
@@ -2962,70 +2811,341 @@
    ]
   },
   {
-   "source": "Oilprice.com",
-   "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
-   "url": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
-   "published": "2026-12-18",
-   "source_url": "https://oilprice.com",
+   "source": "Latitude Media",
+   "title": "Energy companies will need to ‘speak Democrat’ in 2027",
+   "url": "https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/",
+   "published": "2026-12-21",
+   "source_url": "https://www.latitudemedia.com",
    "topic": "Energy",
-   "access": "partial",
-   "summary": "Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make...",
+   "access": "full",
+   "summary": "Those who have operated in red states for years are adapting their pitch for the era of affordability and data center backlash.",
    "overlap": []
   },
   {
    "source": "Oilprice.com",
-   "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-   "published": "2026-12-18",
+   "title": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
+   "published": "2026-12-21",
    "source_url": "https://oilprice.com",
    "topic": "Energy",
    "access": "partial",
-   "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station...",
+   "summary": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenues. When senior...",
+   "overlap": []
+  },
+  {
+   "source": "Oilprice.com",
+   "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
+   "published": "2026-12-21",
+   "source_url": "https://oilprice.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it. Production rose about 26% from September to 10.56 million bpd, above...",
+   "overlap": [
+    {
+     "symbol": "KSA",
+     "strength": "direct",
+     "reason": "Saudi Arabia is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "Oilprice.com",
+   "title": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
+   "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
+   "published": "2026-12-21",
+   "source_url": "https://oilprice.com",
+   "topic": "Energy",
+   "access": "partial",
+   "summary": "As winter kicks in, Central Asian states are grappling with fuel shortages. Kyrgyzstan, Tajikistan and Uzbekistan have all introduced emergency steps in recent days to address the brewing supply crisis....",
+   "overlap": []
+  },
+  {
+   "source": "Rigzone",
+   "title": "Refinery Attacks Push Russia Oil Output to 23 Year Low",
+   "url": "https://www.rigzone.com/news/wire/refinery_attacks_push_russia_oil_output_to_23_year_low-21-dec-2026-185364-article/?rss=true",
+   "published": "2026-12-21",
+   "source_url": "https://www.rigzone.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Russia's crude oil output has dropped to the lowest in almost a quarter century.",
+   "overlap": []
+  },
+  {
+   "source": "Rigzone",
+   "title": "Drilling Completed for Romania's Neptun Deep Gas Project",
+   "url": "https://www.rigzone.com/news/drilling_completed_for_romanias_neptun_deep_gas_project-21-dec-2026-185367-article/?rss=true",
+   "published": "2026-12-21",
+   "source_url": "https://www.rigzone.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "'We remain on track to start production in the first half of 2027, with production expected to reach the plateau by the end of the third quarter of 2027'.",
+   "overlap": []
+  },
+  {
+   "source": "Rigzone",
+   "title": "Equinor Eyes 2027 Investment Decision on Amended Wisting Project",
+   "url": "https://www.rigzone.com/news/equinor_eyes_2027_investment_decision_on_amended_wisting_project-21-dec-2026-185366-article/?rss=true",
+   "published": "2026-12-21",
+   "source_url": "https://www.rigzone.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Equinor and its partners plan to make a Final Investment Decision on Norway's Wisting project next year, dropping a power-from-shore solution following a cost-driven plan revision.",
+   "overlap": [
+    {
+     "symbol": "EQNR",
+     "strength": "direct",
+     "reason": "Equinor is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "Utility Dive",
+   "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
+   "url": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
+   "published": "2026-12-17",
+   "source_url": "https://www.utilitydive.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of...",
+   "overlap": [
+    {
+     "symbol": "TAN",
+     "strength": "direct",
+     "reason": "Solar is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "Utility Dive",
+   "title": "Washington State passes heat pump-forward commercial energy code",
+   "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
+   "published": "2026-12-21",
+   "source_url": "https://www.utilitydive.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need...",
+   "overlap": []
+  },
+  {
+   "source": "Utility Dive",
+   "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
+   "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
+   "published": "2026-12-21",
+   "source_url": "https://www.utilitydive.com",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
+   "overlap": []
+  },
+  {
+   "source": "World Nuclear News",
+   "title": "Proposals invited for SMR project in Argentina",
+   "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+   "published": "2026-12-21",
+   "source_url": "https://www.world-nuclear-news.org",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "A tender process is being officially launched by Nucleoeléctrica Argentina for the development of a small modular reactor at a site next to Atucha Nuclear Power Plant.",
+   "overlap": [
+    {
+     "symbol": "ARGT",
+     "strength": "direct",
+     "reason": "Argentina is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "World Nuclear News",
+   "title": "EDF awards civil engineering contract for EPR2 construction",
+   "url": "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+   "published": "2026-12-21",
+   "source_url": "https://www.world-nuclear-news.org",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "France's EDF has signed a contract for the main civil engineering works for its proposed six EPR2 reactors with the NEXEN-EPR2 consortium, which includes Eiffage Génie Civil, Bouygues Travaux Publics,...",
+   "overlap": []
+  },
+  {
+   "source": "World Nuclear News",
+   "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+   "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+   "published": "2026-12-21",
+   "source_url": "https://www.world-nuclear-news.org",
+   "topic": "Energy",
+   "access": "teaser",
+   "summary": "Amazon, Vistra and X-energy have signed commercial agreements on a proposed project for the construction of 12 Xe-100 advanced small modular reactors, alongside a 20-year power purchase agreement for the...",
+   "overlap": [
+    {
+     "symbol": "AMZN",
+     "strength": "direct",
+     "reason": "Amazon is named in the headline."
+    },
+    {
+     "symbol": "VST",
+     "strength": "direct",
+     "reason": "Vistra is named in the headline."
+    },
+    {
+     "symbol": "XE",
+     "strength": "direct",
+     "reason": "X-energy is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "AgFunder News",
+   "title": "The Yield Lab Europe hits €50m first close for fund two: ‘Having a piece of software is no longer a moat’",
+   "url": "https://agfundernews.com/the-yield-lab-europe-hits-e50m-first-close-for-fund-two-having-a-piece-of-software-is-no-longer-a-moat",
+   "published": "2026-12-17",
+   "source_url": "https://agfundernews.com",
+   "topic": "Food and farm",
+   "access": "full",
+   "summary": "\"In the old days, building software was hard, you had something no one else had,\" says David Bowles. \"That can now be built in a weekend.\"",
+   "overlap": [
+    {
+     "symbol": "VGK",
+     "strength": "direct",
+     "reason": "Europe is named in the headline."
+    },
+    {
+     "symbol": "DE",
+     "strength": "loose",
+     "reason": "Deere is named in the feed excerpt."
+    }
+   ]
+  },
+  {
+   "source": "AgFunder News",
+   "title": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+   "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+   "published": "2026-12-18",
+   "source_url": "https://agfundernews.com",
+   "topic": "Food and farm",
+   "access": "full",
+   "summary": "Following the November acquisition, Orchard will become part of Deere's small agriculture and turf segment.",
+   "overlap": [
+    {
+     "symbol": "DE",
+     "strength": "direct",
+     "reason": "Deere is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "AgFunder News",
+   "title": "🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027",
+   "url": "https://agfundernews.com/%f0%9f%8e%a5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+   "published": "2026-12-21",
+   "source_url": "https://agfundernews.com",
+   "topic": "Food and farm",
+   "access": "full",
+   "summary": "From Brooke Rollins' cultivated meat bombshell to Monarch Tractor's collapse, 2026 has been another rollercoaster ride for agrifoodtech.",
+   "overlap": []
+  },
+  {
+   "source": "farmdoc daily",
+   "title": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+   "published": "2026-12-21",
+   "source_url": "https://farmdocdaily.illinois.edu",
+   "topic": "Food and farm",
+   "access": "teaser",
+   "summary": "Brazil entered the 2026/27 growing season with much of the attention focused on how a potentially strong El Niño might affect crop yields. The forecasts could still change as the…",
+   "overlap": [
+    {
+     "symbol": "EWZ",
+     "strength": "direct",
+     "reason": "Brazil is named in the headline."
+    }
+   ]
+  },
+  {
+   "source": "Container News",
+   "title": "Port of Virginia orders two all-electric Konecranes mobile harbor cranes",
+   "url": "https://container-news.com/port-of-virginia-orders-two-all-electric-konecranes-mobile-harbor-cranes/",
+   "published": "2026-12-21",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "The Port of Virginia has ordered two all-electric Konecranes Gottwald ESP.6 mobile harbor cranes for its Richmond Marine Terminal in the United States. The order was booked in the third...",
+   "overlap": []
+  },
+  {
+   "source": "Container News",
+   "title": "KMTC to take slots on Far East–Red Sea service",
+   "url": "https://container-news.com/kmtc-to-take-slots-on-far-east-red-sea-service/",
+   "published": "2026-12-21",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Korea Marine Transport Co. (KMTC) is set to expand its Red Sea coverage through a slot arrangement on the new weekly Far East–Red Sea service operated by Regional Container Lines...",
    "overlap": [
     {
      "symbol": "KSA",
      "strength": "loose",
      "reason": "Saudi Arabia is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Oilprice.com",
-   "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
-   "url": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
-   "published": "2026-12-19",
-   "source_url": "https://oilprice.com",
-   "topic": "Energy",
-   "access": "partial",
-   "summary": "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin,...",
-   "overlap": [
+    },
     {
-     "symbol": "EWA",
-     "strength": "direct",
-     "reason": "Australia is named in the headline."
+     "symbol": "MCHI",
+     "strength": "loose",
+     "reason": "China is named in the feed excerpt."
     }
    ]
   },
   {
-   "source": "Rigzone",
-   "title": "Oil Posts Biggest Weekly Gain in Two Months",
-   "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/?rss=true",
-   "published": "2026-12-18",
-   "source_url": "https://www.rigzone.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Oil posted its biggest weekly gain in two months as traders weighed resilient Gulf exports against escalating shipping attacks.",
+   "source": "Container News",
+   "title": "Port of Limburg expands into temperature-controlled container transport",
+   "url": "https://container-news.com/port-of-limburg-expands-into-temperature-controlled-container-transport/",
+   "published": "2026-12-21",
+   "source_url": "https://container-news.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "The Port of Limburg in Genk, Belgium, has announced the introduction of a new temperature-controlled container transport service, combining inland waterway and road transportation. The service is designed to comply...",
    "overlap": []
   },
   {
-   "source": "Rigzone",
-   "title": "Wright Says China Oil Deal Would Only Involve Private Business",
-   "url": "https://www.rigzone.com/news/wire/wright_says_china_oil_deal_would_only_involve_private_business-18-dec-2026-185354-article/?rss=true",
-   "published": "2026-12-18",
-   "source_url": "https://www.rigzone.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "A potential deal to send U.S. oil to China for refining involves private businesses, not governments, Energy Secretary Chris Wright said Thursday.",
+   "source": "Hellenic Shipping News",
+   "title": "Nord Gas Solutions teams up with Hanwha Power to deliver regasification module for Energos Infrastructure FSRU conversion project",
+   "url": "https://www.hellenicshippingnews.com/nord-gas-solutions-teams-up-with-hanwha-power-to-deliver-regasification-module-for-energos-infrastructure-fsru-conversion-project/",
+   "published": "2026-12-21",
+   "source_url": "https://www.hellenicshippingnews.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Nord Gas Solutions (NGS) has signed a contract with Hanwha Power to deliver the regasification plant for an LNG carrier which is being converted into a floating storage and regasification...",
+   "overlap": []
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "Hong Kong Maritime Week 2026 Draws Record Attendance as Green Shipping and Global Partnerships Take Centre Stage",
+   "url": "https://www.hellenicshippingnews.com/hong-kong-maritime-week-2026-draws-record-attendance-as-green-shipping-and-global-partnerships-take-centre-stage/",
+   "published": "2026-12-21",
+   "source_url": "https://www.hellenicshippingnews.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Hong Kong Maritime Week (HKMW) 2026 marked its 10th anniversary with record attendance, bringing together an estimated 19,000 participants from across the global maritime industry. Held from 15 to 21...",
+   "overlap": []
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "Bidding Announcement of 44999t Chemical Tanker / Oil Tanker “NENG YUAN 39”",
+   "url": "https://www.hellenicshippingnews.com/bidding-announcement-of-44999t-chemical-tanker-oil-tanker-neng-yuan-39/",
+   "published": "2026-12-21",
+   "source_url": "https://www.hellenicshippingnews.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Entrusted by the transferor (the Sellers), our company (the “Bidding Company”) is scheduled to hold an online public bidding (the “Bidding”) on the website (www.shipbid.net) from 16:00 to 16:30 on...",
+   "overlap": []
+  },
+  {
+   "source": "Splash247",
+   "title": "Langh Ship returns to China for MPP trio",
+   "url": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/",
+   "published": "2026-12-21",
+   "source_url": "https://splash247.com",
+   "topic": "Shipping and logistics",
+   "access": "partial",
+   "summary": "Finnish shipowner Langh Ship has booked three multipurpose vessels at China’s Guangji shipyard, extending its longstanding partnership with compatriot stainless steel producer Outokumpu. The 7,800 dwt newbuildings are scheduled to...",
    "overlap": [
     {
      "symbol": "MCHI",
@@ -3035,298 +3155,15 @@
    ]
   },
   {
-   "source": "Rigzone",
-   "title": "EU Forces Board Another Russian Shadow Fleet Tanker",
-   "url": "https://www.rigzone.com/news/wire/eu_forces_board_another_russian_shadow_fleet_tanker-19-dec-2026-185353-article/?rss=true",
-   "published": "2026-12-19",
-   "source_url": "https://www.rigzone.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "The European Union's naval force boarded an oil tanker in the Gulf of Aden that the bloc suspects is linked to Russia's shadow fleet.",
-   "overlap": []
-  },
-  {
-   "source": "Utility Dive",
-   "title": "States file FERC complaint over PJM governance, citing permitting reform law",
-   "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
-   "published": "2026-12-17",
-   "source_url": "https://www.utilitydive.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as...",
-   "overlap": []
-  },
-  {
-   "source": "Utility Dive",
-   "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-   "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-   "published": "2026-12-18",
-   "source_url": "https://www.utilitydive.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-   "overlap": []
-  },
-  {
-   "source": "Utility Dive",
-   "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
-   "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-   "published": "2026-12-18",
-   "source_url": "https://www.utilitydive.com",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a...",
-   "overlap": []
-  },
-  {
-   "source": "World Nuclear News",
-   "title": "Installation of Bailong 2 containment starts",
-   "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
-   "published": "2026-12-18",
-   "source_url": "https://www.world-nuclear-news.org",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power...",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "World Nuclear News",
-   "title": "US data centre developer to evaluate Xe-100 deployment",
-   "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
-   "published": "2026-12-18",
-   "source_url": "https://www.world-nuclear-news.org",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled reactors at Tract's data...",
-   "overlap": [
-    {
-     "symbol": "XE",
-     "strength": "loose",
-     "reason": "X-energy is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "World Nuclear News",
-   "title": "Taipower applies to restart second nuclear power plant",
-   "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
-   "published": "2026-12-18",
-   "source_url": "https://www.world-nuclear-news.org",
-   "topic": "Energy",
-   "access": "teaser",
-   "summary": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the restart...",
-   "overlap": [
-    {
-     "symbol": "EWT",
-     "strength": "loose",
-     "reason": "Taiwan is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "AgFunder News",
-   "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
-   "url": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
-   "published": "2026-12-17",
-   "source_url": "https://agfundernews.com",
-   "topic": "Food and farm",
-   "access": "full",
-   "summary": "Plus: Dubai's new Gigafarm",
-   "overlap": [
-    {
-     "symbol": "VGK",
-     "strength": "loose",
-     "reason": "Europe is named in the feed excerpt."
-    },
-    {
-     "symbol": "AFK",
-     "strength": "loose",
-     "reason": "Africa is named in the feed excerpt."
-    },
-    {
-     "symbol": "INDA",
-     "strength": "loose",
-     "reason": "India is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "AgFunder News",
-   "title": "Beyond Meat founder Ethan Brown exits CEO role, company cuts 7% of workforce",
-   "url": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce",
-   "published": "2026-12-18",
-   "source_url": "https://agfundernews.com",
-   "topic": "Food and farm",
-   "access": "full",
-   "summary": "Beyond Meat's board of directors cited financial and operational performance that has \"not met expectations.\"",
-   "overlap": []
-  },
-  {
-   "source": "AgFunder News",
-   "title": "The race to build better crops: 15 plant breeding startups to watch in 2027",
-   "url": "https://agfundernews.com/the-race-to-build-better-crops-15-plant-breeding-startups-to-watch-in-2027",
-   "published": "2026-12-18",
-   "source_url": "https://agfundernews.com",
-   "topic": "Food and farm",
-   "access": "full",
-   "summary": "From designer enzymes that could enable gene editing in planta to tech that can precisely move large chunks of DNA around the genome, a new generation of startups is expanding...",
-   "overlap": [
-    {
-     "symbol": "INDA",
-     "strength": "loose",
-     "reason": "India is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "farmdoc daily",
-   "title": "Brazilian Ranchers with Labor Violations Continue to Sell Cattle into International Supply Chains",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/brazilian-ranchers-with-labor-violations-continue-to-sell-cattle-into-international-supply-chains.html",
-   "published": "2026-12-16",
-   "source_url": "https://farmdocdaily.illinois.edu",
-   "topic": "Food and farm",
-   "access": "teaser",
-   "summary": "Brazil is the world’s leading exporter of beef and is increasingly an exporter of beef to the United States (Hanrahan, May 7, 2026, Farm Policy News). In September of this…",
-   "overlap": [
-    {
-     "symbol": "EWZ",
-     "strength": "loose",
-     "reason": "Brazil is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "farmdoc daily",
-   "title": "When Creating 2027 Crop Budgets, Keep In Mind Family Living Costs",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/when-creating-2027-crop-budgets-keep-in-mind-family-living-costs.html",
-   "published": "2026-12-18",
-   "source_url": "https://farmdocdaily.illinois.edu",
-   "topic": "Food and farm",
-   "access": "teaser",
-   "summary": "In 2025, the total noncapital living expenses of 1,313 farm families enrolled in the Illinois Farm Business Farm Management Association (FBFM) averaged $96,383–or about $8,000 a month for each family…",
-   "overlap": []
-  },
-  {
-   "source": "farmdoc daily",
-   "title": "The 119th Congress Will Finally Finish the Farm Bill",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/the-119th-congress-will-finally-finish-the-farm-bill.html",
-   "published": "2026-12-18",
-   "source_url": "https://farmdocdaily.illinois.edu",
-   "topic": "Food and farm",
-   "access": "teaser",
-   "summary": "On Friday, December 18, 2026, Congress will finally finish the Farm Bill. On Thursday, Senators voted 92 to 7 to invoke cloture on the compromise version previously passed by the…",
-   "overlap": []
-  },
-  {
-   "source": "Container News",
-   "title": "Port of Oakland recorded slight increase in November",
-   "url": "https://container-news.com/port-of-oakland-recorded-slight-increase-in-november/",
-   "published": "2026-12-19",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "full",
-   "summary": "The Port of Oakland handled 177,302 TEUs in November 2026, a 1.8% increase in total container volume on November 2025. Loaded imports totalled 78,796 TEUs, up 7.8 percent year on...",
-   "overlap": []
-  },
-  {
-   "source": "Container News",
-   "title": "Rotterdam, Antwerp and Chemelot clusters launch pilot circularity hub",
-   "url": "https://container-news.com/rotterdam-antwerp-and-chemelot-clusters-launch-pilot-circularity-hub/",
-   "published": "2026-12-19",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "full",
-   "summary": "Following the Draghi report on European competitiveness, the European Commission intends to establish Circularity Hubs across Europe. These are regions where cross-border cooperation ensures the high-value reuse of raw materials...",
-   "overlap": [
-    {
-     "symbol": "VGK",
-     "strength": "loose",
-     "reason": "Europe is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Container News",
-   "title": "JAXPORT welcomes first containership using increased 205-foot air draft clearance",
-   "url": "https://container-news.com/jaxport-welcomes-first-containership-using-increased-205-foot-air-draft-clearance/",
-   "published": "2026-12-19",
-   "source_url": "https://container-news.com",
-   "topic": "Shipping and logistics",
-   "access": "full",
-   "summary": "Jacksonville Port Authority (JAXPORT) welcomed the 13,700-TEU HMM Garnet on 17 December 2026, marking the first vessel call using the increased overhead clearance on the St. Johns River near Blount...",
-   "overlap": []
-  },
-  {
-   "source": "Hellenic Shipping News",
-   "title": "Bunker fuel demand, supply constraints to support Asian HSFO",
-   "url": "https://www.hellenicshippingnews.com/bunker-fuel-demand-supply-constraints-to-support-asian-hsfo/",
-   "published": "2026-12-18",
-   "source_url": "https://www.hellenicshippingnews.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "The Asian high sulfur fuel oil market in 2027 is expected to draw support from structurally tight supply from the Middle East and Russia, alongside steady downstream bunker fuel demand,...",
-   "overlap": []
-  },
-  {
-   "source": "Hellenic Shipping News",
-   "title": "Tanker Market Down in November",
-   "url": "https://www.hellenicshippingnews.com/tanker-market-down-in-november/",
-   "published": "2026-12-18",
-   "source_url": "https://www.hellenicshippingnews.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "The tanker market has retreated during the month of November, OPEC said in its latest monthly report. Dirty tanker spot freight rates declined in November following a spike to record...",
-   "overlap": []
-  },
-  {
-   "source": "Hellenic Shipping News",
-   "title": "Beyond the Pipeline: Fujairah’s Observed Crude Loadings Reach 4–5 Times Pipeline Capacity",
-   "url": "https://www.hellenicshippingnews.com/beyond-the-pipeline-fujairahs-observed-crude-loadings-reach-4-5-times-pipeline-capacity/",
-   "published": "2026-12-18",
-   "source_url": "https://www.hellenicshippingnews.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Observed crude loadings at Fujairah reached 237.2 million barrels in November, almost six times the year-earlier level, after peaking at 286.6 million barrels in October. Monthly volumes rose more than...",
-   "overlap": []
-  },
-  {
    "source": "Splash247",
-   "title": "2026: The year shipping monetised mayhem",
-   "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
-   "published": "2026-12-18",
+   "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
+   "url": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/",
+   "published": "2026-12-21",
    "source_url": "https://splash247.com",
    "topic": "Shipping and logistics",
    "access": "partial",
-   "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter...",
+   "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The...",
    "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Splash247",
-   "title": "Avenir LNG returns to China for bunker newbuild brace",
-   "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
-   "published": "2026-12-18",
-   "source_url": "https://splash247.com",
-   "topic": "Shipping and logistics",
-   "access": "partial",
-   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for...",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "direct",
-     "reason": "China is named in the headline."
-    },
     {
      "symbol": "EWJ",
      "strength": "loose",
@@ -3336,357 +3173,162 @@
   },
   {
    "source": "Splash247",
-   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
-   "url": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
-   "published": "2026-12-18",
+   "title": "BW LPG to pocket $103m from VLGC sale",
+   "url": "https://splash247.com/bw-lpg-to-pocket-103m-from-vlgc-sale/",
+   "published": "2026-12-21",
    "source_url": "https://splash247.com",
    "topic": "Shipping and logistics",
    "access": "partial",
-   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans...",
+   "summary": "Oslo- and New York-listed BW LPG is set to pocket more than $100m from the sale of one of the very large gas carriers picked up in its landmark fleet...",
    "overlap": []
   },
   {
    "source": "The Loadstar",
-   "title": "Ocean freight rates ex-India set to rise as export volumes grow",
-   "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/",
-   "published": "2026-12-18",
+   "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
+   "url": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/",
+   "published": "2026-12-21",
    "source_url": "https://theloadstar.com",
    "topic": "Shipping and logistics",
    "access": "partial",
-   "summary": "Container freight rates on major Indian trades to the Persian Gulf and western markets appear to be heading into further upward swings. Indian exporters are beginning to see a renewed...",
-   "overlap": [
-    {
-     "symbol": "INDA",
-     "strength": "direct",
-     "reason": "India is named in the headline."
-    }
-   ]
+   "summary": "A dozen withdrawn letters of support are the least of Union Pacific’s problems. The real battle – over 54 applications that could decide who gets to run trains on whose...",
+   "overlap": []
   },
   {
    "source": "The Loadstar",
-   "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
-   "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
-   "published": "2026-12-18",
+   "title": "Extended box ship charters show carrier confidence for 2027",
+   "url": "https://theloadstar.com/extended-box-ship-charters-show-carrier-confidence-for-2027/",
+   "published": "2026-12-21",
    "source_url": "https://theloadstar.com",
    "topic": "Shipping and logistics",
    "access": "partial",
-   "summary": "Container spot freight rates on the Asia-Europe trades had another week of double-digit increases, spurred by a series of mid-week price hikes by carriers. Drewry’s World Container Index (WCI), this...",
-   "overlap": [
-    {
-     "symbol": "VGK",
-     "strength": "loose",
-     "reason": "Europe is named in the feed excerpt."
-    }
-   ]
+   "summary": "A strong container vessel charter market, with time-periods and hire rates still highly elevated, is expected to disappoint shippers and freight forwarders hoping a wave of new deliveries next year...",
+   "overlap": []
   },
   {
    "source": "The Loadstar",
-   "title": "Fears a pre-CNY shipping rush could increase port congestion",
-   "url": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
-   "published": "2026-12-18",
+   "title": "Setback for UP-NS rail merger as support statements are withdrawn",
+   "url": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/",
+   "published": "2026-12-21",
    "source_url": "https://theloadstar.com",
    "topic": "Shipping and logistics",
    "access": "partial",
-   "summary": "Strong Chinese export growth and tightening vessel capacity could herald a traditional pre-Chinese New Year (CNY) shipping rush, threatening to exacerbate congestion across already disrupted container shipping networks. With CNY...",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "gCaptain",
-   "title": "COSCO Approves Construction of Nine Giant Car Carriers",
-   "url": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
-   "published": "2026-12-18",
-   "source_url": "https://gcaptain.com",
-   "topic": "Shipping and logistics",
-   "access": "teaser",
-   "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
+   "summary": "Union Pacific’s proposed merger with Norfolk Southern hit another bump in the road this week, the railroad having to withdraw 12 statements of support following an order from the US...",
    "overlap": []
   },
   {
    "source": "gCaptain",
-   "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
-   "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
-   "published": "2026-12-18",
+   "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
+   "url": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/",
+   "published": "2026-12-21",
    "source_url": "https://gcaptain.com",
    "topic": "Shipping and logistics",
    "access": "teaser",
-   "summary": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker Symi, the U.S....",
+   "summary": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
    "overlap": []
   },
   {
    "source": "gCaptain",
-   "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
-   "url": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
-   "published": "2026-12-18",
+   "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+   "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
+   "published": "2026-12-21",
    "source_url": "https://gcaptain.com",
    "topic": "Shipping and logistics",
    "access": "teaser",
-   "summary": "American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by...",
+   "summary": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
    "overlap": []
   },
   {
-   "source": "Carbon Brief",
-   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
-   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
-   "published": "2026-12-17",
-   "source_url": "https://www.carbonbrief.org",
-   "topic": "Climate and policy",
-   "access": "full",
-   "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
-   "overlap": []
-  },
-  {
-   "source": "Carbon Brief",
-   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-   "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
-   "published": "2026-12-18",
-   "source_url": "https://www.carbonbrief.org",
-   "topic": "Climate and policy",
-   "access": "full",
-   "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
-   "overlap": []
-  },
-  {
-   "source": "Carbon Brief",
-   "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
-   "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
-   "published": "2026-12-18",
-   "source_url": "https://www.carbonbrief.org",
-   "topic": "Climate and policy",
-   "access": "full",
-   "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+   "source": "gCaptain",
+   "title": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
+   "url": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
+   "published": "2026-12-21",
+   "source_url": "https://gcaptain.com",
+   "topic": "Shipping and logistics",
+   "access": "teaser",
+   "summary": "MSC Cruises has finalized a major order for four next-generation cruise ships from Germany’s Meyer Werft, securing the shipyard’s workload well into the 2030s while opening the door to a...",
    "overlap": []
   },
   {
    "source": "Carbon Herald",
-   "title": "SBTi Clarifies Carbon Removal Rules As Companies Face New Net-Zero Requirements",
-   "url": "https://carbonherald.com/sbti-clarifies-carbon-removal-rules-companies-net-zero-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=sbti-clarifies-carbon-removal-rules-companies-net-zero-requirements",
-   "published": "2026-12-18",
+   "title": "Carbon Removal Demand Drives Record Year For Climeworks Solutions",
+   "url": "https://carbonherald.com/carbon-removal-demand-drives-record-year-for-climeworks-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-removal-demand-drives-record-year-for-climeworks-solutions",
+   "published": "2026-12-21",
    "source_url": "https://carbonherald.com",
    "topic": "Climate and policy",
    "access": "teaser",
-   "summary": "The Science Based Targets initiative (SBTi) has published new guidance on carbon removal under its Corporate Net-Zero Standard…",
+   "summary": "Climeworks Solutions, part of Swiss direct air capture and sequestration (DACCS) specialist Climeworks, signed 40 large carbon removal…",
    "overlap": []
   },
   {
    "source": "Carbon Herald",
-   "title": "Eco-Power Nusantara Partners With Crystalchain To Scale Biochar In Indonesia",
-   "url": "https://carbonherald.com/eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia",
-   "published": "2026-12-18",
+   "title": "Remove Carbon Today Eyes New Technologies And Global Expansion In 2027",
+   "url": "https://carbonherald.com/remove-carbon-today-eyes-new-technologies-and-global-expansion-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=remove-carbon-today-eyes-new-technologies-and-global-expansion-in-2027",
+   "published": "2026-12-21",
    "source_url": "https://carbonherald.com",
    "topic": "Climate and policy",
    "access": "teaser",
-   "summary": "Eco-Power Nusantara, an industrial biochar producer in West Kalimantan, Indonesia, has partnered with Parisian traceability solutions firm Crystalchain…",
-   "overlap": [
-    {
-     "symbol": "EIDO",
-     "strength": "direct",
-     "reason": "Indonesia is named in the headline."
-    }
-   ]
-  },
-  {
-   "source": "Carbon Herald",
-   "title": "Frontier Backs Arca On A First-Of-Its-Kind Surficial Mineralization Project In Canada",
-   "url": "https://carbonherald.com/frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada",
-   "published": "2026-12-18",
-   "source_url": "https://carbonherald.com",
-   "topic": "Climate and policy",
-   "access": "teaser",
-   "summary": "This week, Arca announced its first commercial carbon dioxide removal (CDR) project called Activation Minérale Industrielle (AMI), which…",
+   "summary": "Remove Carbon Today is preparing for an expansion phase in 2027, as growing interest in carbon removal, CO2…",
    "overlap": []
   },
   {
-   "source": "Dialogue Earth",
-   "title": "How far can China tap overseas green finance?",
-   "url": "https://dialogue.earth/en/climate/how-far-can-china-tap-overseas-green-finance/",
-   "published": "2026-12-16",
-   "source_url": "https://dialogue.earth/en/",
+   "source": "Carbon Herald",
+   "title": "Congress Passes 2026 Farm Bill With Major Carbon Sequestration, Forestry, And Biochar Provisions",
+   "url": "https://carbonherald.com/congress-passes-2026-farm-bill-with-major-carbon-sequestration-forestry-and-biochar-provisions/?utm_source=rss&utm_medium=rss&utm_campaign=congress-passes-2026-farm-bill-with-major-carbon-sequestration-forestry-and-biochar-provisions",
+   "published": "2026-12-21",
+   "source_url": "https://carbonherald.com",
    "topic": "Climate and policy",
-   "access": "full",
-   "summary": "China is exploring ways to use overseas capital to support its green development, but financing costs and regulation pose a challenge",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "direct",
-     "reason": "China is named in the headline."
-    }
-   ]
+   "access": "teaser",
+   "summary": "Congress has passed the Farm, Food, and National Security Act of 2026, marking the first farm bill reauthorization…",
+   "overlap": []
   },
   {
-   "source": "Dialogue Earth",
-   "title": "Colombia’s El Alacrán copper mine prompts sacrifice zone fears",
-   "url": "https://dialogue.earth/en/energy/colombias-el-alacran-copper-mine-prompts-sacrifice-zone-fears/",
-   "published": "2026-12-17",
-   "source_url": "https://dialogue.earth/en/",
+   "source": "Mongabay",
+   "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+   "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+   "published": "2026-12-21",
+   "source_url": "https://news.mongabay.com",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "Four hundred families are facing relocation for the country’s first industrial-scale copper mine in Córdoba",
+   "summary": "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock. It was a moment that spurred her to focus a women’s finance support group...",
+   "overlap": []
+  },
+  {
+   "source": "Mongabay",
+   "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+   "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+   "published": "2026-12-21",
+   "source_url": "https://news.mongabay.com",
+   "topic": "Climate and policy",
+   "access": "full",
+   "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as...",
    "overlap": [
     {
-     "symbol": "HG=F",
-     "strength": "direct",
-     "reason": "Copper is named in the headline."
-    },
-    {
-     "symbol": "ECH",
+     "symbol": "NICKEL",
      "strength": "loose",
-     "reason": "Chile is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Dialogue Earth",
-   "title": "Filipino jeepney drivers run on empty amid the world’s longest Christmas season",
-   "url": "https://dialogue.earth/en/energy/filipino-jeepney-drivers-run-on-empty-amid-the-worlds-longest-christmas-season/",
-   "published": "2026-12-18",
-   "source_url": "https://dialogue.earth/en/",
-   "topic": "Climate and policy",
-   "access": "full",
-   "summary": "Beleaguered by a long fuel crisis and a patchy transition to EVs, some of the public transport sector’s most essential workers find few reasons to be merry",
-   "overlap": [
-    {
-     "symbol": "EPHE",
-     "strength": "loose",
-     "reason": "Philippines is named in the feed excerpt."
+     "reason": "Nickel is named in the feed excerpt."
     }
    ]
   },
   {
    "source": "Mongabay",
-   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-   "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-   "published": "2026-12-18",
+   "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+   "published": "2026-12-21",
    "source_url": "https://news.mongabay.com",
    "topic": "Climate and policy",
    "access": "full",
-   "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative...",
+   "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’...",
    "overlap": []
-  },
-  {
-   "source": "Mongabay",
-   "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
-   "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
-   "published": "2026-12-18",
-   "source_url": "https://news.mongabay.com",
-   "topic": "Climate and policy",
-   "access": "full",
-   "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases...",
-   "overlap": []
-  },
-  {
-   "source": "Mongabay",
-   "title": "When the Amazon is your aquarium",
-   "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-   "published": "2026-12-19",
-   "source_url": "https://news.mongabay.com",
-   "topic": "Climate and policy",
-   "access": "full",
-   "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems...",
-   "overlap": [
-    {
-     "symbol": "AMZN",
-     "strength": "direct",
-     "reason": "Amazon is named in the headline."
-    },
-    {
-     "symbol": "EWZ",
-     "strength": "loose",
-     "reason": "Brazil is named in the feed excerpt."
-    },
-    {
-     "symbol": "VGK",
-     "strength": "loose",
-     "reason": "Europe is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "ChinaTalk",
-   "title": "China’s New Age Conspiracy Theories and AI",
-   "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories",
-   "published": "2026-12-15",
-   "source_url": "https://www.chinatalk.media",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "Yes, that new age",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "direct",
-     "reason": "China is named in the headline."
-    }
-   ]
-  },
-  {
-   "source": "ChinaTalk",
-   "title": "WarTalk with Colin Kahl on AI",
-   "url": "https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai",
-   "published": "2026-12-16",
-   "source_url": "https://www.chinatalk.media",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "+ Mutually assured denial",
-   "overlap": [
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "ChinaTalk",
-   "title": "The LARP Gap",
-   "url": "https://www.chinatalk.media/p/the-larp-gap",
-   "published": "2026-12-17",
-   "source_url": "https://www.chinatalk.media",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "Chinese leaders learn to knife-fight. Ours write memos.",
-   "overlap": []
-  },
-  {
-   "source": "Culpium (Tim Culpan)",
-   "title": "How US Cloud Providers Service Sanctioned Chinese Entities",
-   "url": "https://www.culpium.com/p/how-us-cloud-providers-service-sanctioned",
-   "published": "2026-12-17",
-   "source_url": "https://www.culpium.com",
-   "topic": "China and Asia",
-   "access": "partial",
-   "summary": "[Exclusive] AWS has multiple ties to flagged entities, Microsoft’s China partner works closely with Huawei, while Google seems cleanest of the lot",
-   "overlap": [
-    {
-     "symbol": "MSFT",
-     "strength": "loose",
-     "reason": "Microsoft is named in the feed excerpt."
-    },
-    {
-     "symbol": "AMZN",
-     "strength": "loose",
-     "reason": "Amazon is named in the feed excerpt."
-    },
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
   },
   {
    "source": "Hello China Tech",
-   "title": "AI Job Risk Enters China's Macro Policy",
-   "url": "https://hellochinatech.com/p/china-ai-employment-policy-2027",
-   "published": "2026-12-14",
+   "title": "China's AI squeeze: $30 chips and bring-your-own memory",
+   "url": "https://hellochinatech.com/p/weekly-recap-2026-12-20",
+   "published": "2026-12-20",
    "source_url": "https://hellochinatech.com",
    "topic": "China and Asia",
    "access": "full",
-   "summary": "China wants wider AI use in 2027 and has made its impact on jobs part of macroeconomic policy.",
+   "summary": "Huawei eyes over 2 million AI chips; Beijing's readout cites employment 12 times. 10% off your first year to Dec 31.",
    "overlap": [
     {
      "symbol": "MCHI",
@@ -3697,142 +3339,75 @@
   },
   {
    "source": "Hello China Tech",
-   "title": "ByteDance Centralizes AI Under a Chip Ceiling",
-   "url": "https://hellochinatech.com/p/bytedance-ai-restructuring",
-   "published": "2026-12-16",
+   "title": "China Tech 2026: A Year in the Filings",
+   "url": "https://hellochinatech.com/p/china-tech-2026-review",
+   "published": "2026-12-21",
    "source_url": "https://hellochinatech.com",
    "topic": "China and Asia",
    "access": "full",
-   "summary": "CEO Liang Rubo's AI restructuring pools ByteDance's compute and engineering under shared teams as tighter US chip rules delay financing in Brazil.",
+   "summary": "Chip allocation, payment terms and ownership rules shaped how much Chinese technology companies earned and who carried the costs.",
    "overlap": [
-    {
-     "symbol": "EWZ",
-     "strength": "loose",
-     "reason": "Brazil is named in the feed excerpt."
-    },
     {
      "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
-    }
-   ]
-  },
-  {
-   "source": "Hello China Tech",
-   "title": "DeepSeek Puts Ascend Kernel Skills in Open Weights",
-   "url": "https://hellochinatech.com/p/deepseek-huawei-ascend-kernels",
-   "published": "2026-12-18",
-   "source_url": "https://hellochinatech.com",
-   "topic": "China and Asia",
-   "access": "full",
-   "summary": "DeepSeek's open weights let rival AI labs write and test training code for Huawei's Ascend chips on their own systems.",
-   "overlap": [
+     "strength": "direct",
+     "reason": "China is named in the headline."
+    },
     {
      "symbol": "NVDA",
      "strength": "loose",
      "reason": "NVIDIA is named in the feed excerpt."
-    },
-    {
-     "symbol": "MCHI",
-     "strength": "loose",
-     "reason": "China is named in the feed excerpt."
     }
    ]
   },
   {
    "source": "CTVC",
-   "title": "🌎 Gas + CCS gets a buyer #325",
-   "url": "https://www.ctvc.co/gas-ccs-gets-a-buyer-325/",
-   "published": "2026-12-14",
+   "title": "🌎🔮 Your 2026 predictions: the results are in #326",
+   "url": "https://www.ctvc.co/your-2026-predictions-the-results-are-in-326/",
+   "published": "2026-12-21",
    "source_url": "https://www.ctvc.co",
    "topic": "Startups and deals",
    "access": "full",
-   "summary": "Inside Google's 400MW bet on carbon capture",
-   "overlap": []
-  },
-  {
-   "source": "CTVC",
-   "title": "🌎 Rage against the machines? The Bay Area robot road tour",
-   "url": "https://www.ctvc.co/rage-against-the-machines-the-bay-area-robot-road-tour/",
-   "published": "2026-12-18",
-   "source_url": "https://www.ctvc.co",
-   "topic": "Startups and deals",
-   "access": "full",
-   "summary": "We went to the home of AI to see physical AI take on fire, trash, weeds, and bees",
-   "overlap": []
-  },
-  {
-   "source": "TechCrunch Climate",
-   "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-   "published": "2026-12-16",
-   "source_url": "https://techcrunch.com/category/climate/",
-   "topic": "Startups and deals",
-   "access": "teaser",
-   "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-   "overlap": []
-  },
-  {
-   "source": "TechCrunch Climate",
-   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-   "published": "2026-12-17",
-   "source_url": "https://techcrunch.com/category/climate/",
-   "topic": "Startups and deals",
-   "access": "teaser",
-   "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-   "overlap": []
-  },
-  {
-   "source": "TechCrunch Climate",
-   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-   "published": "2026-12-17",
-   "source_url": "https://techcrunch.com/category/climate/",
-   "topic": "Startups and deals",
-   "access": "teaser",
-   "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+   "summary": "The data center boom beat the spread",
    "overlap": []
   }
  ],
  "reading_quiet": [
-  "Fabricated Knowledge"
+  "Chipstrat",
+  "Culpium (Tim Culpan)",
+  "ChinaTalk",
+  "Dialogue Earth",
+  "Fabricated Knowledge",
+  "Carbon Brief",
+  "TechCrunch Climate"
  ],
  "climate": [
   {
    "region": "Americas",
-   "headline": "When the Amazon is your aquarium",
-   "detail": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are...",
-   "source": "Mongabay, 19 Dec",
-   "source_url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/"
+   "headline": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+   "detail": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong...",
+   "source": "Mongabay, 21 Dec",
+   "source_url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/"
   },
   {
    "region": "East Asia",
-   "headline": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
-   "detail": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme. Sino-Metals Leach Zambia, a subsidiary...",
-   "source": "Mongabay, 17 Dec",
-   "source_url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/"
+   "headline": "We now know what the Jurassic era sounded like",
+   "detail": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.",
+   "source": "Mongabay, 21 Dec",
+   "source_url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/"
   },
   {
    "region": "Europe",
-   "headline": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
-   "detail": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
-   "source": "Carbon Brief, 18 Dec",
-   "source_url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded"
-  },
-  {
-   "region": "Middle East and Africa",
-   "headline": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
-   "detail": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is equipping young people and communities in the Niger Delta region in southern Nigeria with digital tools to document...",
-   "source": "Mongabay, 17 Dec",
-   "source_url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/"
+   "headline": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
+   "detail": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation...",
+   "source": "Mongabay, 21 Dec",
+   "source_url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/"
   },
   {
    "region": "Oceania",
-   "headline": "ExxonMobil Invests $14.5 Billion In Papua LNG Project Featuring Carbon Capture Technology",
-   "detail": "ExxonMobil is stepping up its investment in Papua LNG, committing billions of dollars to expand liquefied natural gas…",
-   "source": "Carbon Herald, 17 Dec",
-   "source_url": "https://carbonherald.com/exxonmobil-invests-14-5-billion-in-papua-lng-project-featuring-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=exxonmobil-invests-14-5-billion-in-papua-lng-project-featuring-carbon-capture-technology"
+   "headline": "Pacific nations sidelined as US claims it ‘buried’ shipping climate deal",
+   "detail": "In the latest setback for multilateral action on climate change, a deal to curb emissions from shipping failed to materialise again",
+   "source": "Dialogue Earth, 14 Dec",
+   "source_url": "https://dialogue.earth/en/ocean/pacific-nations-sidelined-as-us-claims-it-buried-shipping-climate-deal/"
   },
   {
    "region": "South Asia",
@@ -3843,22 +3418,17 @@
   },
   {
    "region": "Southeast Asia",
-   "headline": "Eco-Power Nusantara Partners With Crystalchain To Scale Biochar In Indonesia",
-   "detail": "Eco-Power Nusantara, an industrial biochar producer in West Kalimantan, Indonesia, has partnered with Parisian traceability solutions firm Crystalchain…",
-   "source": "Carbon Herald, 18 Dec",
-   "source_url": "https://carbonherald.com/eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=eco-power-nusantara-partners-with-crystalchain-to-scale-biochar-in-indonesia"
+   "headline": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
+   "detail": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher...",
+   "source": "Mongabay, 21 Dec",
+   "source_url": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/"
   }
  ],
  "gaps": [
   "FRED SP500: not read (HTTP 403)",
-  "FRED NASDAQCOM: not read (HTTP 403)",
   "FRED DJIA: not read (HTTP 403)",
-  "FRED VIXCLS: not read (HTTP 403)",
-  "FRED DGS10: not read (HTTP 403)",
   "FRED SP500 backup for ^GSPC: not read (HTTP 403)",
-  "FRED NASDAQCOM backup for ^IXIC: not read (HTTP 403)",
   "FRED DJIA backup for ^DJI: not read (HTTP 403)",
-  "FRED VIXCLS backup for ^VIX: not read (HTTP 403)",
   "Irrational Analysis: feed not read (HTTP 403)",
   "The Chip Letter: feed not read (HTTP 403)",
   "Caixin Global China Watch: feed not read (HTTP 403)",
@@ -3867,7 +3437,7 @@
   "Climate Home News: feed not read (HTTP 403)",
   "Headlines: Arab News not read (HTTP 403)",
   "Headlines: CBC News not read (ReadTimeout)",
-  "Prices not fetched, carried from the previous brief: ^GSPC, ^IXIC, ^DJI, ^RUT, ^VIX, USDSAR",
+  "Prices not fetched, carried from the previous brief: ^GSPC, ^DJI, ^RUT",
   "Not refreshed this run (no readable source), carried from the previous brief: JKM, NDPR, SCFI, DCI, TANKER",
   "Indicators, earnings dates and per-item commentary are not refreshed by the scripted run.",
   "Second sources: FRED for the S&P 500, Nasdaq, Dow, VIX and 10-year yield only; all other prices are from one aggregator.",
@@ -5045,7 +4615,7 @@
    "gaps": [],
    "range5": null,
    "next_expected": "2026-12-17",
-   "late": false,
+   "late": true,
    "touches": [
     "NG=F",
     "LNG",
@@ -5402,9 +4972,9 @@
    "name": "Brent minus WTI",
    "unit": "USD/bbl",
    "kind": "diff",
-   "value": 8.88,
+   "value": 9.33,
    "prev": 8.15,
-   "change": 0.73,
+   "change": 1.18,
    "spark": [
     {
      "p": "2026-11-12",
@@ -5484,7 +5054,7 @@
     },
     {
      "p": "2026-12-18",
-     "v": 8.88
+     "v": 9.334
     }
    ],
    "touches": [
@@ -5505,9 +5075,9 @@
    "name": "Copper to aluminum price ratio",
    "unit": "x",
    "kind": "ratio",
-   "value": 4.34,
+   "value": 4.33,
    "prev": 4.38,
-   "change": -0.04,
+   "change": -0.05,
    "spark": [
     {
      "p": "2026-11-12",
@@ -5587,7 +5157,7 @@
     },
     {
      "p": "2026-12-18",
-     "v": 4.338
+     "v": 4.328
     }
    ],
    "touches": [
@@ -5607,7 +5177,7 @@
    "name": "Copper to gold ratio",
    "unit": "x 1000",
    "kind": "ratio",
-   "value": 1.48,
+   "value": 1.47,
    "prev": 1.47,
    "change": 0.01,
    "spark": [
@@ -5689,7 +5259,7 @@
     },
     {
      "p": "2026-12-18",
-     "v": 1.478
+     "v": 1.474
     }
    ],
    "touches": [
@@ -5715,7 +5285,7 @@
   "tiers": {
    "official": 1,
    "reported": 2,
-   "aggregator": 204
+   "aggregator": 200
   },
   "cross_checked": 0,
   "agreed": 0,
